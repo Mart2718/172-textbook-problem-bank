@@ -16,6 +16,7 @@ Every page built from this bank targets **WCAG 2.1 Level AA**, the standard in t
 | Unique labels | Data-table toggles and captions name their exercise ("… (Exercise 3)") | Recommended (2.4.6) |
 | Mappings | Alt text lists every input, every output and every arrow | 1.1.1 |
 | Tables of points | Rows follow the graph in trace order, not sorted, so the table never does the vertical line test for the student | 1.1.1 (equal access) |
+| Self-check marks | ✓ / ? / ✗ always appear with their words ("got it," "unsure," "not yet"); the "After You Finish" steps are a real list | 1.1.1, 1.3.1 |
 | Color | Nothing is conveyed by color alone (the student-work box has a text label) | 1.4.1 |
 | Text contrast | Student-work box: black on #fbf4ec is 19.25:1 | 1.4.3 |
 

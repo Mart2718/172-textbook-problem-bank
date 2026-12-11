@@ -60,3 +60,22 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 - Lettered answers `a) … b) …`, matching the template.
 - Short answers only; full solutions are reserved (see SCHEMA.md).
 - "Explain" parts get a one- or two-sentence model answer, not a full essay.
+
+## Page frame (every Written Practice Set) — approved Dec 11, 2026
+
+The frame is built by `generators/build.py` (`page_title`, `header`, `footer`), so every page gets the same wording. Its language **matches the Learning Reflection & Self-Efficacy Report**, so students hear one consistent message across the course.
+
+| Part | Content |
+|---|---|
+| **Page title** (set in LibreTexts) | `<section> <outcome> Written Practice Set`, e.g. **1.1 FN1 Written Practice Set**. Several outcomes: **1.2 FN2 & FN3 Written Practice Set**. "Written" separates it from the online CheckIt pages. |
+| Student Learning Objective | TBIL's official wording, plus "Also practiced in this section" where needed |
+| **How to Use This Set** (plan + monitor) | Active practice: work fully on paper **before** opening the Answer; mark each problem ✓ got it / ? unsure / ✗ not yet. Then the four group names and the CheckIt link. |
+| **Before You Start** (plan) | Confidence now: *ready*, *getting there*, *not there yet*. Write it at the top of the paper. |
+| The four groups | CheckIt Practice → Putting It Together Practice → Spot the Slip → Looking Ahead to Calculus |
+| **After You Finish** (reflect hand-off) | **Look back:** name the hurdle for each ✗ or ? (**conceptual gap, setup error, notation, calculation slip**). **Compare** your confidence. **Choose a next step:** notes or textbook, CheckIt, a video, **AI to troubleshoot (not to get the answer)**, the Math Center, or comparing steps with a classmate. |
+
+Rules:
+- **No separate reflection question on the page.** The Learning Reflection form does that, and a second one would be busywork.
+- **No points, nothing to turn in** from the frame itself.
+- Keep these terms identical across course materials: the hurdle types, the strategies list, "not there yet," and "compare steps, not just the final answer."
+- ✓/?/✗ always appear with their words (accessibility).

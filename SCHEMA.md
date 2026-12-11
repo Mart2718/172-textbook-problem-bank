@@ -37,6 +37,8 @@ problems:
 | Answers in the book | **Short answers only**, hidden until clicked |
 | Worked solutions | **Not now, but kept open** (see below) |
 | Bridge tier | **Only where it fits. Dr. Romero approves each one** (see below) |
+| Page title | **`<section> <outcome(s)> Written Practice Set`** (Dec 11, 2026) |
+| Page frame | How to Use This Set → Before You Start → problems → After You Finish, in the language of the Learning Reflection form; see CONVENTIONS.md |
 
 ### Worked solutions: kept open for later
 

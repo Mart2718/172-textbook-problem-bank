@@ -1,5 +1,7 @@
 # Math 172 Textbook Problem Bank
 
+Each section of *Building Toward Calculus* gets a **Written Practice Set** (e.g., *1.1 FN1 Written Practice Set*): active, self-checked practice built on the plan → practice and monitor → reflect cycle used in the course's Learning Reflection & Self-Efficacy Report.
+
 End-of-chapter problem sets for **Math 172 (Precalculus & Trigonometry)** at Santa Ana College, written for the LibreTexts book *Building Toward Calculus*.
 
 Every problem is written **once** here and used **twice**:

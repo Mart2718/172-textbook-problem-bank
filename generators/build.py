@@ -104,16 +104,44 @@ def math_safe(s):
     return re.sub(r"\\\((.*?)\\\)", lambda mt: r"\(" + mt.group(1).replace("<", r"\lt ").replace(">", r"\gt ") + r"\)", s, flags=re.S)
 
 
+def page_title(bank):
+    """LibreTexts page title, e.g. '1.2 FN2 Written Practice Set' (several outcomes: 'FN2 & FN3')."""
+    return f"{bank['section']} {bank['outcome']} Written Practice Set"
+
+
 def header(bank):
+    """Objective + self-regulated learning frame (plan / monitor). Wording mirrors the
+    Learning Reflection & Self-Efficacy Report so students hear one consistent message."""
+    also = (f"<p><strong>Also practiced in this section:</strong> {bank['also_practiced']}</p>\n\n"
+            if bank.get("also_practiced") else "")
     return (f"<h4><strong>Student Learning Objective</strong></h4>\n\n"
             f"<p><strong>{bank['outcome']}: {bank['objective']}</strong></p>\n\n"
-            + (f"<p><strong>Also practiced in this section:</strong> {bank['also_practiced']}</p>\n\n" if bank.get("also_practiced") else "")
-            + 
+            + also +
+            "<h4>How to Use This Set</h4>\n\n"
+            "<p>This is active practice. Work each problem fully on paper <strong>before</strong> opening the Answer. "
+            "Struggling first is how learning sticks. As you go, mark each problem "
+            "<strong>&#10003; got it</strong>, <strong>? unsure</strong>, or <strong>&#10007; not yet</strong>.</p>\n\n"
             "<p><strong>CheckIt Practice</strong> matches the CheckIt problems for this outcome. "
             "<strong>Putting It Together Practice</strong> uses the same skills in multi-part problems and new formats. "
-            "<strong>Spot the Slip</strong> asks you to find and fix an error. <strong>Looking Ahead to Calculus</strong> "
-            "shows where an idea is headed. Try each problem first, then open <strong>Answer</strong> to check. "
-            f"For unlimited practice with new numbers, use <a href=\"{bank['checkit']}\">CheckIt {bank['outcome']}</a>.</p>")
+            "<strong>Spot the Slip</strong> asks you to find and fix an error. "
+            "<strong>Looking Ahead to Calculus</strong> shows where an idea is headed. "
+            f"For unlimited practice with new numbers, use <a href=\"{bank['checkit']}\">CheckIt {bank['outcome']}</a>.</p>\n\n"
+            "<h4>Before You Start</h4>\n\n"
+            "<p>How confident are you with this outcome right now: <em>ready</em>, <em>getting there</em>, "
+            "or <em>not there yet</em>? Write it at the top of your paper. You will compare at the end.</p>")
+
+
+def footer(bank):
+    """Monitor -> reflect hand-off, using the course's hurdle types and strategies list."""
+    return ("<h4>After You Finish</h4>\n\n"
+            "<ul>\n"
+            "    <li><strong>Look back.</strong> For each &#10007; or ?, name the hurdle: conceptual gap, setup error, "
+            "notation, or calculation slip.</li>\n"
+            "    <li><strong>Compare.</strong> How does your confidence now compare with when you started?</li>\n"
+            "    <li><strong>Choose a next step:</strong> reread the notes or textbook section, work the CheckIt problems, "
+            "watch a video, use AI to troubleshoot (not to get the answer), visit the Math Center, "
+            "or compare steps with a classmate.</li>\n"
+            "</ul>")
 
 
 def build(chapter, outcome):
@@ -139,6 +167,7 @@ def build(chapter, outcome):
             for p in probs:
                 n += 1
                 body.append(render_problem(n, p, outputs[p["id"]], review))
+        body.append(footer(bank))
         return "\n\n".join(body)
 
     stem = f"{chapter}-{bank['section']}-{outcome}"
@@ -152,7 +181,9 @@ def build(chapter, outcome):
             "<script>window.MathJax={{tex:{{macros:{{PageIndex:['#1',1]}}}}}};</script><script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js'></script>"
             "<style>section.box-exercise{{border:1px solid #9bb;border-radius:6px;padding:4px 16px;margin:14px 0}}h5.box-legend{{background:#e8f1f2;margin:0 -16px 8px;padding:6px 16px}}</style></head><body style='max-width: 820px; margin: 24px auto; padding: 0 16px; font-family: Georgia, serif; line-height: 1.5;'>"
             "{b}</body></html>")
-    open(os.path.join(ROOT, "build", "preview", stem + ".html"), "w").write(wrap.format(t=stem, b=book))
+    title = page_title(bank)
+    open(os.path.join(ROOT, "build", "preview", stem + ".html"), "w").write(
+        wrap.format(t=title, b=f"<h1 style='font-size: 1.6em;'>{title}</h1>\n" + book))
     open(os.path.join(ROOT, "build", "review", f"{chapter}-{outcome}-review.html"), "w").write(
         wrap.format(t=f"{outcome} review", b=page(review=True)))
     pk = write_packet(ROOT, chapter, bank, outputs)
