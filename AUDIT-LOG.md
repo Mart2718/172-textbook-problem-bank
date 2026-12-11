@@ -5,6 +5,7 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 | Outcome | In-house agent | ChatGPT | Status |
 |---|---|---|---|
+| FN3 | ✅ Dec 11, 2026: 7 ✅ / 3 ⚠️ / 0 ❌, ⚠️ fixed | Pending | Draft (bridge proposed) |
 | FN1 | ✅ Nov 17, 2026: 8 ✅ / 2 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 6 ✅ / 4 ⚠️ (wording) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 | FN2 | ✅ Nov 17, 2026: 9 ✅ / 1 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 7 ✅ / 3 ⚠️ (access) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 
@@ -55,3 +56,15 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **CONVENTIONS.md:** added set notation for finite domains and ranges, "intersects," "target values," and the selected/all-points table labels.
 
 **Bridge (FN1-B-01):** approved by Dr. Romero. **Status:** all 10 set to `audited` and locked in `bank/ch1/FN1.lock.json`.
+
+## FN3: in-house audit (Dec 11, 2026)
+
+**Blind solve:** matched the key on all 10 problems, every part, including the subtle cases: the corner at (−3, 1) is not a turning point; an open end strictly above every included height means no global max; the open dot (−7, 0) is not an x-intercept, but height 0 is still in the range. Images, alt text and tables agree.
+
+**Fixed after the audit:**
+- **Spot the Slip:** the stem said the student listed "the local and global extrema" while omitting the global minimum, which could count as a second slip. It now says "the local extrema and the global maximum," so there is exactly one error.
+- **Word-description problem:** added "Its graph is one unbroken curve"; "lowest point" became "turning point" so the stem doesn't give away the global minimum.
+- **Bridge:** now says **secant** slopes; the claim about the whole line is tied to the vertex, since four secant slopes alone can't show it; the calculus note distinguishes secant slopes from the tangent slope (derivative).
+- **Wording:** the occurs-at-vs-value problem asks the comparison first (no giveaway); every interval question says "open intervals of x-values"; the sketch check line adds "or cross the x-axis."
+
+**Noted, no change:** the sketch criteria imply a hidden constraint (for example, no extra x-intercepts), which the key's check line now names.

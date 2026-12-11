@@ -42,3 +42,15 @@ This is an AI-assisted code-level review, not a compliance certification and not
   - Piecewise segments have closed dots at their outer ends.
   - Alt text no longer repeats the "Graph A" label.
 - **Still needs testing in LibreTexts:** keyboard and screen-reader operation of the toggles; MathJax speech.
+
+### Section 1.2 page (FN2 + FN3), Dec 11, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none.
+- **Fixed:**
+  - **Arrow ends:** the alt text now gives where each arrowhead is and which way it points. Before, it said the graph went "past the edge of the window," which didn't match the picture.
+  - **Sketch example graphs:** no longer point to a table that doesn't exist.
+  - **Open-dot table rows:** now say "(open dot)", the same as the picture, without explaining what an open dot means.
+  - **Sketch problems:** students may describe their graph as an ordered list of points, an alternative to drawing.
+  - **Location words:** "shown below" became "the example graph follows."
+  - **Markup:** a criteria list inside `<p>` (4.1.1) is now fixed for every block element.
+- **Section pages:** multi-outcome pages tag each exercise with its outcome in the legend, list every objective, and link every CheckIt bank.
+- **Still needs live testing:** the toggles, MathJax speech, and how the lower-alpha lists are read aloud.

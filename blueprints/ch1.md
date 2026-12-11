@@ -48,8 +48,12 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 ### FN3 · Characteristics of a Function's Graph (1.2)
 | ID | Item type | Seen in |
 |---|---|---|
-| FN3.a | Sketch a graph that meets a list of criteria (domain, intercepts, extrema, monotonicity) | Q1 1.2.2a |
-| FN3.b | Read the full feature list off a graph: domain, range, intercepts, local and global extrema, increasing and decreasing intervals | Q1 1.2.2b, Mid 3A |
+| FN3.a | Sketch a graph that meets a list of criteria (domain, intercepts, extrema, monotonicity) | Q1 1.2.2a, CheckIt FN3 task 1 |
+| FN3.b | Read the full feature list off a graph: domain, range, intercepts, local and global extrema, increasing and decreasing intervals | Q1 1.2.2b, Mid 3A, CheckIt FN3 task 2 |
+| FN3.c | Where an extremum occurs vs. its value; local vs. global (a filled endpoint can be the global max) | Textbook 1.2 Activity 7 (added for the problem set) |
+| FN3.d | Constant intervals; corners that are not turning points; flat stretches have no local extrema | Textbook 1.2 Activity 9 (added) |
+| FN3.e | Unbounded (arrow) ends: domain/range with infinity, no global extremum | Textbook 1.2 Activities 3, 4, 9 (added) |
+| FN3.f | Features from a verbal description (no graph) | Textbook 1.2 Check Your Understanding 3 (added) |
 
 ### LF1 · Slope and Average Rate of Change (1.3)
 | ID | Item type | Seen in |

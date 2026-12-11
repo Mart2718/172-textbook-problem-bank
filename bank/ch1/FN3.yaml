@@ -1,0 +1,113 @@
+outcome: FN3
+title: Characteristics of a Function's Graph
+chapter: 1
+section: "1.2"
+checkit: https://tbil.org/preview/precalculus/exercises/#/bank/FN3/
+objective: "Use the graph of a function to find the domain and range in interval notation, the x- and y-intercepts, the maxima and minima, and where it is increasing and decreasing using interval notation."
+generator: fn3
+
+problems:
+  # ---- CheckIt Practice: CheckIt FN3 task 1 (sketch) and task 2 (read) ----
+  - id: FN3-F-01
+    tier: floor
+    item_type: FN3.a
+    kind: template
+    template: sketch_from_criteria
+    seed: 3
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-F-02
+    tier: floor
+    item_type: FN3.b
+    kind: template
+    template: read_graph
+    seed: 5
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-F-03
+    tier: floor
+    item_type: FN3.a
+    kind: template
+    template: sketch_from_criteria_dec
+    seed: 8
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-F-04
+    tier: floor
+    item_type: FN3.b
+    kind: template
+    template: read_graph
+    seed: 14
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Putting It Together Practice ----
+  - id: FN3-A-01
+    tier: assessment
+    item_type: FN3.c
+    kind: template
+    template: occurs_vs_value
+    seed: 2
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-A-02
+    tier: assessment
+    item_type: FN3.d
+    kind: template
+    template: flat_and_corner
+    seed: 4
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-A-03
+    tier: assessment
+    item_type: FN3.e
+    kind: template
+    template: rays_graph
+    seed: 6
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: FN3-A-04
+    tier: assessment
+    item_type: FN3.f
+    kind: template
+    template: verbal_features
+    seed: 9
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Spot the Slip ----
+  - id: FN3-S-01
+    tier: slip
+    item_type: FN3.b
+    kind: template
+    template: slip_endpoint_local
+    seed: 1
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Looking Ahead to Calculus: needs Dr. Romero's approval ----
+  - id: FN3-B-01
+    tier: bridge
+    item_type: FN3.b
+    kind: template
+    template: slope_sign_bridge
+    seed: 2
+    bridge_note: "Increasing/decreasing match the sign of the secant slopes (average rates of change) and, later, of the tangent slope (the derivative); a local extremum is where that sign changes"
+    answer: generated
+    solution: null
+    status: proposed

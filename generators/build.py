@@ -48,9 +48,10 @@ def table_meta(f):
             "Table of values for the graph")
 
 
-def render_problem(n, prob, out, review=False):
+def render_problem(n, prob, out, review=False, tag=None):
+    legend_tag = f" ({tag})" if tag else ""
     html = ['<section class="box-exercise">',
-            f'<h5 class="box-legend"><span class="lt-icon-default">Exercise \\(\\PageIndex{{{n}}}\\)</span></h5>', ""]
+            f'<h5 class="box-legend"><span class="lt-icon-default">Exercise \\(\\PageIndex{{{n}}}\\)</span>{legend_tag}</h5>', ""]
     if review:
         it = prob["item_type"]
         it = ", ".join(it) if isinstance(it, list) else it
@@ -60,8 +61,9 @@ def render_problem(n, prob, out, review=False):
             html.append("<p style=\"border: 2px dashed #b5651d; padding: 6px 10px; color: #8a4513;\">"
                         f"<strong>PROPOSED: needs your approval.</strong> Calculus idea: {prob.get('bridge_note', '')}</p>")
     stem = out["stem"]
-    if "<div" in stem:  # block content (e.g., student work) can't sit inside <p> (WCAG 4.1.1)
-        i = stem.index("<div")
+    blocks = [stem.index(t) for t in ("<div", "<ul", "<ol", "<table") if t in stem]
+    if blocks:  # block content (student work, criteria lists) can't sit inside <p> (WCAG 4.1.1)
+        i = min(blocks)
         html.append(f"<p>{stem[:i]}</p>")
         html.append(stem[i:])
     else:
@@ -91,6 +93,9 @@ def render_problem(n, prob, out, review=False):
         html.append('<ol start="1" style="list-style-type: lower-alpha;">\n'
                     + "\n".join(f"    <li>{p}</li>" for p, _ in parts) + "\n</ol>")
         ans = "\n    ".join(f"<p>{'abcdefgh'[i]}) {an}</p>" for i, (_, an) in enumerate(parts))
+    for af in out.get("answer_figures") or []:  # e.g. one example graph for a sketch problem
+        ans += (f"\n    <p><strong>{af.get('label', 'Example')}</strong></p>"
+                f"\n    <p><img alt=\"{af['alt']}\" src=\"{af['url']}\" style=\"max-width: 480px; width: 100%;\" /></p>")
     html.append("")
     html.append(ANSWER.format(body=ans))
     if prob.get("solution"):  # reserved: worked solutions appear only when filled in
@@ -104,30 +109,44 @@ def math_safe(s):
     return re.sub(r"\\\((.*?)\\\)", lambda mt: r"\(" + mt.group(1).replace("<", r"\lt ").replace(">", r"\gt ") + r"\)", s, flags=re.S)
 
 
+def _banks(b):
+    return b if isinstance(b, list) else [b]
+
+
+def _codes(banks):
+    codes = [k["outcome"] for k in banks]
+    return codes[0] if len(codes) == 1 else ", ".join(codes[:-1]) + " & " + codes[-1]
+
+
 def page_title(bank):
-    """LibreTexts page title, e.g. '1.2 FN2 Written Practice Set' (several outcomes: 'FN2 & FN3')."""
-    return f"{bank['section']} {bank['outcome']} Written Practice Set"
+    """'1.2 FN2 Written Practice Set'; several outcomes: '1.2 FN2 & FN3 Written Practice Set'."""
+    banks = _banks(bank)
+    return f"{banks[0]['section']} {_codes(banks)} Written Practice Set"
 
 
 def header(bank):
-    """Objective + self-regulated learning frame (plan / monitor). Wording mirrors the
+    """Objective(s) + self-regulated learning frame (plan / monitor). Wording mirrors the
     Learning Reflection & Self-Efficacy Report so students hear one consistent message."""
-    also = (f"<p><strong>Also practiced in this section:</strong> {bank['also_practiced']}</p>\n\n"
-            if bank.get("also_practiced") else "")
-    return (f"<h4><strong>Student Learning Objective</strong></h4>\n\n"
-            f"<p><strong>{bank['outcome']}: {bank['objective']}</strong></p>\n\n"
-            + also +
+    banks = _banks(bank)
+    many = len(banks) > 1
+    objs = "".join(f"<p><strong>{k['outcome']}: {k['objective']}</strong></p>\n\n" for k in banks)
+    also = "".join(f"<p><strong>Also practiced in this section:</strong> {k['also_practiced']}</p>\n\n"
+                   for k in banks if k.get("also_practiced"))
+    links = " and ".join(f"<a href=\"{k['checkit']}\">CheckIt {k['outcome']}</a>" for k in banks)
+    return (f"<h4><strong>Student Learning Objective{'s' if many else ''}</strong></h4>\n\n"
+            + objs + also +
             "<h4>How to Use This Set</h4>\n\n"
             "<p>This is active practice. Work each problem fully on paper <strong>before</strong> opening the Answer. "
             "Struggling first is how learning sticks. As you go, mark each problem "
             "<strong>&#10003; got it</strong>, <strong>? unsure</strong>, or <strong>&#10007; not yet</strong>.</p>\n\n"
-            "<p><strong>CheckIt Practice</strong> matches the CheckIt problems for this outcome. "
+            f"<p><strong>CheckIt Practice</strong> matches the CheckIt problems for {'these outcomes' if many else 'this outcome'}. "
             "<strong>Putting It Together Practice</strong> uses the same skills in multi-part problems and new formats. "
             "<strong>Spot the Slip</strong> asks you to find and fix an error. "
             "<strong>Looking Ahead to Calculus</strong> shows where an idea is headed. "
-            f"For unlimited practice with new numbers, use <a href=\"{bank['checkit']}\">CheckIt {bank['outcome']}</a>.</p>\n\n"
+            + (f"Each exercise is labeled with its outcome. " if many else "")
+            + f"For unlimited practice with new numbers, use {links}.</p>\n\n"
             "<h4>Before You Start</h4>\n\n"
-            "<p>How confident are you with this outcome right now: <em>ready</em>, <em>getting there</em>, "
+            f"<p>How confident are you with {'these outcomes' if many else 'this outcome'} right now: <em>ready</em>, <em>getting there</em>, "
             "or <em>not there yet</em>? Write it at the top of your paper. You will compare at the end.</p>")
 
 
@@ -142,6 +161,13 @@ def footer(bank):
             "watch a video, use AI to troubleshoot (not to get the answer), visit the Math Center, "
             "or compare steps with a classmate.</li>\n"
             "</ul>")
+
+
+PREVIEW_WRAP = ("<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>{t}</title>"
+                "<meta name='viewport' content='width=device-width, initial-scale=1'>"
+                "<script>window.MathJax={{tex:{{macros:{{PageIndex:['#1',1]}}}}}};</script><script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js'></script>"
+                "<style>section.box-exercise{{border:1px solid #9bb;border-radius:6px;padding:4px 16px;margin:14px 0}}h5.box-legend{{background:#e8f1f2;margin:0 -16px 8px;padding:6px 16px}}</style></head><body style='max-width: 820px; margin: 24px auto; padding: 0 16px; font-family: Georgia, serif; line-height: 1.5;'>"
+                "{b}</body></html>")
 
 
 def build(chapter, outcome):
@@ -176,7 +202,8 @@ def build(chapter, outcome):
     os.makedirs(os.path.join(ROOT, "build", "preview"), exist_ok=True)
     book = page(review=False)
     open(os.path.join(ROOT, "build", "book", stem + ".html"), "w").write(book + "\n")
-    wrap = ("<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>{t}</title>"
+    wrap = PREVIEW_WRAP
+    _unused = ("<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>{t}</title>"
             "<meta name='viewport' content='width=device-width, initial-scale=1'>"
             "<script>window.MathJax={{tex:{{macros:{{PageIndex:['#1',1]}}}}}};</script><script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js'></script>"
             "<style>section.box-exercise{{border:1px solid #9bb;border-radius:6px;padding:4px 16px;margin:14px 0}}h5.box-legend{{background:#e8f1f2;margin:0 -16px 8px;padding:6px 16px}}</style></head><body style='max-width: 820px; margin: 24px auto; padding: 0 16px; font-family: Georgia, serif; line-height: 1.5;'>"
@@ -193,5 +220,51 @@ def build(chapter, outcome):
     return outputs
 
 
+def build_section(chapter, section):
+    """One LibreTexts page per section: every outcome whose YAML has this section,
+    under the four group headings, numbered continuously, each exercise tagged."""
+    import glob
+    banks = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "bank", chapter, "*.yaml"))):
+        bk = yaml.safe_load(open(path))
+        if str(bk["section"]) == section:
+            banks.append(bk)
+    if not banks:
+        raise SystemExit(f"no outcomes in section {section}")
+    outputs = {}
+    for bk in banks:  # per-outcome build: locks, review page and audit packet
+        outputs.update(build(chapter, bk["outcome"]))
+    many = len(banks) > 1
+
+    def page(review):
+        body = [header(banks)]
+        n = 0
+        for tier, label, desc in TIERS:
+            probs = [(bk, p) for bk in banks for p in bk["problems"]
+                     if p["tier"] == tier and (review or p["status"] != "proposed")]
+            if not probs:
+                continue
+            body.append(f"\n<h4>{label}</h4>\n\n<p><em>{desc}</em></p>\n")
+            for bk, p in probs:
+                n += 1
+                body.append(render_problem(n, p, outputs[p["id"]], review, tag=bk["outcome"] if many else None))
+        body.append(footer(banks[0]))
+        return "\n\n".join(body)
+
+    stem = f"{chapter}-{section}"
+    title = page_title(banks)
+    book = page(review=False)
+    open(os.path.join(ROOT, "build", "book", stem + ".html"), "w").write(book + "\n")
+    wrap = PREVIEW_WRAP
+    open(os.path.join(ROOT, "build", "preview", stem + ".html"), "w").write(
+        wrap.format(t=title, b=f"<h1 style='font-size: 1.6em;'>{title}</h1>\n" + book))
+    open(os.path.join(ROOT, "build", "review", f"{stem}-review.html"), "w").write(
+        wrap.format(t=f"{title} (review)", b=f"<h1 style='font-size: 1.6em;'>{title} (review copy)</h1>\n" + page(review=True)))
+    print(f"SECTION {title}: build/book/{stem}.html")
+
+
 if __name__ == "__main__":
-    build(sys.argv[1], sys.argv[2])
+    if "." in sys.argv[2]:
+        build_section(sys.argv[1], sys.argv[2])
+    else:
+        build(sys.argv[1], sys.argv[2])

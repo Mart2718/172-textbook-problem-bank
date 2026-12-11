@@ -63,6 +63,8 @@ def to_md(s):
     """HTML + MathJax \\( \\) -> Markdown with $ $ math."""
     s = s.replace(r"\(", "$").replace(r"\)", "$")
     s = re.sub(r"<table.*?</table>", _table_md, s, flags=re.S)
+    s = re.sub(r"<li[^>]*>", "\n- ", s)
+    s = re.sub(r"</ul>", "\n\n", s)
     s = re.sub(r"<div[^>]*>", "\n\n> ", s)
     s = re.sub(r"<br\s*/?>", "  \n> ", s)
     s = re.sub(r"</?(em)>", "*", s)
@@ -115,6 +117,15 @@ def write_packet(root, chapter, bank, outputs):
         K.append(f"\n---\n\n## Problem {n}  \n`{p['id']}` · {TIER_NAME[p['tier']]} · item type {it}\n")
         if p.get("bridge_note"):
             K.append(f"\n*Calculus idea:* {p['bridge_note']}\n")
+        for j, af in enumerate(o.get("answer_figures") or []):
+            fname = f"key-problem-{n:02d}{'abcdefgh'[j]}.png"
+            kdir = os.path.join(out_dir, "key-figures")  # kept apart: the blind solver never sees these
+            os.makedirs(kdir, exist_ok=True)
+            shutil.copy(os.path.join(root, "figures", af["file"]), os.path.join(kdir, fname))
+            K.append(f"\n**{af.get('label', 'Example')}** (`key-figures/{fname}`). *Alt text:* {af['alt']}\n")
+        if len(o["parts"]) == 1:
+            K.append("\n" + to_md(o["parts"][0][1]) + "\n")
+            continue
         K.append("\n" + "\n\n".join(f"{letters[i]}) {to_md(a)}" for i, (_, a) in enumerate(o["parts"])) + "\n")
     open(os.path.join(out_dir, "problems.md"), "w").write("".join(P))
     open(os.path.join(out_dir, "key.md"), "w").write("".join(K))

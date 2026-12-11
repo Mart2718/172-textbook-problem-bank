@@ -11,6 +11,8 @@ from fractions import Fraction
 import os
 import random
 
+import numpy as np
+
 import sympy as sp
 import matplotlib
 matplotlib.use("Agg")
@@ -172,3 +174,55 @@ def html_table(headers, rows, caption):
     body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
     return (f"<table border=\"1\" cellpadding=\"8\"><caption>{caption}</caption>"
             f"<thead><tr>{th}</tr></thead><tbody>{body}</tbody></table>")
+
+
+# ---------------------------------------------------------------------------
+# FN3: polyline graphs with filled / open / arrow ends
+# ---------------------------------------------------------------------------
+def plot_features(points, ends, fname, name, chapter="ch1"):
+    """points: [(x, y), ...] integer/half vertices. ends: (left, right), each
+    'closed' | 'open' | 'ray' (a ray continues the end segment with an arrow)."""
+    from matplotlib.patches import FancyArrowPatch
+    xs = [p[0] for p in points]
+    ys = [p[1] for p in points]
+    ext = 1.6
+    x0, y0, x1, y1 = list(points[0]) + list(points[-1])
+    draw = [list(p) for p in points]
+    if ends[0] == "ray":
+        (ax_, ay_), (bx_, by_) = points[0], points[1]
+        draw.insert(0, [ax_ - (bx_ - ax_) / abs(bx_ - ax_) * ext, ay_ - (by_ - ay_) / abs(bx_ - ax_) * ext])
+    if ends[1] == "ray":
+        (ax_, ay_), (bx_, by_) = points[-2], points[-1]
+        draw.append([bx_ + (bx_ - ax_) / abs(bx_ - ax_) * ext, by_ + (by_ - ay_) / abs(bx_ - ax_) * ext])
+    dxs = [p[0] for p in draw]; dys = [p[1] for p in draw]
+    xmin, xmax = int(np.floor(min(dxs + [0]))) - 1, int(np.ceil(max(dxs + [0]))) + 1
+    ymin, ymax = int(np.floor(min(dys + [0]))) - 1, int(np.ceil(max(dys + [0]))) + 1
+    fig, ax = plt.subplots(figsize=((xmax - xmin) * 0.42, (ymax - ymin) * 0.42), dpi=200)
+    ax.set_xlim(xmin, xmax); ax.set_ylim(ymin, ymax); ax.set_aspect("equal")
+    ax.set_xticks(range(xmin, xmax + 1)); ax.set_yticks(range(ymin, ymax + 1))
+    ax.grid(True, color="#767676", linewidth=0.6)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.spines["left"].set_position("zero"); ax.spines["bottom"].set_position("zero")
+    ax.tick_params(labelsize=10)
+    ax.set_xticklabels([str(t) if t not in (0, xmin, xmax) else "" for t in range(xmin, xmax + 1)])
+    ax.set_yticklabels([str(t) if t not in (0, ymin, ymax) else "" for t in range(ymin, ymax + 1)])
+    ax.plot(dxs, dys, color="#1f4fbf", linewidth=2.4, solid_capstyle="butt", zorder=3)
+    for side, (px, py) in (("left", draw[0]), ("right", draw[-1])):
+        e = ends[0] if side == "left" else ends[1]
+        if e == "ray":
+            q = draw[1] if side == "left" else draw[-2]
+            ax.add_patch(FancyArrowPatch((q[0], q[1]), (px, py), arrowstyle="-|>", mutation_scale=16,
+                                         color="#1f4fbf", linewidth=2.4, zorder=4))
+    if ends[0] != "ray":
+        ax.plot([x0], [y0], "o", markersize=7, zorder=5, color="#1f4fbf",
+                markerfacecolor="#1f4fbf" if ends[0] == "closed" else "white", markeredgewidth=2)
+    if ends[1] != "ray":
+        ax.plot([x1], [y1], "o", markersize=7, zorder=5, color="#1f4fbf",
+                markerfacecolor="#1f4fbf" if ends[1] == "closed" else "white", markeredgewidth=2)
+    ax.text(xmax - 0.2, 0.25, "x", fontsize=12, ha="right")
+    ax.text(0.25, ymax - 0.3, "y", fontsize=12, va="top")
+    ax.set_title(f"Graph of {name}", fontsize=12)
+    f = _save(fig, fname, chapter)
+    f["window"] = (xmin, xmax, ymin, ymax)
+    return f

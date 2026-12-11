@@ -40,7 +40,8 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | **boundary value** (piecewise) | break point, cut | S2 |
 | input / output (with x-value / y-value as a gloss) | argument, image | S2 |
 | closed (filled) dot / open (hollow) dot | solid/empty circle | S2 |
-| local max/min; global max/min | relative/absolute ⚑ confirm | S2 |
+| local max/min; global max/min (the book notes "absolute"/"relative" as other names) | relative/absolute as the main terms | S2, textbook 1.2 (confirmed Dec 11, 2026) |
+| max/min **occurs at** \(x = c\); max/min **value** is \(f(c)\); the point \((c, f(c))\) records both | "the max is \(x = c\)" | Textbook 1.2 |
 | **intersects** (vertical line test) | "crosses", "hits" (isolated points and endpoints must count) | FN1 audit |
 | **target values** (right oval of a mapping); **range** = values with an incoming arrow | "outputs" for the whole right oval | FN1 audit |
 | **secant line** (through two points) vs **tangent line** (the limit) | "a line" for either | FN2 audit |
@@ -50,6 +51,11 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 ## Course rules that answers must respect
 
 - An **endpoint is never a local max or min**; a filled endpoint **can** be the global max or min. An open dot is never reached, so it can't be either. (S2)
+- **Local extrema are strict:** higher (or lower) than the outputs at all other sufficiently close inputs on both sides. Points on a flat stretch are not local extrema. (Textbook 1.2)
+- **Corners are not turns:** where the graph changes steepness but keeps going the same direction, there's no extremum. (CheckIt FN3 support audit)
+- **Ties go to the turning point:** a global extremum is "none" only when an open end is strictly beyond every included height. (CheckIt FN3 support audit)
+- **Increasing, decreasing and constant intervals** are open intervals of \(x\)-values, read left to right, joined with \(\cup\), even at a filled dot. (S1, S2, textbook 1.2)
+- **Range with an open end:** before excluding an open dot's height, check whether an included point elsewhere reaches it. (Textbook 1.2)
 - Tables of points: "Selected points" for continuous graphs (a sample can show a failure, but can't prove a pass); "All plotted points" for graphs of isolated points. (FN1 audit)
 - Graph sketches meeting criteria: "Answers will vary," with one example graph. (S1)
 - Angle graphs: sides are rays with arrowheads; segments ending in a dot only on a unit circle with a marked point. (course rule)
