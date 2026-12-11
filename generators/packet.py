@@ -130,3 +130,103 @@ def write_packet(root, chapter, bank, outputs):
     open(os.path.join(out_dir, "problems.md"), "w").write("".join(P))
     open(os.path.join(out_dir, "key.md"), "w").write("".join(K))
     return out_dir
+
+
+# ---------------------------------------------------------------------------
+# Whole-page review file: everything a student sees, in Markdown, with a
+# review prompt for an outside reviewer (math, instructions, formatting).
+# ---------------------------------------------------------------------------
+def _frame_md(s):
+    """Header/footer HTML -> Markdown (headings, links, lists, emphasis)."""
+    s = re.sub(r"<h4>(?:<strong>)?(.*?)(?:</strong>)?</h4>", r"\n### \1\n", s)
+    s = re.sub(r'<a href="([^"]+)">(.*?)</a>', r"[\2](\1)", s)
+    s = s.replace("&#10003;", "✓").replace("&#10007;", "✗")
+    s = to_md(s)
+    s = "\n".join(line.strip() for line in s.split("\n"))   # no stray indentation (would render as code)
+    return re.sub(r"\n{3,}", "\n\n", s).strip()
+
+
+REVIEW_PROMPT = """You are reviewing one page of a community college precalculus textbook (Math 172 at
+Santa Ana College; book: *Building Toward Calculus*, LibreTexts). Many students are first-generation.
+The page is a **Written Practice Set**: students work each problem on paper, then open a hidden
+Answer to check. Short answers only (no worked solutions) is intentional.
+
+The page text below is exactly what students see, converted to Markdown. Graphs are attached as
+image files named in each exercise; each also shows the alt text a screen-reader student hears and,
+for most graphs, a table of values that sits in a collapsed toggle under the graph.
+The course conventions sheet (CONVENTIONS.md) is attached too.
+
+Please review three things:
+
+1. **Math content.** Solve every problem yourself before reading its Answer, then compare. Flag any
+   answer that is wrong, incomplete, or not the only correct answer, and any problem with no valid
+   answer. For graphs, check the image, the alt text and the table agree.
+2. **Math instructions.** Is every prompt clear to a first-year student? Flag wording a student could
+   read two ways, a missing instruction (for example, which notation to use), a part that gives away
+   another part, and anything beyond the stated learning objective.
+3. **Text formatting.** Consistent notation and style across the page, following CONVENTIONS.md:
+   interval notation, ordered pairs in parentheses, answers listed smallest first, consistent
+   capitalization and punctuation, parallel wording of similar prompts, lettering of parts, and
+   typos.
+
+Report one row per issue:
+
+| Location (Exercise/part or section) | Category (Math / Instructions / Formatting / Accessibility) | Issue | Suggested fix | Severity (must fix / should fix / optional) |
+
+End with counts by category and a one-line overall verdict. If you find nothing in a category, say so.
+"""
+
+
+def write_page_review(root, chapter, banks, outputs, tiers, header_html, footer_html, title, stem):
+    """build/review-md/<stem>-page-review.md plus a zip with the figures it names."""
+    import zipfile
+    out_dir = os.path.join(root, "build", "review-md")
+    os.makedirs(out_dir, exist_ok=True)
+    md = [f"# Page review: {title}\n", REVIEW_PROMPT, "\n---\n", f"# {title}\n", "*(Page text as students see it.)*\n",
+          _frame_md(header_html) + "\n"]
+    figs = []
+    n = 0
+    many = len(banks) > 1
+    letters = "abcdefgh"
+    for tier, label, desc in tiers:
+        probs = [(bk, p) for bk in banks for p in bk["problems"] if p["tier"] == tier and p["status"] != "proposed"]
+        if not probs:
+            continue
+        md.append(f"\n## {to_md(label)}\n\n*{to_md(desc)}*\n")
+        for bk, p in probs:
+            n += 1
+            o = outputs[p["id"]]
+            tag = f" ({bk['outcome']})" if many else ""
+            md.append(f"\n### Exercise {n}{tag}\n\n{to_md(o['stem'])}\n")
+            fl = o.get("figures") or ([o["figure"]] if o.get("figure") else [])
+            for j, f in enumerate(fl):
+                fname = f"exercise-{n:02d}{letters[j] if len(fl) > 1 else ''}.png"
+                figs.append((f["file"], fname))
+                lab = f.get("label") or "Graph"
+                md.append(f"\n**{lab}:** attached image `{fname}`  \n*Alt text:* {f['alt']}\n")
+                if f.get("table"):
+                    heads = f.get("table_headers") or [r"\(x\)", f"\\({f['name']}(x)\\)"]
+                    cap = f.get("table_caption") or "Table of values"
+                    md.append(f"\n*Collapsed toggle — {to_md(cap)}:*\n\n| " + " | ".join(to_md(h) for h in heads) + " |\n|"
+                              + "---|" * len(heads) + "\n" + "\n".join("| " + " | ".join(str(c) for c in r) + " |" for r in f["table"]) + "\n")
+            if len(o["parts"]) == 1:
+                md.append(f"\n{to_md(o['parts'][0][0])}\n")
+                ans = to_md(o["parts"][0][1])
+            else:
+                md.append("\n" + "\n\n".join(f"{letters[i]}. {to_md(q)}" for i, (q, _) in enumerate(o["parts"])) + "\n")
+                ans = "\n\n".join(f"{letters[i]}) {to_md(a)}" for i, (_, a) in enumerate(o["parts"]))
+            md.append(f"\n**Answer** *(hidden until the student clicks it)*:\n\n{ans}\n")
+            for j, af in enumerate(o.get("answer_figures") or []):
+                fname = f"exercise-{n:02d}-answer.png"
+                figs.append((af["file"], fname))
+                md.append(f"\n**{af.get('label', 'Example')}** (inside the Answer): attached image `{fname}`  \n*Alt text:* {af['alt']}\n")
+    md.append("\n" + _frame_md(footer_html) + "\n")
+    path = os.path.join(out_dir, f"{stem}-page-review.md")
+    open(path, "w").write(re.sub(r"\n{3,}", "\n\n", "".join(md)))
+    zpath = os.path.join(out_dir, f"{stem}-page-review.zip")
+    with zipfile.ZipFile(zpath, "w") as z:
+        z.write(path, os.path.basename(path))
+        z.write(os.path.join(root, "CONVENTIONS.md"), "CONVENTIONS.md")
+        for src, name in figs:
+            z.write(os.path.join(root, "figures", src), f"figures/{name}")
+    return path, zpath

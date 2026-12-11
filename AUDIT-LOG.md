@@ -5,7 +5,7 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 | Outcome | In-house agent | ChatGPT | Status |
 |---|---|---|---|
-| FN3 | ✅ Dec 11, 2026: 7 ✅ / 3 ⚠️ / 0 ❌, ⚠️ fixed | Pending | Draft (bridge proposed) |
+| FN3 | ✅ Dec 11, 2026: 7 ✅ / 3 ⚠️ / 0 ❌, ⚠️ fixed | Pending | Draft (bridge approved Dec 11) |
 | FN1 | ✅ Nov 17, 2026: 8 ✅ / 2 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 6 ✅ / 4 ⚠️ (wording) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 | FN2 | ✅ Nov 17, 2026: 9 ✅ / 1 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 7 ✅ / 3 ⚠️ (access) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 

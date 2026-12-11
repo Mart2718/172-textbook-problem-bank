@@ -110,4 +110,4 @@ problems:
     bridge_note: "Increasing/decreasing match the sign of the secant slopes (average rates of change) and, later, of the tangent slope (the derivative); a local extremum is where that sign changes"
     answer: generated
     solution: null
-    status: proposed
+    status: draft          # bridge approved by Dr. Romero, Dec 11 2026

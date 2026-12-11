@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from common import rng_for  # noqa: E402
-from packet import check_lock, write_packet  # noqa: E402
+from packet import check_lock, write_packet, write_page_review  # noqa: E402
 
 TIERS = [
     ("floor", "CheckIt Practice", "Same kinds of questions, wording, and answer forms as CheckIt."),
@@ -214,6 +214,9 @@ def build(chapter, outcome):
     open(os.path.join(ROOT, "build", "review", f"{chapter}-{outcome}-review.html"), "w").write(
         wrap.format(t=f"{outcome} review", b=page(review=True)))
     pk = write_packet(ROOT, chapter, bank, outputs)
+    rv, _ = write_page_review(ROOT, chapter, [bank], outputs, TIERS, header(bank), footer(bank), title,
+                              f"{chapter}-{bank['section']}-{outcome}")
+    print(f"page review: {os.path.relpath(rv, ROOT)}")
     print(f"audit packet: {os.path.relpath(pk, ROOT)}")
     print(f"built {stem}: {sum(p['status'] != 'proposed' for p in bank['problems'])} problems in book, "
           f"{sum(p['status'] == 'proposed' for p in bank['problems'])} proposed")
@@ -260,6 +263,7 @@ def build_section(chapter, section):
         wrap.format(t=title, b=f"<h1 style='font-size: 1.6em;'>{title}</h1>\n" + book))
     open(os.path.join(ROOT, "build", "review", f"{stem}-review.html"), "w").write(
         wrap.format(t=f"{title} (review)", b=f"<h1 style='font-size: 1.6em;'>{title} (review copy)</h1>\n" + page(review=True)))
+    write_page_review(ROOT, chapter, banks, outputs, TIERS, header(banks), footer(banks[0]), title, stem)
     print(f"SECTION {title}: build/book/{stem}.html")
 
 

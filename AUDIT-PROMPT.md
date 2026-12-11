@@ -1,5 +1,12 @@
 # Math Content Audit: Reviewer Instructions
 
+Every build makes **two** review files. Use both:
+
+| File | What it checks | How |
+|---|---|---|
+| `build/audit/<ch>-<OUTCOME>/` (problems.md + key.md) | **Math correctness**, solved blind | The two-step process below |
+| `build/review-md/<page>-page-review.md` (+ `.zip` with figures and CONVENTIONS.md) | **The whole page as students see it**: math content, math instructions, text formatting | Upload the zip's files to ChatGPT in one message; the review prompt is at the top of the .md |
+
 Use these instructions for **every** outcome's audit packet (`build/audit/<chapter>-<OUTCOME>/`). They work for ChatGPT, a separate Claude agent, or a human colleague.
 
 ## How to run it (two messages)
