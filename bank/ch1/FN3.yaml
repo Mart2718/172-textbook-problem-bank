@@ -5,6 +5,7 @@ section: "1.2"
 checkit: https://tbil.org/preview/precalculus/exercises/#/bank/FN3/
 objective: "Use the graph of a function to find the domain and range in interval notation, the x- and y-intercepts, the maxima and minima, and where it is increasing and decreasing using interval notation."
 generator: fn3
+reminder: "A <strong>local maximum</strong> (or <strong>minimum</strong>) is at an interior point whose output is higher (or lower) than the outputs at all other nearby inputs on <em>both</em> sides. So endpoints and points on a flat stretch are never local extrema, but a filled endpoint <em>can</em> give the global maximum or minimum. Report increasing, decreasing and constant intervals as open intervals of \\(x\\)-values."
 
 problems:
   # ---- CheckIt Practice: CheckIt FN3 task 1 (sketch) and task 2 (read) ----
@@ -16,7 +17,7 @@ problems:
     seed: 3
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-F-02
     tier: floor
@@ -26,7 +27,7 @@ problems:
     seed: 5
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-F-03
     tier: floor
@@ -36,7 +37,7 @@ problems:
     seed: 8
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-F-04
     tier: floor
@@ -46,7 +47,7 @@ problems:
     seed: 14
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   # ---- Putting It Together Practice ----
   - id: FN3-A-01
@@ -57,7 +58,7 @@ problems:
     seed: 2
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-A-02
     tier: assessment
@@ -67,7 +68,7 @@ problems:
     seed: 4
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-A-03
     tier: assessment
@@ -77,7 +78,7 @@ problems:
     seed: 6
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   - id: FN3-A-04
     tier: assessment
@@ -87,7 +88,7 @@ problems:
     seed: 9
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   # ---- Spot the Slip ----
   - id: FN3-S-01
@@ -98,7 +99,7 @@ problems:
     seed: 1
     answer: generated
     solution: null
-    status: draft
+    status: audited
 
   # ---- Looking Ahead to Calculus: needs Dr. Romero's approval ----
   - id: FN3-B-01
@@ -110,4 +111,4 @@ problems:
     bridge_note: "Increasing/decreasing match the sign of the secant slopes (average rates of change) and, later, of the tangent slope (the derivative); a local extremum is where that sign changes"
     answer: generated
     solution: null
-    status: draft          # bridge approved by Dr. Romero, Dec 11 2026
+    status: audited        # bridge approved by Dr. Romero, Dec 11 2026

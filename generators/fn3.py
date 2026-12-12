@@ -172,7 +172,7 @@ def value_table(F):
     while t <= pts[-1][0]:
         v = num(F["y_at"](t))
         if t == pts[0][0] and L == "open" or t == pts[-1][0] and R == "open":
-            v = f"{v} (open dot)"
+            v = f"undefined (open dot at ({num(t)}, {v}))"
         rows.append((num(t), v))
         t += Fr(1, 2)
     return rows
@@ -314,13 +314,13 @@ def sketch_from_criteria(rng, fname_tag, give="increasing"):
     answer = (f"Answers will vary. One example: connect the points {', '.join(m(pt(p)) for p in F['pts'])} with straight segments, "
               f"using {'a filled' if F['ends'][0] == 'closed' else 'an open'} dot at the left end and "
               f"{'a filled' if F['ends'][1] == 'closed' else 'an open'} dot at the right end (the example graph follows). "
-              f"Check: the graph must also be {other} on {m(union_tex(F['dec'] if give == 'increasing' else F['inc']))}, "
-              f"and it can't turn or cross the {m('x')}-axis anywhere else.")
+              f"In this example, {m('f')} is also {other} on {m(union_tex(F['dec'] if give == 'increasing' else F['inc']))}. "
+              f"Check your own sketch against every criterion in the list.")
     return {"stem": ("On a coordinate plane large enough to show every feature, sketch the graph " + m("y = f(x)") +
                      " of a function that meets <em>all</em> of the following criteria. Label and briefly explain how each "
                      "criterion is visible on your graph. (You do not need a formula.)" + lst),
             "parts": [("Sketch the graph. (You may instead describe it as an ordered list of points, saying which "
-                       "endpoints are open or filled.)", answer)],
+                       "endpoints are open or filled and how consecutive points are connected, for example by straight segments.)", answer)],
             "figures": [], "answer_figures": [fig], "F": F}
 
 
@@ -366,19 +366,37 @@ def flat_and_corner(rng, fname_tag):
     F = _make(rng, pat, (rng.choice(["closed", "open"]), "open"), need_xints=1, extra=ok)
     fig = _fig(F, fname_tag, G)
     s = F["slopes"]
-    corner = [F["pts"][i + 1] for i in range(len(s) - 1) if s[i] * s[i + 1] > 0 and s[i] != s[i + 1]][0]
+    ci = [i for i in range(len(s) - 1) if s[i] * s[i + 1] > 0 and s[i] != s[i + 1]][0]
+    corner, up = F["pts"][ci + 1], s[ci] > 0
     parts = [
         (f"Where is {m(G)} constant? Use open intervals of {m('x')}-values.", m(union_tex(F["con"]))),
         (f"Where is {m(G)} increasing? Where is it decreasing? Use open intervals of {m('x')}-values.",
          f"Increasing on {m(union_tex(F['inc']))}; decreasing on {m(union_tex(F['dec'])) if F['dec'] else 'nowhere'}."),
         (f"The graph changes steepness at {m(pt(corner))}. Is that point a local maximum or minimum? Explain.",
-         f"Neither. The graph keeps going the same direction on both sides of {m(pt(corner))}; it only gets steeper or "
-         "flatter. A local extremum needs a change of direction."),
-        ("List every local maximum and local minimum.",
+         f"Neither. Nearby points to the left of {m(pt(corner))} are {'lower' if up else 'higher'} and nearby points "
+         f"to the right are {'higher' if up else 'lower'}, so it is neither higher than all of its neighbors nor lower than "
+         "all of them. (The graph only changes steepness there.)"),
+        ("List every local maximum and local minimum as points.",
          f"Local max at {m(_ext_list(F['lmax']))}; local min at {m(_ext_list(F['lmin']))}. "
          "Points on the flat stretch are not local extrema, because nearby points have the same height."),
     ]
     return {"stem": f"Use the graph of {m(G + '(x)')} below.", "parts": parts, "figures": [fig], "F": F}
+
+
+def _ray_reason(F):
+    """Say what each arrow end actually does (it is unbounded in ONE direction only)."""
+    out = []
+    for side, e, s_ in (("left", F["ends"][0], F["slopes"][0]), ("right", F["ends"][1], F["slopes"][-1])):
+        if e != "ray" or s_ == 0:
+            continue
+        goes_up = (s_ > 0) == (side == "right")
+        out.append(f"The {side} arrow continues {'upward' if goes_up else 'downward'} without bound, so there is no "
+                   f"global {'maximum' if goes_up else 'minimum'}.")
+    if F["gmin"] is not None:
+        out.append(f"The lowest height the graph reaches is {m(num(F['gmin']))}.")
+    if F["gmax"] is not None:
+        out.append(f"The highest height the graph reaches is {m(num(F['gmax']))}.")
+    return " ".join(out)
 
 
 # --------------------------------------------------------------------------
@@ -395,11 +413,10 @@ def rays_graph(rng, fname_tag):
     gmax = f"global max value {m(num(F['gmax']))}" if F["gmax"] is not None else "no global max"
     gmin = f"global min value {m(num(F['gmin']))}" if F["gmin"] is not None else "no global min"
     parts = [
-        ("What is the domain?", m(interval_tex(lo, hi, lc, rc))),
-        ("What is the range?", m(interval_tex(rlo, rhi, rlc, rrc))),
+        ("What is the domain? Use interval notation.", m(interval_tex(lo, hi, lc, rc))),
+        ("What is the range? Use interval notation.", m(interval_tex(rlo, rhi, rlc, rrc))),
         ("Does the function have a global maximum? A global minimum? Explain using the arrows.",
-         f"{gmax[0].upper() + gmax[1:]}; {gmin}. An arrow that keeps rising (or falling) passes every height, so there is no "
-         "global extremum in that direction."),
+         f"{gmax[0].upper() + gmax[1:]}; {gmin}. " + _ray_reason(F)),
         (f"Where is the function increasing? Decreasing? Use open intervals of {m('x')}-values.",
          f"Increasing on {m(union_tex(F['inc'])) if F['inc'] else 'nowhere'}; decreasing on {m(union_tex(F['dec'])) if F['dec'] else 'nowhere'}."),
     ]
@@ -426,7 +443,7 @@ def verbal_features(rng):
             f"and the turning point is {m(f'({c}, {ylow})')}. Its graph is one unbroken curve. (No graph is given; sketch one if it helps.)")
     parts = [
         (f"Give the increasing and decreasing intervals as open intervals of {m('x')}-values.", f"Decreasing on {m(f'({a}, {c})')}; increasing on {m(f'({c}, {b})')}."),
-        ("Give the range.", m(f"[{ylow}, {max(ya, yb)}]")),
+        ("Give the range in interval notation.", m(f"[{ylow}, {max(ya, yb)}]")),
         ("State the global maximum and minimum: each value and where it occurs.",
          f"Global max value {m(max(ya, yb))}, at {m(f'x = {hiP[0]}')} (a filled endpoint); global min value {m(ylow)}, at {m(f'x = {c}')}."),
         ("Does the function have a local maximum? Explain.",
@@ -454,7 +471,7 @@ def slip_endpoint_local(rng, fname_tag):
     parts = [
         ("Find the slip in the student's work and explain it in a sentence.",
          f"{m(pt(end))} is an endpoint, and an endpoint is never a local maximum or minimum: there are no points on its right to compare with."),
-        ("Give the corrected list of local maxima.", f"Only {m(pt(lm))}. (The endpoint {m(pt(end))} is still the global maximum.)"),
+        ("Give the corrected list of local maxima.", f"Only {m(pt(lm))}. (The global maximum value is still {m(num(end[1]))}, attained at {m('x = ' + num(end[0]))}.)"),
     ]
     return {"stem": f"A student listed the local extrema and the global maximum of {m(G + '(x)')}, graphed below.{work}",
             "parts": parts, "figures": [fig], "F": F}
@@ -483,7 +500,9 @@ def slope_sign_bridge(rng):
          f"Negative on the intervals to the left of {m(c0)}, positive on those to the right: the graph is falling, then rising. "
          f"(The graph is a parabola with vertex {m(f'({c0}, {k})')}, so in fact {m(F_)} is decreasing on {m(f'(-\\infty, {c0})')} and increasing on {m(f'({c0}, \\infty)')}.)"),
         (f"What feature of the graph is at {m(f'x = {c0}')}?",
-         f"A local minimum, which here is also the global minimum and the vertex, {m(f'({c0}, {k})')}: the secant slopes change from negative to positive there."),
+         f"A local minimum, which here is also the global minimum: the vertex {m(f'({c0}, {k})')}. Since {m(f'(x - {c0})^2 \\ge 0')}, "
+         f"{m(F_ + f'(x) \\ge {k}')} with equality only at {m(f'x = {c0}')}. The secant slopes changing from negative to positive "
+         "on the sampled intervals is what this looks like up close."),
     ]
     return {"stem": f"Let {m(F_ + '(x) = ' + sp.latex(f))}.", "parts": parts, "figures": [],
             "bridge_note": "Increasing/decreasing match the sign of the secant slopes (average rates of change) and, later, of the tangent slope (the derivative); a local extremum is where that sign changes"}

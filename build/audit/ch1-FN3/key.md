@@ -11,7 +11,7 @@ Answer key. Compare it with your own solutions only after solving.
 
 **One example graph** (`key-figures/key-problem-01a.png`). *Alt text:* Graph of f. Starting at a filled dot at (-4, 0), the graph goes in straight segments to (-2, 1), (0, -1), (2, 1), ending at a filled dot at (4, 0). Grid lines are 1 unit apart; the x-axis is shown from -5 to 5 and the y-axis from -2 to 2.
 
-Answers will vary. One example: connect the points $(-4, 0)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, $(4, 0)$ with straight segments, using a filled dot at the left end and a filled dot at the right end (the example graph follows). Check: the graph must also be decreasing on $(-2, 0) \cup (2, 4)$, and it can't turn or cross the $x$-axis anywhere else.
+Answers will vary. One example: connect the points $(-4, 0)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, $(4, 0)$ with straight segments, using a filled dot at the left end and a filled dot at the right end (the example graph follows). In this example, $f$ is also decreasing on $(-2, 0) \cup (2, 4)$. Check your own sketch against every criterion in the list.
 
 ---
 
@@ -41,7 +41,7 @@ h) $(-5, -1) \cup (1, 2)$
 
 **One example graph** (`key-figures/key-problem-03a.png`). *Alt text:* Graph of f. Starting at a filled dot at (-5, 2), the graph goes in straight segments to (-3, 3), (-1, -1), (0, 1), ending at an open dot at (2, -1). Grid lines are 1 unit apart; the x-axis is shown from -6 to 3 and the y-axis from -2 to 4.
 
-Answers will vary. One example: connect the points $(-5, 2)$, $(-3, 3)$, $(-1, -1)$, $(0, 1)$, $(2, -1)$ with straight segments, using a filled dot at the left end and an open dot at the right end (the example graph follows). Check: the graph must also be increasing on $(-5, -3) \cup (-1, 0)$, and it can't turn or cross the $x$-axis anywhere else.
+Answers will vary. One example: connect the points $(-5, 2)$, $(-3, 3)$, $(-1, -1)$, $(0, 1)$, $(2, -1)$ with straight segments, using a filled dot at the left end and an open dot at the right end (the example graph follows). In this example, $f$ is also increasing on $(-5, -3) \cup (-1, 0)$. Check your own sketch against every criterion in the list.
 
 ---
 
@@ -86,7 +86,7 @@ a) $(-8, -6)$
 
 b) Increasing on $(-6, -3) \cup (-1, 1)$; decreasing on $(-3, -1)$.
 
-c) Neither. The graph keeps going the same direction on both sides of $(-5, -1)$; it only gets steeper or flatter. A local extremum needs a change of direction.
+c) Neither. Nearby points to the left of $(-5, -1)$ are lower and nearby points to the right are higher, so it is neither higher than all of its neighbors nor lower than all of them. (The graph only changes steepness there.)
 
 d) Local max at $(-3, 3)$; local min at $(-1, 1)$. Points on the flat stretch are not local extrema, because nearby points have the same height.
 
@@ -99,7 +99,7 @@ a) $(-\infty, \infty)$
 
 b) $(-\infty, \infty)$
 
-c) No global max; no global min. An arrow that keeps rising (or falling) passes every height, so there is no global extremum in that direction.
+c) No global max; no global min. The left arrow continues downward without bound, so there is no global minimum. The right arrow continues upward without bound, so there is no global maximum.
 
 d) Increasing on $(-\infty, -5) \cup (-3, \infty)$; decreasing on $(-5, -3)$.
 
@@ -123,7 +123,7 @@ d) No. The graph only changes direction once, at a low point; the only other can
 
 a) $(1, 7)$ is an endpoint, and an endpoint is never a local maximum or minimum: there are no points on its right to compare with.
 
-b) Only $(-3, 4)$. (The endpoint $(1, 7)$ is still the global maximum.)
+b) Only $(-3, 4)$. (The global maximum value is still $7$, attained at $x = 1$.)
 
 ---
 
@@ -136,4 +136,4 @@ a) $[0, \frac{1}{2}]$: $- \frac{3}{2}$; $[\frac{1}{2}, 1]$: $- \frac{1}{2}$; $[1
 
 b) Negative on the intervals to the left of $1$, positive on those to the right: the graph is falling, then rising. (The graph is a parabola with vertex $(1, -3)$, so in fact $f$ is decreasing on $(-\infty, 1)$ and increasing on $(1, \infty)$.)
 
-c) A local minimum, which here is also the global minimum and the vertex, $(1, -3)$: the secant slopes change from negative to positive there.
+c) A local minimum, which here is also the global minimum: the vertex $(1, -3)$. Since $(x - 1)^2 \ge 0$, $f(x) \ge -3$ with equality only at $x = 1$. The secant slopes changing from negative to positive on the sampled intervals is what this looks like up close.

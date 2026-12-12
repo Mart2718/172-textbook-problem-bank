@@ -1,0 +1,52 @@
+{
+  "FN3-A-01": {
+    "seed": 2,
+    "sha256": "79b722026c39e65072460b032f7f701484186cac610eeac9c412270bf5636534",
+    "template": "occurs_vs_value"
+  },
+  "FN3-A-02": {
+    "seed": 4,
+    "sha256": "e7235bb0834e8450950738b466094d8d4877492de726671edf482e4e1503e22c",
+    "template": "flat_and_corner"
+  },
+  "FN3-A-03": {
+    "seed": 6,
+    "sha256": "2d3011f17f5839acc286c08f2a41cd02d6c2e492de6b9267001c31ebd603a314",
+    "template": "rays_graph"
+  },
+  "FN3-A-04": {
+    "seed": 9,
+    "sha256": "678df17002eb51cd12a817bf8198584209d34ea2eaa93eaea4a41d17b47c87ed",
+    "template": "verbal_features"
+  },
+  "FN3-B-01": {
+    "seed": 2,
+    "sha256": "3b62ff10d439e9110369d66a9dbc5fda6e20742fffcfcbe1b56f5d023ec0eee6",
+    "template": "slope_sign_bridge"
+  },
+  "FN3-F-01": {
+    "seed": 3,
+    "sha256": "cf1b976402a21ec17d10682bd48a09fb6be83e641c3849f2900d944e5e8ab838",
+    "template": "sketch_from_criteria"
+  },
+  "FN3-F-02": {
+    "seed": 5,
+    "sha256": "526973c1534d21b6c9ecea3165b40f2958ad0ccdd6c9383508078e8af6061ca1",
+    "template": "read_graph"
+  },
+  "FN3-F-03": {
+    "seed": 8,
+    "sha256": "f5e991bbd423cf47e0932aeac9ebfe6138c96224b655fe57c7838143f1d9ddf8",
+    "template": "sketch_from_criteria_dec"
+  },
+  "FN3-F-04": {
+    "seed": 14,
+    "sha256": "50f9f79b187e3491cb609f06050e38f7f0d96471ae26a679b09af1c249cf0ca4",
+    "template": "read_graph"
+  },
+  "FN3-S-01": {
+    "seed": 1,
+    "sha256": "1a4ea08fd554833c2e128c47c0af9caa4c41b263a9fb8dcb099a38dfbccaacaf",
+    "template": "slip_endpoint_local"
+  }
+}

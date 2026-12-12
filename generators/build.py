@@ -147,14 +147,17 @@ def header(bank):
             + f"For unlimited practice with new numbers, use {links}.</p>\n\n"
             "<h4>Before You Start</h4>\n\n"
             f"<p>How confident are you with {'these outcomes' if many else 'this outcome'} right now: <em>ready</em>, <em>getting there</em>, "
-            "or <em>not there yet</em>? Write it at the top of your paper. You will compare at the end.</p>")
+            "or <em>not there yet</em>? Write it at the top of your paper. You will compare at the end.</p>"
+            + "".join("\n\n<section class=\"box-note\">\n<h5 class=\"box-legend\"><span class=\"lt-icon-default\">"
+                      f"Remember{' (' + k['outcome'] + ')' if many else ''}</span></h5>\n\n<p>{k['reminder']}</p>\n</section>"
+                      for k in banks if k.get("reminder")))
 
 
 def footer(bank):
     """Monitor -> reflect hand-off, using the course's hurdle types and strategies list."""
     return ("<h4>After You Finish</h4>\n\n"
             "<ul>\n"
-            "    <li><strong>Look back.</strong> For each &#10007; or ?, name the hurdle: conceptual gap, setup error, "
+            "    <li><strong>Look back.</strong> For each <strong>&#10007; not yet</strong> or <strong>? unsure</strong>, name the hurdle: conceptual gap, setup error, "
             "notation, or calculation slip.</li>\n"
             "    <li><strong>Compare.</strong> How does your confidence now compare with when you started?</li>\n"
             "    <li><strong>Choose a next step:</strong> reread the notes or textbook section, work the CheckIt problems, "

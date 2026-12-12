@@ -5,7 +5,7 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 | Outcome | In-house agent | ChatGPT | Status |
 |---|---|---|---|
-| FN3 | ✅ Dec 11, 2026: 7 ✅ / 3 ⚠️ / 0 ❌, ⚠️ fixed | Pending | Draft (bridge approved Dec 11) |
+| FN3 | ✅ Dec 11, 2026: 7 ✅ / 3 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Dec 11, 2026 (whole-page review): 0 math errors; 12 findings, 11 fixed, 1 optional kept | **Audited · locked** |
 | FN1 | ✅ Nov 17, 2026: 8 ✅ / 2 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 6 ✅ / 4 ⚠️ (wording) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 | FN2 | ✅ Nov 17, 2026: 9 ✅ / 1 ⚠️ / 0 ❌, ⚠️ fixed | ✅ Nov 17, 2026: 7 ✅ / 3 ⚠️ (access) / 0 ❌, ⚠️ fixed | **Audited · locked** |
 
@@ -68,3 +68,24 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Wording:** the occurs-at-vs-value problem asks the comparison first (no giveaway); every interval question says "open intervals of x-values"; the sketch check line adds "or cross the x-axis."
 
 **Noted, no change:** the sketch criteria imply a hidden constraint (for example, no extra x-intercepts), which the key's check line now names.
+
+## FN3: ChatGPT whole-page review (Dec 11, 2026)
+
+**Result:** all 10 exercises, all 8 figures and all 90 table rows checked; every keyed answer correct. 12 findings: 4 math wording, 5 instructions, 1 formatting, 2 accessibility.
+
+**Fixed:**
+- **Sketch keys (Ex 1, 3):** they no longer claim every valid sketch *must* be monotone elsewhere; the extra monotonicity is described as a feature of the sample.
+- **Written alternative to sketching:** students also say how consecutive points are connected.
+- **Tables at open dots:** the value is **undefined**, with the marker noted, e.g. "undefined (open dot at (−7, 0))".
+- **New "Remember" note box** before the exercises: local extrema are strict and two-sided; endpoints and flat stretches are never local extrema; a filled endpoint can be global; open intervals for increasing, decreasing and constant.
+- **Corner (Ex 6c):** the answer explains with nearby values (lower on one side, higher on the other) instead of a general rule.
+- **Ex 6d:** asks for the extrema as points.
+- **Ex 7a–b, 8b:** say "in interval notation".
+- **Arrows (Ex 7c):** the answer states what each arrow does (one goes down without bound, the other up), not "passes every height".
+- **Slip key (Ex 9b):** "global maximum value 7, attained at x = 1" (value vs. point).
+- **Bridge (Ex 10c):** the minimum is justified by the vertex, (x − 1)² ≥ 0, not by the sampled secant slopes.
+- **Footer (all pages):** "For each ✗ not yet or ? unsure" pairs each symbol with its words.
+
+**Kept (optional):** Ex 5's order. ChatGPT suggested asking location and value first; the in-house audit had asked for the comparison first, to avoid a giveaway.
+
+**Status:** all 10 FN3 problems set to `audited` and locked in `bank/ch1/FN3.lock.json`.

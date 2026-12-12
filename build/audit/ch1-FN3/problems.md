@@ -17,7 +17,7 @@ On a coordinate plane large enough to show every feature, sketch the graph $y = 
 - $f$ has a local max at $(2, 1)$
 - $f$ is increasing on $(-4, -2) \cup (0, 2)$
 
-Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled.)
+Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled and how consecutive points are connected, for example by straight segments.)
 
 ---
 
@@ -35,7 +35,7 @@ For the graph of the function $k(x)$ below, determine each feature.
 
 | $x$ | $k(x)$ |
 |---|---|
-| -7 | 0 (open dot) |
+| -7 | undefined (open dot at (-7, 0)) |
 | -6.5 | 0.5 |
 | -6 | 1 |
 | -5.5 | 1.5 |
@@ -84,7 +84,7 @@ On a coordinate plane large enough to show every feature, sketch the graph $y = 
 - $f$ has a local max at $(0, 1)$
 - $f$ is decreasing on $(-3, -1) \cup (0, 2)$
 
-Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled.)
+Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled and how consecutive points are connected, for example by straight segments.)
 
 ---
 
@@ -118,7 +118,7 @@ For the graph of the function $g(x)$ below, determine each feature.
 | 1.5 | -2 |
 | 2 | -1 |
 | 2.5 | 0 |
-| 3 | 1 (open dot) |
+| 3 | undefined (open dot at (3, 1)) |
 
 a. Find the domain (in interval notation).
 
@@ -188,7 +188,7 @@ Use the graph of $q(x)$ below.
 
 | $x$ | $q(x)$ |
 |---|---|
-| -8 | -2 (open dot) |
+| -8 | undefined (open dot at (-8, -2)) |
 | -7.5 | -2 |
 | -7 | -2 |
 | -6.5 | -2 |
@@ -206,7 +206,7 @@ Use the graph of $q(x)$ below.
 | -0.5 | 2 |
 | 0 | 3 |
 | 0.5 | 4 |
-| 1 | 5 (open dot) |
+| 1 | undefined (open dot at (1, 5)) |
 
 a. Where is $q$ constant? Use open intervals of $x$-values.
 
@@ -214,7 +214,7 @@ b. Where is $q$ increasing? Where is it decreasing? Use open intervals of $x$-va
 
 c. The graph changes steepness at $(-5, -1)$. Is that point a local maximum or minimum? Explain.
 
-d. List every local maximum and local minimum.
+d. List every local maximum and local minimum as points.
 
 ---
 
@@ -244,9 +244,9 @@ The arrows on the graph of $r(x)$ show that the graph continues without bound.
 | -1.5 | -4.5 |
 | -1 | -4 |
 
-a. What is the domain?
+a. What is the domain? Use interval notation.
 
-b. What is the range?
+b. What is the range? Use interval notation.
 
 c. Does the function have a global maximum? A global minimum? Explain using the arrows.
 
@@ -260,7 +260,7 @@ A function $w$ is defined on $[-5, 6]$. Its graph decreases from $x = -5$ to $x 
 
 a. Give the increasing and decreasing intervals as open intervals of $x$-values.
 
-b. Give the range.
+b. Give the range in interval notation.
 
 c. State the global maximum and minimum: each value and where it occurs.
 

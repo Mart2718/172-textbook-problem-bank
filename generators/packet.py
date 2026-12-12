@@ -139,6 +139,8 @@ def write_packet(root, chapter, bank, outputs):
 def _frame_md(s):
     """Header/footer HTML -> Markdown (headings, links, lists, emphasis)."""
     s = re.sub(r"<h4>(?:<strong>)?(.*?)(?:</strong>)?</h4>", r"\n### \1\n", s)
+    s = re.sub(r'<section class="box-note">\s*<h5 class="box-legend"><span class="lt-icon-default">(.*?)</span></h5>\s*<p>(.*?)</p>\s*</section>',
+               lambda mt: f"\n\n**{mt.group(1)}** (note box): {mt.group(2)}\n\n", s, flags=re.S)
     s = re.sub(r'<a href="([^"]+)">(.*?)</a>', r"[\2](\1)", s)
     s = s.replace("&#10003;", "✓").replace("&#10007;", "✗")
     s = to_md(s)
