@@ -29,6 +29,11 @@
     "sha256": "7fdb6eb24e1e7aca580bd3648c8010da332d72e3dcb835f39c294860c3e38f5a",
     "template": "zero_vs_undefined"
   },
+  "LF1-B-01": {
+    "seed": 1,
+    "sha256": "c1f5cf08790e019efd7e103da43e49f12ba538eb1ebb946dab138797ee92697e",
+    "template": "velocity_bridge"
+  },
   "LF1-F-01": {
     "seed": 6,
     "sha256": "044a0bcbe94f8fdc00e5d9297fd5b786546b8407a18dfb56495f8c9e5d4eaa06",

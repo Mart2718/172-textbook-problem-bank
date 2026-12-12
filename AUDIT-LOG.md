@@ -121,4 +121,4 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Ex 6 table:** "Selected values of g(x) on the graph, every 0.5 unit".
 - **How to Use (shared build):** mentions Looking Ahead to Calculus only when an approved bridge is on the page.
 
-**Status:** 11 problems set to `audited` and locked in `bank/ch1/LF1.lock.json`. Bridge LF1-B-01 still `proposed`, awaiting Dr. Romero.
+**Status:** 11 problems set to `audited` and locked in `bank/ch1/LF1.lock.json`. Bridge LF1-B-01 approved by Dr. Romero (Dec 12) and locked; its in-house blind audit was ✅ (values 16, 24, 30.4, 31.84 → 32 ft/s; calculus connection accurate).

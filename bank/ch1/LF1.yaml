@@ -134,4 +134,4 @@ problems:
     bridge_note: "Average rates of change on shrinking intervals approach the instantaneous rate of change (the derivative); secant slopes approach the tangent slope"
     answer: generated
     solution: null
-    status: proposed
+    status: audited        # bridge approved by Dr. Romero, Dec 12 2026
