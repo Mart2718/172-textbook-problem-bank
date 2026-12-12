@@ -62,3 +62,9 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Fixed (shared build, every page):** empty `<p></p>` after an exercise legend is no longer written; part lists carry `type="a"` as well as the CSS, so screen readers say letters. **Fixed (LF1):** the "f" label sits next to its line instead of overlapping a marked point.
 - **Kept:** `<h4>`/`<h5>` headings (Dr. Romero's LibreTexts template).
 - **Still needs live testing:** the toggles by keyboard, MathJax speech, and sideways scroll of the longest student-work line at 320 px.
+
+### 1.4 LF2 page, Dec 12, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. Contrast: line #1f4fbf 7.17:1, grid #767676 4.54:1 on white; student-work border 3.97:1 on its background.
+- **Graph (Ex 2, CheckIt style, no marked points):** alt text gives no slope, intercept or equation; the grid points on the line are in a collapsed table (equal access). The y-intercept falls between grid lines for every student.
+- **Fixed:** the prompt now comes *before* the graph (1.3.2; shared build: a single prompt may sit in the stem, and an empty prompt paragraph is not written); alt text says "the table that follows the graph" instead of "below".
+- **Still needs live testing:** the toggles by keyboard, MathJax speech, and reflow of the longest answer lines at 320 px.

@@ -71,6 +71,12 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 |---|---|---|
 | LF2.a | Slope and y-intercept from standard form | Q2 1.4.1a, Mid 8B |
 | LF2.b | Equation through two points, in slope-intercept form | Q2 1.4.1b, Mid 8A |
+| LF2.c | Equation from a slope and a point (point-slope, then slope-intercept) | CheckIt LF2 task 2 |
+| LF2.d | Equation of a graphed line (no marked points) | CheckIt LF2 task 2 |
+| LF2.e | Horizontal line y = k, vertical line x = k, and standard form with B = 0 | Textbook 1.4 Activity 7 and the standard-form note |
+| LF2.f | Line with the same slope as a given line, through a new point | Textbook 1.4 Activity 1 |
+| LF2.g | Equation from a table with no x = 0 row | Textbook 1.4 Activities 2d, 4d |
+| LF2.h | Read the point and slope from point-slope form (signs reverse) | LF2 FAQ "flip the signs"; textbook tutor box on negative coordinates |
 
 ### LF3 · Graphs of Linear Equations (1.4)
 | ID | Item type | Seen in |

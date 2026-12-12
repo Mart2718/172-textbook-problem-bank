@@ -122,3 +122,15 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **How to Use (shared build):** mentions Looking Ahead to Calculus only when an approved bridge is on the page.
 
 **Status:** 11 problems set to `audited` and locked in `bank/ch1/LF1.lock.json`. Bridge LF1-B-01 approved by Dr. Romero (Dec 12) and locked; its in-house blind audit was ✅ (values 16, 24, 30.4, 31.84 → 32 ft/s; calculus connection accurate).
+
+## LF2 (section 1.4): in-house audit, Dec 12, 2026
+
+**Sources:** TBIL CheckIt LF2 generator (standard form; a graphed line; slope and a point; two points), Dr. Romero's LF2 textbook section, the LF2/LF3/LF5 FAQ repo (172LF235FAQ), CheckIt support materials (LF2_audit.md), Quiz 2 and Midterm 1 item types. New item types LF2.c–h added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4, Putting It Together 6 (two point-slope forms → one line; standard form with negative B and a point check; horizontal, vertical and B = 0; same slope through a new point; equation from a table with no x = 0 row; reading point and slope from point-slope form), Spot the Slip 1 (dividing only the x-term by B), Looking Ahead 1 on the page (tangent line and linear approximation).
+
+**Generator checks:** answers computed with exact fractions and asserted (every given point checked on its line; both forms checked equal); the equation formatters were verified against SymPy on 6,000 random lines; all 12 templates pass 39 seeds each.
+
+**Blind solve (step 1):** all 12 solved, no math errors; graph, alt text and table agree. Applied: 7(c) asks for slope and y-intercept "if it has them"; 8(d) accepts "same steepness, never meet"; Ex 4's key notes the other point also works. **Compare (step 2):** ✅ 11 / ⚠️ 1 / ❌ 0. Fixed: the bridge no longer defines a tangent line as "the line that just touches a curve at one point" (false in general); it is the line matching the curve's direction, the limit of secant lines. The key adds that the gap is exactly (x − 2)², and Ex 2's key says a graph-read −1.5 is −3/2. CONVENTIONS gains rows for line equations and standard form.
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.

@@ -87,7 +87,8 @@ def render_problem(n, prob, out, review=False, tag=None):
                 f"        <tbody>\n{rows}\n        </tbody>\n    </table>\n    </dd>\n</dl>")
     parts = out["parts"]
     if len(parts) == 1:
-        html.append(f"<p>{parts[0][0]}</p>")
+        if parts[0][0].strip():  # a single prompt may live in the stem instead (before a figure)
+            html.append(f"<p>{parts[0][0]}</p>")
         ans = f"<p>{parts[0][1]}</p>"
     else:
         html.append('<ol start="1" type="a" style="list-style-type: lower-alpha;">\n'
