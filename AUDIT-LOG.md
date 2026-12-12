@@ -89,3 +89,12 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 **Kept (optional):** Ex 5's order. ChatGPT suggested asking location and value first; the in-house audit had asked for the comparison first, to avoid a giveaway.
 
 **Status:** all 10 FN3 problems set to `audited` and locked in `bank/ch1/FN3.lock.json`.
+
+## FN3 Exercise 1: redesigned for first-time learners (Dec 11, 2026)
+
+**Why:** the original sketch had two local maxima at the same height, so the global maximum occurred at both of them. That's correct, but a hard first example. At Dr. Romero's request, Exercise 1 now separates the ideas: the **global maximum is at a filled endpoint** (3, 5), clearly above the one **local maximum** (−1, 3) (template option `global_at_endpoint`; Exercise 3 unchanged).
+- **New criterion:** "the global maximum value of f is 5, and it occurs only at x = 3" uses the textbook's value-vs-occurs-at language, and "only" prevents a tie at the other endpoint.
+- **New part (b):** explain why (3, 5) gives the global maximum but isn't a local maximum, and why (−1, 3) is a local maximum but not the global maximum.
+- The key models labeling the example graph.
+
+**Re-audit (in-house, blind then key):** criteria consistent; the reviewer's own graph and the key's example both meet every criterion; part (b) correct under the strict two-sided convention. Its wording notes (value vs. occurs at; model the labels) were applied. **Relocked.**

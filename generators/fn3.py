@@ -293,18 +293,35 @@ def read_graph(rng, fname_tag):
 # --------------------------------------------------------------------------
 # FN3.a (floor): CheckIt task 1 — sketch from a list of criteria
 # --------------------------------------------------------------------------
-def sketch_from_criteria(rng, fname_tag, give="increasing"):
-    ends = (rng.choice(["closed", "open"]), rng.choice(["closed", "open"]))
-    pattern = rng.choice([["d", "u", "d", "u"], ["u", "d", "u", "d"]])
-    F = _make(rng, pattern, ends, need_xints=2,
-              extra=lambda F: len(F["lmax"]) + len(F["lmin"]) == 3 and F["yint"] != 0
-              and all(p[1] != 0 for p in F["lmax"] + F["lmin"]))   # clean criteria list: features off the axis
+def sketch_from_criteria(rng, fname_tag, give="increasing", global_at_endpoint=False):
+    """global_at_endpoint: the global max sits at a filled right endpoint, strictly above the one
+    local max, so students meet "local max" and "global max" as two different points (no ties)."""
+    if global_at_endpoint:
+        ends = (rng.choice(["closed", "open"]), "closed")
+        pattern = ["d", "u", "d", "u"]
+
+        def ok(F):
+            top = F["pts"][-1][1]
+            return (len(F["lmax"]) == 1 and len(F["lmin"]) == 2 and F["yint"] != 0
+                    and all(p[1] != 0 for p in F["lmax"] + F["lmin"])
+                    and all(p[1] < top for p in F["pts"][:-1])           # endpoint strictly highest: no tie
+                    and F["gmax"] == top and top - F["lmax"][0][1] >= 2)  # clearly above the local max
+        F = _make(rng, pattern, ends, need_xints=2, extra=ok)
+    else:
+        ends = (rng.choice(["closed", "open"]), rng.choice(["closed", "open"]))
+        pattern = rng.choice([["d", "u", "d", "u"], ["u", "d", "u", "d"]])
+        F = _make(rng, pattern, ends, need_xints=2,
+                  extra=lambda F: len(F["lmax"]) + len(F["lmin"]) == 3 and F["yint"] != 0
+                  and all(p[1] != 0 for p in F["lmax"] + F["lmin"]))   # clean criteria list: features off the axis
     lo, hi, lc, rc = F["domain"]
     crit = [f"{m('f')} has domain {m(interval_tex(lo, hi, lc, rc))}",
             f"{m('f')} has a {m('y')}-intercept at {m('(0, ' + num(F['yint']) + ')')}",
             f"{m('f')} has {m('x')}-intercepts at " + ", ".join(m(f"({num(t)}, 0)") for t in F["xints"])]
     ext = sorted([(p, "max") for p in F["lmax"]] + [(p, "min") for p in F["lmin"]])
     crit += [f"{m('f')} has a local {k} at {m(pt(p))}" for p, k in ext]
+    if global_at_endpoint:
+        top = F["pts"][-1]
+        crit.append(f"the global maximum value of {m('f')} is {m(num(top[1]))}, and it occurs only at {m('x = ' + num(top[0]))}")
     runs = F["inc"] if give == "increasing" else F["dec"]
     crit.append(f"{m('f')} is {give} on {m(union_tex(runs))}")
     other = "decreasing" if give == "increasing" else "increasing"
@@ -316,11 +333,28 @@ def sketch_from_criteria(rng, fname_tag, give="increasing"):
               f"{'a filled' if F['ends'][1] == 'closed' else 'an open'} dot at the right end (the example graph follows). "
               f"In this example, {m('f')} is also {other} on {m(union_tex(F['dec'] if give == 'increasing' else F['inc']))}. "
               f"Check your own sketch against every criterion in the list.")
+    sketch_prompt = ("Sketch the graph. (You may instead describe it as an ordered list of points, saying which "
+                     "endpoints are open or filled and how consecutive points are connected, for example by straight segments.)")
+    parts = [(sketch_prompt, answer)]
+    if global_at_endpoint:
+        top, lm = F["pts"][-1], F["lmax"][0]
+        labels = (f" Labels on this example: {m('x')}-intercepts " + " and ".join(m(f"({num(t)}, 0)") for t in F["xints"])
+                  + f"; {m('y')}-intercept {m('(0, ' + num(F['yint']) + ')')}; local min "
+                  + " and ".join(m(pt(p)) for p in F["lmin"]) + f"; local max {m(pt(lm))}; global maximum at {m(pt(top))}.")
+        parts = [
+            (sketch_prompt, answer + labels),
+            (f"Explain why {m(pt(top))} gives the global maximum but is not a local maximum, and why {m(pt(lm))} is a "
+             "local maximum but not the global maximum.",
+             f"{m(pt(top))} is a filled endpoint, so it is on the graph, and its height {m(num(top[1]))} is the largest output "
+             f"anywhere, so the global maximum value is {m(num(top[1]))}, and it occurs at {m('x = ' + num(top[0]))}. "
+             f"It is not a local maximum, because an endpoint has neighbors on "
+             f"only one side. {m(pt(lm))} is higher than the points near it on both sides, so it is a local maximum, but it "
+             f"is not the global maximum, because {m(num(top[1]))} is higher than {m(num(lm[1]))}."),
+        ]
     return {"stem": ("On a coordinate plane large enough to show every feature, sketch the graph " + m("y = f(x)") +
                      " of a function that meets <em>all</em> of the following criteria. Label and briefly explain how each "
                      "criterion is visible on your graph. (You do not need a formula.)" + lst),
-            "parts": [("Sketch the graph. (You may instead describe it as an ordered list of points, saying which "
-                       "endpoints are open or filled and how consecutive points are connected, for example by straight segments.)", answer)],
+            "parts": parts,
             "figures": [], "answer_figures": [fig], "F": F}
 
 

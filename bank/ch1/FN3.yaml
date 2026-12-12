@@ -11,13 +11,14 @@ problems:
   # ---- CheckIt Practice: CheckIt FN3 task 1 (sketch) and task 2 (read) ----
   - id: FN3-F-01
     tier: floor
-    item_type: FN3.a
+    item_type: [FN3.a, FN3.c]
     kind: template
     template: sketch_from_criteria
     seed: 3
+    args: {global_at_endpoint: true}   # Dec 11 2026: local max and global max at different points, for first-time learners
     answer: generated
     solution: null
-    status: audited
+    status: audited        # redesigned + re-audited Dec 11 2026
 
   - id: FN3-F-02
     tier: floor

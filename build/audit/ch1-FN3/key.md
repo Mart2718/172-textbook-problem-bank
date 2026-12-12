@@ -7,11 +7,13 @@ Answer key. Compare it with your own solutions only after solving.
 ---
 
 ## Problem 1  
-`FN3-F-01` · CheckIt Practice · item type FN3.a
+`FN3-F-01` · CheckIt Practice · item type FN3.a, FN3.c
 
-**One example graph** (`key-figures/key-problem-01a.png`). *Alt text:* Graph of f. Starting at a filled dot at (-4, 0), the graph goes in straight segments to (-2, 1), (0, -1), (2, 1), ending at a filled dot at (4, 0). Grid lines are 1 unit apart; the x-axis is shown from -5 to 5 and the y-axis from -2 to 2.
+**One example graph** (`key-figures/key-problem-01a.png`). *Alt text:* Graph of f. Starting at a filled dot at (-5, 1), the graph goes in straight segments to (-3, -1), (-1, 3), (1, 2), ending at a filled dot at (3, 5). Grid lines are 1 unit apart; the x-axis is shown from -6 to 4 and the y-axis from -2 to 6.
 
-Answers will vary. One example: connect the points $(-4, 0)$, $(-2, 1)$, $(0, -1)$, $(2, 1)$, $(4, 0)$ with straight segments, using a filled dot at the left end and a filled dot at the right end (the example graph follows). In this example, $f$ is also decreasing on $(-2, 0) \cup (2, 4)$. Check your own sketch against every criterion in the list.
+a) Answers will vary. One example: connect the points $(-5, 1)$, $(-3, -1)$, $(-1, 3)$, $(1, 2)$, $(3, 5)$ with straight segments, using a filled dot at the left end and a filled dot at the right end (the example graph follows). In this example, $f$ is also decreasing on $(-5, -3) \cup (-1, 1)$. Check your own sketch against every criterion in the list. Labels on this example: $x$-intercepts $(-4, 0)$ and $(-2.5, 0)$; $y$-intercept $(0, 2.5)$; local min $(-3, -1)$ and $(1, 2)$; local max $(-1, 3)$; global maximum at $(3, 5)$.
+
+b) $(3, 5)$ is a filled endpoint, so it is on the graph, and its height $5$ is the largest output anywhere, so the global maximum value is $5$, and it occurs at $x = 3$. It is not a local maximum, because an endpoint has neighbors on only one side. $(-1, 3)$ is higher than the points near it on both sides, so it is a local maximum, but it is not the global maximum, because $5$ is higher than $3$.
 
 ---
 

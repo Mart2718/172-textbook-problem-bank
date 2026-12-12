@@ -9,15 +9,18 @@ Solve every problem. Graphs are in `figures/`, named by problem number.
 ## Problem 1
 
 On a coordinate plane large enough to show every feature, sketch the graph $y = f(x)$ of a function that meets *all* of the following criteria. Label and briefly explain how each criterion is visible on your graph. (You do not need a formula.)
-- $f$ has domain $[-4, 4]$
-- $f$ has a $y$-intercept at $(0, -1)$
-- $f$ has $x$-intercepts at $(-4, 0)$, $(-1, 0)$, $(1, 0)$, $(4, 0)$
-- $f$ has a local max at $(-2, 1)$
-- $f$ has a local min at $(0, -1)$
-- $f$ has a local max at $(2, 1)$
-- $f$ is increasing on $(-4, -2) \cup (0, 2)$
+- $f$ has domain $[-5, 3]$
+- $f$ has a $y$-intercept at $(0, 2.5)$
+- $f$ has $x$-intercepts at $(-4, 0)$, $(-2.5, 0)$
+- $f$ has a local min at $(-3, -1)$
+- $f$ has a local max at $(-1, 3)$
+- $f$ has a local min at $(1, 2)$
+- the global maximum value of $f$ is $5$, and it occurs only at $x = 3$
+- $f$ is increasing on $(-3, -1) \cup (1, 3)$
 
-Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled and how consecutive points are connected, for example by straight segments.)
+a. Sketch the graph. (You may instead describe it as an ordered list of points, saying which endpoints are open or filled and how consecutive points are connected, for example by straight segments.)
+
+b. Explain why $(3, 5)$ gives the global maximum but is not a local maximum, and why $(-1, 3)$ is a local maximum but not the global maximum.
 
 ---
 
