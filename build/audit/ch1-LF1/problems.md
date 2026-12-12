@@ -89,7 +89,7 @@ Use the graph of $g$ below.
 
 *Alt text (what a screen-reader student hears):* Graph of g: connected line segments joining the points (-5, 1), (-2, 4), (-1, 2), (1, 0), (3, 4), (4, 3), (5, 1), with closed dots at both ends. The domain is [-5, 5]. Grid lines are 1 unit apart; the x-axis is shown from -6 to 6 and the y-axis from -1 to 5. A table of values for this graph is available below it.
 
-*Table of values (collapsed toggle on the page):*
+*Selected values of $g(x)$ on the graph, every 0.5 unit (collapsed toggle on the page):*
 
 | $x$ | $g(x)$ |
 |---|---|
@@ -216,7 +216,7 @@ a. The line through $(2, -3)$ and $(1, -3)$.
 
 b. The line through $(-4, -2)$ and $(-4, 2)$.
 
-c. Describe each line as horizontal or vertical, and explain in a sentence why one slope is 0 and the other is undefined.
+c. Classify each line as horizontal or vertical. Explain how the coordinates of the two points account for the slope you found.
 
 ---
 

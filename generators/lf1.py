@@ -279,6 +279,26 @@ def _polyline(rng):
     raise RuntimeError("no polyline")
 
 
+def _moves(val, p, q):
+    """'falls from 4 to 0 and then rises back to 4', from the integer values on [p, q]."""
+    runs = []
+    for k in range(p, q):
+        d = "rises" if val[k + 1] > val[k] else "falls"
+        if runs and runs[-1][0] == d:
+            runs[-1][2] = val[k + 1]
+        else:
+            runs.append([d, val[k], val[k + 1]])
+    assert all(val[k + 1] != val[k] for k in range(p, q))
+    out = []
+    for i, (d, y0, y1) in enumerate(runs):
+        last = i == len(runs) - 1
+        txt = f"{d} from {m(y0)} to {m(y1)}" if i == 0 else f"{d} {'back ' if last and y1 == val[p] else ''}to {m(y1)}"
+        out.append(txt)
+    if len(out) == 1:
+        return out[0]
+    return ", ".join(out[:-1]) + ", and then " + out[-1]
+
+
 def graph_arc(rng, fname_tag):
     F = _name(rng)
     for _ in range(2000):
@@ -297,6 +317,9 @@ def graph_arc(rng, fname_tag):
     r1 = Fraction(val[q1] - val[p1], q1 - p1)
     assert val[q2] == val[p2]
     fig = plot_polyline(pts, F, f"{fname_tag}")
+    fig["table_headers"] = [r"\(x\)", f"\\({F}(x)\\)"]
+    fig["table_caption"] = f"Selected values of \\({F}(x)\\) on the graph, every 0.5 unit"
+    fig["table_toggle"] = "Table of values for the graph"
     parts = [
         (f"Find the average rate of change of {m(F)} on {m(f'[{p1},{q1}]')}.",
          f"{m(f'{F}({p1}) = {val[p1]}')} and {m(f'{F}({q1}) = {val[q1]}')}, so the average rate of change is "
@@ -305,8 +328,8 @@ def graph_arc(rng, fname_tag):
          f"{m(f'{F}({p2}) = {val[p2]}')} and {m(f'{F}({q2}) = {val[q2]}')}, so the average rate of change is "
          f"{m(r'\dfrac{' + f'{val[q2]} - {paren(val[p2])}' + '}{' + f'{q2} - {paren(p2)}' + '} = 0')}."),
         (f"Describe what the graph of {m(F)} does between {m(f'x = {p2}')} and {m(f'x = {q2}')}. How does that fit with your answer to part (b)?",
-         f"The graph is not flat there: it rises and falls. But an average rate of change uses only the outputs at the two endpoints. Both endpoint outputs are {m(val[p2])}, "
-         f"so the net change is {m(0)}: the rises and falls between {m(f'x = {p2}')} and {m(f'x = {q2}')} cancel out."),
+         f"The graph {_moves(val, p2, q2)}. The endpoints have the same output, {m(val[p2])}, and an average rate of change uses only the endpoint outputs, "
+         f"so the net change is {m(0)} and the average rate of change is {m(0)}."),
     ]
     return {"stem": f"Use the graph of {m(F)} below.", "parts": parts, "figure": fig}
 
@@ -398,12 +421,15 @@ def which_table_linear(rng):
         v = tabs[nm]
         ans_a.append(f"{m(nm)}: {m(fr(r(v, 0, 1)))} on {m(f'[{xs[0]},{xs[1]}]')} and {m(fr(r(v, 1, 3)))} on {m(f'[{xs[1]},{xs[3]}]')}")
     assert r(lin, 0, 1) == r(lin, 1, 3) == ml and r(quad, 0, 1) != r(quad, 1, 3)
+    assert all(r(lin, i, i + 1) == ml for i in range(3))
     parts = [
         (f"For each function, find the average rate of change from {m(f'x = {xs[0]}')} to {m(f'x = {xs[1]}')}, and from {m(f'x = {xs[1]}')} to {m(f'x = {xs[3]}')}.",
          "; ".join(ans_a) + "."),
         ("Which function could be linear? Explain.",
-         f"{m(P)}. Its average rate of change is the same on both intervals, and a linear function has the same rate on every interval. "
-         f"(A few table values can fit a line without proving the function is linear, which is why we say <em>could be</em>.) "
+         f"{m(P)}. Check every pair of consecutive rows: "
+         + ", ".join(f"from {m(f'x = {xs[i]}')} to {m(f'x = {xs[i + 1]}')} the rate is {m(fr(r(lin, i, i + 1)))}" for i in range(3))
+         + f". All four points fit one line of slope {m(fr(ml))}, and a linear function has the same rate on every interval. "
+         f"(A table can fit a line without proving the function is linear between its rows, which is why we say <em>could be</em>.) "
          f"The rates for {m(Q)} differ, so {m(Q)} is not linear."),
         (f"For the function you chose in part (b), find the slope between its first and last rows. Does it match your rates from part (a)?",
          f"{m(r'\dfrac{' + f'{fr(lin[3])} - {paren(lin[0])}' + '}{' + f'{xs[3]} - {paren(xs[0])}' + '} = ' + fr(ml))}. Yes, it matches the rate on both intervals in part (a)."),
@@ -414,6 +440,12 @@ def which_table_linear(rng):
 # --------------------------------------------------------------------------
 # LF1.f (textbook extension, Check Your Understanding 3): context, units, meaning
 # --------------------------------------------------------------------------
+def _rate(q):
+    """Context rate: exact decimal, plus the fraction form when they differ."""
+    q = Fraction(q)
+    return m(num(q)) + ("" if q.denominator == 1 else f" (or {m(fr(q))})")
+
+
 def barrel_context(rng):
     from common import html_table
     for _ in range(2000):
@@ -435,9 +467,9 @@ def barrel_context(rng):
     faster = "the first" if abs(rA) > abs(rB) else "the second"
     parts = [
         (f"Find the average rate of change of {m('V')} on {m(f'[0,{times[2]}]')}. Include units.",
-         f"{m(r'\dfrac{V(' + str(times[2]) + ') - V(0)}{' + str(times[2]) + r' - 0} = \dfrac{' + f'{V[2]} - {V[0]}' + '}{' + str(times[2]) + '} = ' + num(rA))} gallons per minute."),
+         f"{m(r'\dfrac{V(' + str(times[2]) + ') - V(0)}{' + str(times[2]) + r' - 0} = \dfrac{' + f'{V[2]} - {V[0]}' + '}{' + str(times[2]) + '}')} = {_rate(rA)} gallons per minute."),
         (f"Find the average rate of change of {m('V')} on {m(f'[{times[2]},{times[4]}]')}. Include units.",
-         f"{m(r'\dfrac{' + f'{V[4]} - {V[2]}' + '}{' + f'{times[4]} - {times[2]}' + '} = ' + num(rB))} gallons per minute."),
+         f"{m(r'\dfrac{' + f'{V[4]} - {V[2]}' + '}{' + f'{times[4]} - {times[2]}' + '}')} = {_rate(rB)} gallons per minute."),
         ("Explain what your answer to part (a) means for the water in the barrel.",
          f"During the first {times[2]} minutes, the amount of water decreased by {num(-rA)} gallons per minute on average. "
          f"It need not have dropped by exactly {num(-rA)} gallons in each minute."),
@@ -462,9 +494,9 @@ def zero_vs_undefined(rng):
          f"{m(r'\dfrac{' + f'{yv} - {paren(yv)}' + '}{' + f'{xb} - {paren(xa)}' + r'} = \dfrac{0}{' + str(xb - xa) + '} = 0')}."),
         (f"The line through {m(f'({xv}, {ya})')} and {m(f'({xv}, {yb})')}.",
          f"Undefined. The rise is {m(f'{yb} - {paren(ya)} = {yb - ya}')}, but the run is {m(f'{xv} - {paren(xv)} = 0')}, and division by zero is undefined."),
-        ("Describe each line as horizontal or vertical, and explain in a sentence why one slope is 0 and the other is undefined.",
-         "The line in part (a) is horizontal: its rise is 0 over a nonzero run, so its slope is 0. "
-         "The line in part (b) is vertical: its run is 0, and we cannot divide by 0, so its slope is undefined."),
+        ("Classify each line as horizontal or vertical. Explain how the coordinates of the two points account for the slope you found.",
+         "The line in part (a) is horizontal: its two points have the same \\(y\\)-coordinate, so the rise is 0 over a nonzero run, and the slope is 0. "
+         "The line in part (b) is vertical: its two points have the same \\(x\\)-coordinate, so the run is 0, and division by zero is undefined."),
     ]
     assert xa != xb and ya != yb
     return {"stem": "Find the slope of each line.", "parts": parts, "figure": None}

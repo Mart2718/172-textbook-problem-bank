@@ -56,7 +56,7 @@ a) $g(-4) = 2$ and $g(1) = 0$, so the average rate of change is $\dfrac{0 - 2}{1
 
 b) $g(-2) = 4$ and $g(3) = 4$, so the average rate of change is $\dfrac{4 - 4}{3 - (-2)} = 0$.
 
-c) The graph is not flat there: it rises and falls. But an average rate of change uses only the outputs at the two endpoints. Both endpoint outputs are $4$, so the net change is $0$: the rises and falls between $x = -2$ and $x = 3$ cancel out.
+c) The graph falls from $4$ to $0$, and then rises back to $4$. The endpoints have the same output, $4$, and an average rate of change uses only the endpoint outputs, so the net change is $0$ and the average rate of change is $0$.
 
 ---
 
@@ -78,7 +78,7 @@ d) Line $f$ rises, since its slope is positive. Line $g$ falls, since its slope 
 
 a) $p$: $\dfrac{3}{2}$ on $[-6,2]$ and $\dfrac{3}{2}$ on $[2,6]$; $q$: $-3$ on $[-6,2]$ and $9$ on $[2,6]$.
 
-b) $p$. Its average rate of change is the same on both intervals, and a linear function has the same rate on every interval. (A few table values can fit a line without proving the function is linear, which is why we say *could be*.) The rates for $q$ differ, so $q$ is not linear.
+b) $p$. Check every pair of consecutive rows: from $x = -6$ to $x = 2$ the rate is $\dfrac{3}{2}$, from $x = 2$ to $x = 4$ the rate is $\dfrac{3}{2}$, from $x = 4$ to $x = 6$ the rate is $\dfrac{3}{2}$. All four points fit one line of slope $\dfrac{3}{2}$, and a linear function has the same rate on every interval. (A table can fit a line without proving the function is linear between its rows, which is why we say *could be*.) The rates for $q$ differ, so $q$ is not linear.
 
 c) $\dfrac{10 - (-8)}{6 - (-6)} = \dfrac{3}{2}$. Yes, it matches the rate on both intervals in part (a).
 
@@ -87,9 +87,9 @@ c) $\dfrac{10 - (-8)}{6 - (-6)} = \dfrac{3}{2}$. Yes, it matches the rate on bot
 ## Problem 9  
 `LF1-A-05` · Putting It Together Practice · item type LF1.f
 
-a) $\dfrac{V(4) - V(0)}{4 - 0} = \dfrac{53 - 69}{4} = -4$ gallons per minute.
+a) $\dfrac{V(4) - V(0)}{4 - 0} = \dfrac{53 - 69}{4}$ = $-4$ gallons per minute.
 
-b) $\dfrac{44 - 53}{10 - 4} = -1.5$ gallons per minute.
+b) $\dfrac{44 - 53}{10 - 4}$ = $-1.5$ (or $-\dfrac{3}{2}$) gallons per minute.
 
 c) During the first 4 minutes, the amount of water decreased by 4 gallons per minute on average. It need not have dropped by exactly 4 gallons in each minute.
 
@@ -104,7 +104,7 @@ a) $\dfrac{-3 - (-3)}{1 - 2} = \dfrac{0}{-1} = 0$.
 
 b) Undefined. The rise is $2 - (-2) = 4$, but the run is $-4 - (-4) = 0$, and division by zero is undefined.
 
-c) The line in part (a) is horizontal: its rise is 0 over a nonzero run, so its slope is 0. The line in part (b) is vertical: its run is 0, and we cannot divide by 0, so its slope is undefined.
+c) The line in part (a) is horizontal: its two points have the same $y$-coordinate, so the rise is 0 over a nonzero run, and the slope is 0. The line in part (b) is vertical: its two points have the same $x$-coordinate, so the run is 0, and division by zero is undefined.
 
 ---
 

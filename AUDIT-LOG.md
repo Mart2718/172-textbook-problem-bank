@@ -113,4 +113,12 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Ex 10:** lead-in added; the vertical-line key no longer writes 4/0 as a value.
 - **Remember note:** "Give exact answers … unless the problem gives decimals."
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked. Bridge awaits approval.
+**ChatGPT whole-page review (Dec 12):** every keyed answer correct; 6 findings, all fixed:
+- **Ex 8(b)** (must fix): the key now checks every pair of consecutive rows, so all four points are shown to fit slope 3/2 (the row at x = 4 was skipped before).
+- **Ex 6(c):** the key gives the graph's moves in order ("falls from 4 to 0, and then rises back to 4"), generated from the vertices.
+- **Ex 10(c):** no longer states that one slope is 0 and the other undefined; it asks students to classify each line and explain the slope from the coordinates.
+- **Remember note / Ex 9:** exact decimals are fine for rates in context; the key shows −1.5 (or −3/2) gallons per minute.
+- **Ex 6 table:** "Selected values of g(x) on the graph, every 0.5 unit".
+- **How to Use (shared build):** mentions Looking Ahead to Calculus only when an approved bridge is on the page.
+
+**Status:** 11 problems set to `audited` and locked in `bank/ch1/LF1.lock.json`. Bridge LF1-B-01 still `proposed`, awaiting Dr. Romero.

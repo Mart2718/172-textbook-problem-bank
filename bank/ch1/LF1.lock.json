@@ -1,0 +1,57 @@
+{
+  "LF1-A-01": {
+    "seed": 2,
+    "sha256": "cc06aa398b75ad8c1e32644568979be4a085aef894091f91882aec66ad64b420",
+    "template": "quadratic_two_intervals"
+  },
+  "LF1-A-02": {
+    "seed": 1,
+    "sha256": "213752f29de7e3bfc853031cf5b6b97d1854a4e533b17c61ba42a65c560b4913",
+    "template": "graph_arc"
+  },
+  "LF1-A-03": {
+    "seed": 4,
+    "sha256": "448eda5202724b352462271b2db254b095abb8fa2f10238be6cc86e99631ae66",
+    "template": "two_lines_steepness"
+  },
+  "LF1-A-04": {
+    "seed": 3,
+    "sha256": "a3d46ac890ad7e66ba394d7f5255b4a773f6f3f3d22c7e2048b4cb52c4f85eda",
+    "template": "which_table_linear"
+  },
+  "LF1-A-05": {
+    "seed": 3,
+    "sha256": "ab725f0e83da832e8f1a2d942d1e995b2999c2b61e989558fc7f2da22fbd4354",
+    "template": "barrel_context"
+  },
+  "LF1-A-06": {
+    "seed": 3,
+    "sha256": "7fdb6eb24e1e7aca580bd3648c8010da332d72e3dcb835f39c294860c3e38f5a",
+    "template": "zero_vs_undefined"
+  },
+  "LF1-F-01": {
+    "seed": 6,
+    "sha256": "044a0bcbe94f8fdc00e5d9297fd5b786546b8407a18dfb56495f8c9e5d4eaa06",
+    "template": "arc_polynomial"
+  },
+  "LF1-F-02": {
+    "seed": 4,
+    "sha256": "b5137ad0855c15bf4ba40760d1a9d48e19ae6c9907d2704fdd29d79f6c4317c8",
+    "template": "arc_root"
+  },
+  "LF1-F-03": {
+    "seed": 1,
+    "sha256": "a09b57a44a837d60c10fc914c2152fb63d8c43c02977da1077c1ea9c91864b04",
+    "template": "arc_rational"
+  },
+  "LF1-F-04": {
+    "seed": 3,
+    "sha256": "0fb65607b61d1e9b93d59af5ad0dd125ca6bc3a6d17a7c66cd891f83a76365aa",
+    "template": "slope_three_ways"
+  },
+  "LF1-S-01": {
+    "seed": 2,
+    "sha256": "0d9bc6f8cb7200add94daf7ba42ffd98b8445b4246d6fa8ea22111d68eed9e08",
+    "template": "slip_negative_square"
+  }
+}

@@ -142,7 +142,8 @@ def header(bank):
             f"<p><strong>CheckIt Practice</strong> matches the CheckIt problems for {'these outcomes' if many else 'this outcome'}. "
             "<strong>Putting It Together Practice</strong> uses the same skills in multi-part problems and new formats. "
             "<strong>Spot the Slip</strong> asks you to find and fix an error. "
-            "<strong>Looking Ahead to Calculus</strong> shows where an idea is headed. "
+            + ("<strong>Looking Ahead to Calculus</strong> shows where an idea is headed. "
+               if any(p["tier"] == "bridge" and p["status"] != "proposed" for k in banks for p in k["problems"]) else "")
             + (f"Each exercise is labeled with its outcome. " if many else "")
             + f"For unlimited practice with new numbers, use {links}.</p>\n\n"
             "<h4>Before You Start</h4>\n\n"
