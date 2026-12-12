@@ -1,0 +1,137 @@
+outcome: LF1
+title: Slope and Average Rate of Change
+chapter: 1
+section: "1.3"
+checkit: https://tbil.org/preview/precalculus/exercises/#/bank/LF1/
+objective: "Determine the average rate of change of a given function over a given interval. Find the slope of a line."
+also_practiced: "average rate of change read from a graph or a table, and what it means in context, with units (from the textbook section)."
+generator: lf1
+reminder: "The <strong>average rate of change</strong> of \\(f\\) on \\([a,b]\\) is \\(\\dfrac{f(b)-f(a)}{b-a}\\). It uses only the two endpoint outputs. For the slope through two points, subtract in the <em>same order</em> on the top and the bottom. Give exact answers (integers, fractions and square roots) unless the problem gives decimals."
+
+# Each problem names a template in generators/lf1.py. `seed` fixes the version
+# printed in the book; the practice site will draw new seeds every time.
+problems:
+  # ---- CheckIt Practice: CheckIt LF1 task 1 (three function types) and task 2 (slopes) ----
+  - id: LF1-F-01
+    tier: floor
+    item_type: LF1.a
+    kind: template
+    template: arc_polynomial
+    seed: 6
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-F-02
+    tier: floor
+    item_type: LF1.a
+    kind: template
+    template: arc_root
+    seed: 4
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-F-03
+    tier: floor
+    item_type: LF1.a
+    kind: template
+    template: arc_rational
+    seed: 1
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-F-04
+    tier: floor
+    item_type: [LF1.c, LF1.b, LF1.d]
+    kind: template
+    template: slope_three_ways
+    seed: 3
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
+  - id: LF1-A-01
+    tier: assessment
+    item_type: LF1.a
+    kind: template
+    template: quadratic_two_intervals
+    seed: 2
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-A-02
+    tier: assessment
+    item_type: LF1.e
+    kind: template
+    template: graph_arc
+    seed: 1
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-A-03
+    tier: assessment
+    item_type: LF1.c
+    kind: template
+    template: two_lines_steepness
+    seed: 4
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-A-04
+    tier: assessment
+    item_type: [LF1.b, LF1.e]
+    kind: template
+    template: which_table_linear
+    seed: 3
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-A-05
+    tier: assessment
+    item_type: LF1.f
+    kind: template
+    template: barrel_context
+    seed: 3
+    answer: generated
+    solution: null
+    status: draft
+
+  - id: LF1-A-06
+    tier: assessment
+    item_type: LF1.g
+    kind: template
+    template: zero_vs_undefined
+    seed: 3
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Spot the Slip ----
+  - id: LF1-S-01
+    tier: slip
+    item_type: LF1.a
+    kind: template
+    template: slip_negative_square
+    seed: 2
+    answer: generated
+    solution: null
+    status: draft
+
+  # ---- Looking Ahead to Calculus: needs Dr. Romero's approval ----
+  - id: LF1-B-01
+    tier: bridge
+    item_type: [LF1.a, LF1.f]
+    kind: template
+    template: velocity_bridge
+    seed: 1
+    bridge_note: "Average rates of change on shrinking intervals approach the instantaneous rate of change (the derivative); secant slopes approach the tangent slope"
+    answer: generated
+    solution: null
+    status: proposed

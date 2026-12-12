@@ -61,6 +61,10 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | LF1.a | Average rate of change of a (quadratic) function on [a, b] | Q2 1.3.1a, Mid 7A |
 | LF1.b | Slope from a table | Q2 1.3.1b |
 | LF1.c | Slope from a graph | Mid 7B |
+| LF1.d | Slope through two points | CheckIt LF1 task 2 (not on Q2/Mid; added for the problem set) |
+| LF1.e | Average rate of change from a graph or table of a nonlinear function; same rate on every interval ⇔ could be linear | Textbook 1.3 Activities 3, 4, 6; FAQ extension |
+| LF1.f | Average rate of change in context, with units, and its meaning | Textbook 1.3 Check Your Understanding 3; FAQ extension |
+| LF1.g | Horizontal line (slope 0) vs vertical line (undefined) | Textbook 1.3 Activity 10 |
 
 ### LF2 · Equations of Lines (1.4)
 | ID | Item type | Seen in |

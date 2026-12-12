@@ -15,6 +15,8 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Values read from a graph | Integers or **decimals** (\(x = 1.5\)), matching CheckIt; never fractions | S1 |
 | Applied/context answers (PR2, LF5) | Units on every answer; round as the problem says, otherwise to 2 decimal places ⚑ confirm | S1 (PR2 "nearest"), S3 |
 | Negative numbers squared | Parentheses when substituting: \((-3)^2\) | S2 |
+| Slope and average rate of change (LF1) | **Exact**: integer or reduced fraction (\(-\dfrac{7}{2}\), not \(-3.5\)), matching CheckIt and the textbook; a root answer is one fraction with the positive term first, \(\dfrac{\sqrt{13}-\sqrt{3}}{5}\), and CheckIt's split form is also accepted | S1, textbook 1.3 |
+| Rates in context (LF1) | Units as "*output units* per *input unit*" (gallons per minute); an exact terminating decimal is fine when the data are whole numbers (\(-5.5\) gallons per minute) | Textbook 1.3 (Check Your Understanding 3) |
 
 ## Lists of solutions
 
@@ -38,6 +40,9 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Use | Not | Source |
 |---|---|---|
 | **boundary value** (piecewise) | break point, cut | S2 |
+| vertical line: slope is **undefined** | "no slope", "infinite slope", "∞" | Textbook 1.3, LF1 FAQ |
+| **steeper** = larger absolute value of the slope; the sign gives the direction (rises / falls, read left to right) | "a negative slope is less steep" | Textbook 1.3 (Activity 8) |
+| **secant line** (through two points of a graph); its slope is the average rate of change | "tangent" for a two-point line | Textbook 1.3 |
 | input / output (with x-value / y-value as a gloss) | argument, image | S2 |
 | closed (filled) dot / open (hollow) dot | solid/empty circle | S2 |
 | local max/min; global max/min (the book notes "absolute"/"relative" as other names) | relative/absolute as the main terms | S2, textbook 1.2 (confirmed Dec 11, 2026) |

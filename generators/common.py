@@ -226,3 +226,53 @@ def plot_features(points, ends, fname, name, chapter="ch1"):
     f = _save(fig, fname, chapter)
     f["window"] = (xmin, xmax, ymin, ymax)
     return f
+
+
+# ---------------------------------------------------------------------------
+# LF1: straight lines on a square grid (CheckIt style), optional marked points
+# ---------------------------------------------------------------------------
+LINE_STYLES = [("#1f4fbf", "-"), ("#b3261e", "--")]  # blue solid, red dashed: never color alone (WCAG 1.4.1)
+
+
+def plot_lines(lines, fname, title, window=7, chapter="ch1"):
+    """lines: list of dicts {name, m (Fraction), b (Fraction), marks: [(x, y), ...], label_at: x}.
+    Each line is drawn edge to edge across the window. Returns figure dict + window."""
+    lo, hi = -window, window
+    fig, ax = plt.subplots(figsize=(4.4, 4.4), dpi=200)
+    ax.set_xlim(lo - 0.5, hi + 0.5); ax.set_ylim(lo - 0.5, hi + 0.5); ax.set_aspect("equal")
+    ticks = list(range(lo, hi + 1))
+    ax.set_xticks(ticks); ax.set_yticks(ticks)
+    ax.grid(True, color="#767676", linewidth=0.6)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.spines["left"].set_position("zero"); ax.spines["bottom"].set_position("zero")
+    ax.tick_params(labelsize=9)
+    ax.set_xticklabels([str(t) if t != 0 and t % 2 == 0 else "" for t in ticks])
+    ax.set_yticklabels([str(t) if t != 0 and t % 2 == 0 else "" for t in ticks])
+    for i, L in enumerate(lines):
+        color, style = LINE_STYLES[i % 2]
+        xs = np.linspace(lo - 0.5, hi + 0.5, 400)
+        ys = float(L["m"]) * xs + float(L["b"])
+        ax.plot(xs, ys, color=color, linestyle=style, linewidth=2.4, zorder=3)
+        for (px, py) in L.get("marks", []):
+            ax.plot([px], [py], "o", color=color, markersize=7, zorder=5)
+        if L.get("label_at") is not None:
+            lx = L["label_at"]; ly = float(L["m"]) * lx + float(L["b"])
+            ax.text(lx + 0.4, ly + L.get("label_dy", 0), L["name"], fontsize=13, color=color, ha="left", va="center", zorder=6,
+                    bbox=dict(facecolor="white", edgecolor="none", pad=1))
+    ax.text(hi + 0.3, 0.3, "x", fontsize=12, ha="right")
+    ax.text(0.3, hi + 0.3, "y", fontsize=12, va="top")
+    ax.set_title(title, fontsize=12)
+    f = _save(fig, fname, chapter)
+    f["window"] = (lo, hi)
+    return f
+
+
+def lattice_points(mm, bb, lo, hi):
+    """Grid points (integer x and y) on y = mm x + bb inside the square window."""
+    out = []
+    for t in range(lo, hi + 1):
+        y = Fraction(mm) * t + Fraction(bb)
+        if y.denominator == 1 and lo <= y <= hi:
+            out.append((t, int(y)))
+    return out

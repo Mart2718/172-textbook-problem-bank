@@ -98,3 +98,19 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - The key models labeling the example graph.
 
 **Re-audit (in-house, blind then key):** criteria consistent; the reviewer's own graph and the key's example both meet every criterion; part (b) correct under the strict two-sided convention. Its wording notes (value vs. occurs at; model the labels) were applied. **Relocked.**
+
+## LF1 (section 1.3): in-house audit, Dec 12, 2026
+
+**Sources:** TBIL CheckIt LF1 generator (three function types for average rate of change; slopes from a graph, a table and two points), Dr. Romero's LF1 textbook section and FAQ repo (172LF1), CheckIt support materials (LF1_audit.md), Quiz 2 and Midterm 1 item types (blueprint LF1.a–c). New item types LF1.d–g added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4 (polynomial, square root and rational average rates; slope three ways), Putting It Together 6 (quadratic on two intervals; 0 rate on a non-flat interval from a graph; steepness vs. sign with two lines; which table could be linear; rain-barrel context with units; zero vs. undefined slope), Spot the Slip 1 (−3² vs. (−3)² at a negative endpoint), Looking Ahead 1 **proposed** (average velocity on [1, 1 + h] approaching the instantaneous velocity).
+
+**Generator checks:** every template computes and asserts its answer; displayed radical forms are rebuilt and compared with the computed value; every search loop fails loudly instead of falling through; all 12 templates pass 39 seeds each. (A `nsimplify` call that approximated radicals was caught by these assertions and replaced.)
+
+**Blind solve (step 1):** all 12 problems solved; image, alt text and tables agree everywhere. **Compare (step 2):** ✅ 10 / ⚠️ 2 / ❌ 0. Fixed:
+- **Ex 6(c)** gave away (b) = 0; now "Describe what the graph does between … How does that fit with your answer to part (b)?"
+- **Ex 8(c)** said "the linear function"; now "the function you chose in part (b)", and the key notes that a table can fit a line without proving linearity ("could be").
+- **Ex 10:** lead-in added; the vertical-line key no longer writes 4/0 as a value.
+- **Remember note:** "Give exact answers … unless the problem gives decimals."
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked. Bridge awaits approval.

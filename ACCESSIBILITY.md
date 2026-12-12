@@ -54,3 +54,11 @@ This is an AI-assisted code-level review, not a compliance certification and not
   - **Markup:** a criteria list inside `<p>` (4.1.1) is now fixed for every block element.
 - **Section pages:** multi-outcome pages tag each exercise with its outcome in the legend, list every objective, and link every CheckIt bank.
 - **Still needs live testing:** the toggles, MathJax speech, and how the lower-alpha lists are read aloud.
+
+### 1.3 LF1 page, Dec 12, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. Contrast computed: blue line #1f4fbf 7.17:1, red dashed line #b3261e 6.54:1, grid #767676 4.54:1 on white.
+- **Two lines on one graph (Ex 7):** told apart by color, by solid vs. dashed, and by a text label on each line (1.4.1). Alt text gives each line's style and its marked points; it never states a slope, steepness or direction (the questions ask for those).
+- **Line graph with no marked points (Ex 4a, CheckIt style):** alt text says so; the grid points the line passes through are in a collapsed table (equal access).
+- **Fixed (shared build, every page):** empty `<p></p>` after an exercise legend is no longer written; part lists carry `type="a"` as well as the CSS, so screen readers say letters. **Fixed (LF1):** the "f" label sits next to its line instead of overlapping a marked point.
+- **Kept:** `<h4>`/`<h5>` headings (Dr. Romero's LibreTexts template).
+- **Still needs live testing:** the toggles by keyboard, MathJax speech, and sideways scroll of the longest student-work line at 320 px.

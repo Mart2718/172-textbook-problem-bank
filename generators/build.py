@@ -66,7 +66,7 @@ def render_problem(n, prob, out, review=False, tag=None):
         i = min(blocks)
         html.append(f"<p>{stem[:i]}</p>")
         html.append(stem[i:])
-    else:
+    elif stem.strip():
         html.append(f"<p>{stem}</p>")
     figs = figures_of(out)
     for f in figs:
@@ -90,7 +90,7 @@ def render_problem(n, prob, out, review=False, tag=None):
         html.append(f"<p>{parts[0][0]}</p>")
         ans = f"<p>{parts[0][1]}</p>"
     else:
-        html.append('<ol start="1" style="list-style-type: lower-alpha;">\n'
+        html.append('<ol start="1" type="a" style="list-style-type: lower-alpha;">\n'
                     + "\n".join(f"    <li>{p}</li>" for p, _ in parts) + "\n</ol>")
         ans = "\n    ".join(f"<p>{'abcdefgh'[i]}) {an}</p>" for i, (_, an) in enumerate(parts))
     for af in out.get("answer_figures") or []:  # e.g. one example graph for a sketch problem
