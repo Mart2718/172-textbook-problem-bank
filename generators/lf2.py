@@ -217,7 +217,7 @@ def standard_form_check_point(rng):
     parts = [
         (f"Solve the equation for {m('y')}.",
          f"{m(f'{coef_x(B, "y")} = {coef_x(-A)}{const(C)}')}, so {m(si(mm, bb))}."),
-        (f"State the slope and the {m('y')}-intercept as a point.", f"Slope {m(fr(mm))}; {m('y')}-intercept {m(pt((0, bb)))}."),
+        (f"State the slope and the {m('y')}-intercept. Give the {m('y')}-intercept as a point.", f"Slope {m(fr(mm))}; {m('y')}-intercept {m(pt((0, bb)))}."),
         (f"Is the point {m(pt(P))} on this line? Explain how you know.", verdict),
     ]
     return {"stem": f"A line has the equation {m(std(A, B, C))}.", "parts": parts, "figure": None}
@@ -236,7 +236,7 @@ def horizontal_vertical(rng):
         (f"Find an equation for the line through {m(pt((xv, y1)))} and {m(pt((xv, y2)))}.",
          f"{m(f'x = {xv}')}. Both points have {m('x')}-coordinate {m(xv)}, so the line is vertical; its slope is undefined, "
          f"and it has no slope-intercept or point-slope form."),
-        (f"The equation {m(f'{k}x = {k * xr}')} is in standard form with {m('B = 0')}. Describe its graph. What are its slope and {m('y')}-intercept, if it has them?",
+        (f"The equation {m(f'{k}x = {k * xr}')} has no {m('y')}-term. Describe its graph. What are its slope and {m('y')}-intercept, if it has them?",
          f"Dividing by {m(k)} gives {m(f'x = {xr}')}, a vertical line. Its slope is undefined, and it has no {m('y')}-intercept: "
          f"it never crosses the {m('y')}-axis, because every point on it has {m(f'x = {xr}')}, not {m('x = 0')}."),
     ]
@@ -260,7 +260,7 @@ def same_slope_new_point(rng):
         (f"Write an equation, in point-slope form, for the line with the same slope that passes through {m(pt(P))}.", m(ps(mm, P)) + "."),
         ("Rewrite your equation in slope-intercept form.", m(si(mm, bb)) + "."),
         ("How are the graphs of the two lines related? Explain.",
-         f"They have the same direction and steepness (equal slopes) but different {m('y')}-intercepts ({m(fr(b0))} and {m(fr(bb))}), "
+         f"They have the same direction and steepness (equal slopes) but different {m('y')}-intercepts, {m(pt((0, b0)))} and {m(pt((0, bb)))}, "
          f"so they never meet: the lines are <em>parallel</em>. Describing them as same steepness, never meeting, is a full answer."),
     ]
     return {"stem": f"Consider the line {m(std(A, B, C))}.", "parts": parts, "figure": None}
@@ -358,13 +358,14 @@ def tangent_line_bridge(rng):
          f"{m(ps(mm, P))}, which simplifies to {m(si(mm, bb))}."),
         (f"Use the tangent line to estimate {m(f'f({num(xe)})')}. Then compute {m(f'f({num(xe)})')} exactly.",
          f"Tangent line: {m(f'{fr(mm)}({num(xe)}) {const(bb)} = {num(est)}')}. Exact: {m(f'({num(xe)})^2 = {num(act)}')}. "
-         f"They differ by only {m(num(act - est))}. (In fact the gap is exactly {m(f'(x - {a})^2')}, which is {m(num(act - est))} at {m(f'x = {num(xe)}')}.)"),
+         f"They differ by only {m(num(act - est))}. (In fact the gap is exactly {m(f'(x - {a})^2')}, which is {m(num(act - est))} at {m(f'x = {num(xe)}')}.) "
+         f"Exact decimals or their fractions, {m(f'{num(est)} = {fr(est)}')} and {m(f'{num(act)} = {fr(act)}')}, are both fine here."),
         ("Why do you think the estimate is so close?",
          f"Near {m(pt(P))}, the curve and its tangent line are almost the same, so the line's output is nearly the curve's output. "
          f"In calculus, this is called <em>linear approximation</em>, and the slope {m(fr(mm))} is the <em>derivative</em> of {m('f')} at {m(f'x = {a}')}."),
     ]
     return {"stem": (f"Let {m('f(x) = x^2')}. In calculus you will learn to find the <em>tangent line</em> to a curve at a point: "
-                     f"the line that matches the curve's direction there (secant lines through that point get closer and closer to it). "
+                     f"the line that matches the curve's direction there. As a second point on the curve approaches {m(pt(P))}, the secant line through the two points approaches the tangent line. "
                      f"The tangent line to {m('f')} at the point {m(pt(P))} has slope {m(fr(mm))}."),
             "parts": parts, "figure": None,
             "bridge_note": "The tangent line is a point-slope line whose slope, the derivative, calculus supplies. Using it to estimate values is called linear approximation."}

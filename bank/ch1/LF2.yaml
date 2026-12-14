@@ -6,27 +6,27 @@ checkit: https://tbil.org/preview/precalculus/exercises/#/bank/LF2/
 objective: "Determine an equation for a line when given two points on the line and when given the slope and one point on the line. Express these equations in slope-intercept or point-slope form and determine the slope and y-intercept of a line given an equation."
 also_practiced: "horizontal and vertical lines, a line with the same slope as a given line, and an equation from a table (from the textbook section)."
 generator: lf2
-reminder: "Slope-intercept form is \\(y = mx + b\\); point-slope form is \\(y - y_0 = m(x - x_0)\\). Either form is a correct answer unless a problem asks for one. Give the \\(y\\)-intercept as a point, \\((0, b)\\), and use exact fractions."
+reminder: "Slope-intercept form is \\(y = mx + b\\); point-slope form is \\(y - y_0 = m(x - x_0)\\). For a nonvertical line, either form is a correct answer unless a problem asks for one. Write a vertical line as \\(x = k\\). Give the \\(y\\)-intercept as a point, \\((0, b)\\), and use exact fractions for the numbers in a line's equation."
 
 # Each problem names a template in generators/lf2.py. `seed` fixes the version
 # printed in the book; the practice site will draw new seeds every time.
 problems:
   # ---- CheckIt Practice: CheckIt LF2 task 1 (standard form) and task 2 (graph, slope and point, two points) ----
-  - {id: LF2-F-01, tier: floor, item_type: LF2.a, kind: template, template: standard_form_two, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF2-F-02, tier: floor, item_type: LF2.d, kind: template, template: line_from_graph, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF2-F-03, tier: floor, item_type: LF2.c, kind: template, template: slope_and_point, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF2-F-04, tier: floor, item_type: LF2.b, kind: template, template: two_points, seed: 3, answer: generated, solution: null, status: draft}
+  - {id: LF2-F-01, tier: floor, item_type: LF2.a, kind: template, template: standard_form_two, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF2-F-02, tier: floor, item_type: LF2.d, kind: template, template: line_from_graph, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF2-F-03, tier: floor, item_type: LF2.c, kind: template, template: slope_and_point, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF2-F-04, tier: floor, item_type: LF2.b, kind: template, template: two_points, seed: 3, answer: generated, solution: null, status: audited}
 
   # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
-  - {id: LF2-A-01, tier: assessment, item_type: LF2.b, kind: template, template: two_points_two_forms, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF2-A-02, tier: assessment, item_type: LF2.a, kind: template, template: standard_form_check_point, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF2-A-03, tier: assessment, item_type: LF2.e, kind: template, template: horizontal_vertical, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: LF2-A-04, tier: assessment, item_type: [LF2.a, LF2.f], kind: template, template: same_slope_new_point, seed: 4, answer: generated, solution: null, status: draft}
-  - {id: LF2-A-05, tier: assessment, item_type: LF2.g, kind: template, template: table_equation, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF2-A-06, tier: assessment, item_type: LF2.h, kind: template, template: read_point_slope, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: LF2-A-01, tier: assessment, item_type: LF2.b, kind: template, template: two_points_two_forms, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF2-A-02, tier: assessment, item_type: LF2.a, kind: template, template: standard_form_check_point, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF2-A-03, tier: assessment, item_type: LF2.e, kind: template, template: horizontal_vertical, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: LF2-A-04, tier: assessment, item_type: [LF2.a, LF2.f], kind: template, template: same_slope_new_point, seed: 4, answer: generated, solution: null, status: audited}
+  - {id: LF2-A-05, tier: assessment, item_type: LF2.g, kind: template, template: table_equation, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF2-A-06, tier: assessment, item_type: LF2.h, kind: template, template: read_point_slope, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Spot the Slip ----
-  - {id: LF2-S-01, tier: slip, item_type: LF2.a, kind: template, template: slip_divide_one_term, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: LF2-S-01, tier: slip, item_type: LF2.a, kind: template, template: slip_divide_one_term, seed: 2, answer: generated, solution: null, status: audited}
 
   # ---- Looking Ahead to Calculus (included on the page; Dr. Romero can cut it) ----
   - id: LF2-B-01
@@ -38,4 +38,4 @@ problems:
     bridge_note: "The tangent line is a point-slope line whose slope, the derivative, calculus supplies. Using it to estimate values is called linear approximation."
     answer: generated
     solution: null
-    status: draft
+    status: audited

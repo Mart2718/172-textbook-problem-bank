@@ -1,0 +1,62 @@
+{
+  "LF2-A-01": {
+    "seed": 1,
+    "sha256": "ef02ad9aa2ede28f6b3204bd69422b94744935174d983088896482235fea9bbd",
+    "template": "two_points_two_forms"
+  },
+  "LF2-A-02": {
+    "seed": 2,
+    "sha256": "8dbb2299206a549a8abfd7a7d8b5e78b7a4334cda5cd7b48de98a6be8f8c0c68",
+    "template": "standard_form_check_point"
+  },
+  "LF2-A-03": {
+    "seed": 3,
+    "sha256": "91f00fd09e3f6c2cea18c04b6995ccd8cf6dac1e4ee563909917aa38ad6abe81",
+    "template": "horizontal_vertical"
+  },
+  "LF2-A-04": {
+    "seed": 4,
+    "sha256": "0cbaee682a880caf24f2611720b15dd853284284e4da1f7327bad7381bff47a7",
+    "template": "same_slope_new_point"
+  },
+  "LF2-A-05": {
+    "seed": 1,
+    "sha256": "4aea8657d406899d57b6184880fa1f60ced86075e7cdaf3783a2c3e46d89abdb",
+    "template": "table_equation"
+  },
+  "LF2-A-06": {
+    "seed": 1,
+    "sha256": "6e24ee4e67af048ec2b7c878dc15aee5448f94b9b67b12f7f5b93b1e8b079431",
+    "template": "read_point_slope"
+  },
+  "LF2-B-01": {
+    "seed": 7,
+    "sha256": "a9c276529a03ffe7116eab3070fb66483011ee7f13afa7c4efe807fbab8e5816",
+    "template": "tangent_line_bridge"
+  },
+  "LF2-F-01": {
+    "seed": 1,
+    "sha256": "e25bc073ebf956c61354a7ef68bd6bade900ed870d76112cbdb870e2b3fbae00",
+    "template": "standard_form_two"
+  },
+  "LF2-F-02": {
+    "seed": 2,
+    "sha256": "9612b3ab06c1843cc0dd03739af92ce1d9da1dfbfd2df3b96ce91f746e049a15",
+    "template": "line_from_graph"
+  },
+  "LF2-F-03": {
+    "seed": 1,
+    "sha256": "6d882dd7bd6048a7abcb6f3b9bd2f5ea0c11e3a5638b4df665d67b425cc26841",
+    "template": "slope_and_point"
+  },
+  "LF2-F-04": {
+    "seed": 3,
+    "sha256": "f9e4916945fccc7992f72c3fdf09651b07881f641fda3ec566c000d1e8778b31",
+    "template": "two_points"
+  },
+  "LF2-S-01": {
+    "seed": 2,
+    "sha256": "e3dcde0c03310df9afb2f983ed70b227e05473b9cb1d1963b2a07ec9d5e0a255",
+    "template": "slip_divide_one_term"
+  }
+}

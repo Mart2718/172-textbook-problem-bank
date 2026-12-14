@@ -80,7 +80,7 @@ b) $y + 2 = -\dfrac{2}{5}(x - 6)$.
 
 c) $y = -\dfrac{2}{5}x + \dfrac{2}{5}$.
 
-d) They have the same direction and steepness (equal slopes) but different $y$-intercepts ($-1$ and $\dfrac{2}{5}$), so they never meet: the lines are *parallel*. Describing them as same steepness, never meeting, is a full answer.
+d) They have the same direction and steepness (equal slopes) but different $y$-intercepts, $(0, -1)$ and $(0, \dfrac{2}{5})$, so they never meet: the lines are *parallel*. Describing them as same steepness, never meeting, is a full answer.
 
 ---
 
@@ -122,6 +122,6 @@ b) $y = -\dfrac{1}{2}x + 5$; the $y$-intercept is $(0, 5)$.
 
 a) $y - 4 = 4(x - 2)$, which simplifies to $y = 4x - 4$.
 
-b) Tangent line: $4(2.1)  - 4 = 4.4$. Exact: $(2.1)^2 = 4.41$. They differ by only $0.01$. (In fact the gap is exactly $(x - 2)^2$, which is $0.01$ at $x = 2.1$.)
+b) Tangent line: $4(2.1)  - 4 = 4.4$. Exact: $(2.1)^2 = 4.41$. They differ by only $0.01$. (In fact the gap is exactly $(x - 2)^2$, which is $0.01$ at $x = 2.1$.) Exact decimals or their fractions, $4.4 = \dfrac{22}{5}$ and $4.41 = \dfrac{441}{100}$, are both fine here.
 
 c) Near $(2, 4)$, the curve and its tangent line are almost the same, so the line's output is nearly the curve's output. In calculus, this is called *linear approximation*, and the slope $4$ is the *derivative* of $f$ at $x = 2$.

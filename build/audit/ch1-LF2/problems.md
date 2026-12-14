@@ -79,7 +79,7 @@ A line has the equation $-9x - 8y = -8$.
 
 a. Solve the equation for $y$.
 
-b. State the slope and the $y$-intercept as a point.
+b. State the slope and the $y$-intercept. Give the $y$-intercept as a point.
 
 c. Is the point $(-8, 10)$ on this line? Explain how you know.
 
@@ -93,7 +93,7 @@ a. Find an equation for the line with slope $0$ that passes through $(-1, -4)$.
 
 b. Find an equation for the line through $(-2, 7)$ and $(-2, 2)$.
 
-c. The equation $5x = -20$ is in standard form with $B = 0$. Describe its graph. What are its slope and $y$-intercept, if it has them?
+c. The equation $5x = -20$ has no $y$-term. Describe its graph. What are its slope and $y$-intercept, if it has them?
 
 ---
 
@@ -163,7 +163,7 @@ b. Give the correct slope-intercept form and the $y$-intercept.
 
 ## Problem 12
 
-Let $f(x) = x^2$. In calculus you will learn to find the *tangent line* to a curve at a point: the line that matches the curve's direction there (secant lines through that point get closer and closer to it). The tangent line to $f$ at the point $(2, 4)$ has slope $4$.
+Let $f(x) = x^2$. In calculus you will learn to find the *tangent line* to a curve at a point: the line that matches the curve's direction there. As a second point on the curve approaches $(2, 4)$, the secant line through the two points approaches the tangent line. The tangent line to $f$ at the point $(2, 4)$ has slope $4$.
 
 a. Write an equation of the tangent line in point-slope form, then in slope-intercept form.
 

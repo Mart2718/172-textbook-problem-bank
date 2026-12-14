@@ -133,4 +133,12 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved, no math errors; graph, alt text and table agree. Applied: 7(c) asks for slope and y-intercept "if it has them"; 8(d) accepts "same steepness, never meet"; Ex 4's key notes the other point also works. **Compare (step 2):** ✅ 11 / ⚠️ 1 / ❌ 0. Fixed: the bridge no longer defines a tangent line as "the line that just touches a curve at one point" (false in general); it is the line matching the curve's direction, the limit of secant lines. The key adds that the gap is exactly (x − 2)², and Ex 2's key says a graph-read −1.5 is −3/2. CONVENTIONS gains rows for line equations and standard form.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT whole-page review (Dec 13):** every keyed answer correct; 6 findings, all fixed:
+- **Remember box** (must fix): either form is correct *for a nonvertical line*; a vertical line is written x = k; exact fractions apply to the numbers in a line's equation.
+- **Ex 12(b):** exact decimals or their fractions (4.4 = 22/5, 4.41 = 441/100) are both accepted.
+- **Ex 6(b):** "State the slope and the y-intercept. Give the y-intercept as a point." (matches Ex 1).
+- **Ex 7(c):** "B = 0" (undefined on the page) replaced by "has no y-term".
+- **Ex 8(d) key:** intercepts given as points, (0, −1) and (0, 2/5).
+- **Ex 12 intro:** "As a second point on the curve approaches (2, 4), the secant line through the two points approaches the tangent line."
+
+**Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF2.lock.json`.
