@@ -89,7 +89,8 @@ def write_packet(root, chapter, bank, outputs):
     probs = sorted(bank["problems"], key=lambda p: ORDER.index(p["tier"]))
     head = (f"# {bank['outcome']} · {bank['title']} (Section {bank['section']})\n\n"
             f"**Objective:** {bank['objective']}\n\n")
-    P = [head + "Solve every problem. Graphs are in `figures/`, named by problem number.\n"]
+    has_figs = any(outputs[q["id"]].get("figure") or outputs[q["id"]].get("figures") for q in probs)
+    P = [head + "Solve every problem." + (" Graphs are in `figures/`, named by problem number." if has_figs else "") + "\n"]
     K = [head + "Answer key. Compare it with your own solutions only after solving.\n"]
     for n, p in enumerate(probs, 1):
         o = outputs[p["id"]]

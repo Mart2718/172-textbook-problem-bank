@@ -163,3 +163,15 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Ex 11(b):** "a valid second point".
 
 **Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF3.lock.json`.
+
+## LF5 (section 1.4): in-house audit, Dec 14, 2026
+
+**Sources:** TBIL CheckIt LF5 generator (cost, population with calendar years, phone plan, rice, leaky container), Dr. Romero's LF5 textbook section, the LF2/LF3/LF5 FAQ repo, CheckIt support materials (LF5_audit.md: positive-rate key note, year slip, whole-number answers), Quiz 2 (1.4.3) and Midterm 1 (10A) item types. New item types LF5.f–i added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4 (cost; shrinking town in calendar years; leaky bucket with a negative slope; phone plan where x counts additional lines), Putting It Together 6 (rideshare model from two data points; two plans and break-even; candle model with intercepts and domain; savings model from a table with a round-up goal; ticket budget that rounds down; evaluate vs solve), Spot the Slip 1 (reporting x = years after as the calendar year), Looking Ahead 1 on the page (marginal cost: the slope for a linear model, approximated by the derivative for a curved one).
+
+**Generator checks:** exact Fraction arithmetic, money held to whole cents (asserted), every solved input substituted back; all 12 templates pass 59 seeds each.
+
+**Blind solve (step 1):** all 12 solved, no math errors. Fixed: two problems modeled the same town (Capeside) with contradictory numbers, so the slip uses its own towns; the shrinking town now loses at most 3% a year, and every "will be" year is in the future; plan comparison uses shirts/signs/mugs (not 80 dozen cookies); "vertical intercept" for H(t); "no interest" on the savings account; the larger bakery has its own fixed cost and a domain where its costs still rise; a table cell that showed "1{,}550" literally. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0. Fixed: units on the break-even answer ("28 shirts"); domain in interval notation, [0, 24]; "≈" for a rounded solution; dollar signs in the ticket key; the bridge now says calculus *approximates* marginal cost with the derivative (K′(1000) = 0.3 vs the one-more cost $0.2999). Shared fix: the blind packet mentions `figures/` only when a set has graphs.
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.

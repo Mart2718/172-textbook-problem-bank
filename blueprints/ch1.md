@@ -97,6 +97,10 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | LF5.c | Evaluate the model and interpret the result | Q2 1.4.3a, Mid 10A |
 | LF5.d | Solve for the input given an output | Q2 1.4.3b |
 | LF5.e | Build the linear model from a verbal description | Mid 10A |
+| LF5.f | Build the model from two data points or a table | Textbook 1.4 LF5 Activity 5; FAQ |
+| LF5.g | Compare two linear models: break-even and which is cheaper | Textbook Activity 6 |
+| LF5.h | Meaning of the input-intercept and a reasonable domain | Textbook Activities 2g, 3g; Check Your Understanding 2 |
+| LF5.i | Round a solution to fit the context (whole items: down for a budget, up to reach a goal) | Textbook Activity 4c; LF5 audit (CheckIt's whole-number answers) |
 
 ### PR1 · Graphing Quadratic Functions (1.5)
 | ID | Item type | Seen in |

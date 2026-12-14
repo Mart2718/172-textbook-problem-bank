@@ -75,3 +75,8 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Graphing for students who cannot draw:** the Remember box allows two points plus direction; the bridge lets students name the region's four corners instead of shading.
 - **Fixed:** vertical vs horizontal lines differ by orientation, solid/dashed and text labels (named in the alt); the shaded trapezoid has a dark outline (≥ 3:1); a stray plain-text point in Ex 10's key is now MathJax.
 - **Still needs live testing:** toggles by keyboard, MathJax speech, tick-label legibility at 320 px.
+
+### 1.4 LF5 page, Dec 14, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. No images; one data table (caption, `th scope="col"`).
+- **Fixed:** a table cell showed the TeX thousands separator literally ("1{,}550"); table cells now use plain "1,550" and the build was checked for any `{,}` outside math (0). The student-work box sets its own text color (#1a1a1a) along with its background, so it keeps its contrast under a dark theme.
+- **Still needs live testing:** how screen readers speak `\$1{,}500` in MathJax, reflow of the longest inline expressions at 320 px, and the toggles by keyboard.
