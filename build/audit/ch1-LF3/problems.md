@@ -78,7 +78,7 @@ a. Which point $(x_0, y_0)$ does this point-slope equation show? Check it by sub
 
 b. Use the slope to find a second point on the line.
 
-c. Graph the line, and label both points.
+c. Graph the line. Plot and label the point from part (a) and your second point from part (b).
 
 ---
 
@@ -100,7 +100,7 @@ A line has the equation $5x + 4y = -7$.
 
 a. Find both intercepts, and write each as a point.
 
-b. Graph the line, estimating where the intercepts fall on the grid.
+b. Graph the line, and show approximately where it crosses each axis.
 
 c. Find the slope, and use it to explain how you could check your graph.
 
@@ -154,7 +154,7 @@ A student was asked: *Graph the line $y = -\dfrac{1}{4}x + 3$.*
 
 a. Find the slip in the student's work and explain it in a sentence.
 
-b. Give the correct second point and describe the correct graph.
+b. Give a valid second point and describe the correct graph.
 
 ---
 
@@ -162,7 +162,7 @@ b. Give the correct second point and describe the correct graph.
 
 An object moves in a straight line with velocity $v(t) = 2t + 1$ meters per second, $t$ seconds after it starts.
 
-a. Graph $v(t)$ for $0 \le t \le 4$ by plotting its two endpoints. (Let the horizontal axis show $t$ from $0$ to $5$ and the vertical axis show $v$ from $0$ to $10$.)
+a. Graph $v(t)$ for $0 \le t \le 4$ by plotting its two endpoints and drawing only the segment between them. (If you cannot draw, name the endpoints and describe the segment that joins them.) (Let the horizontal axis show $t$ from $0$ to $5$ and the vertical axis show $v$ from $0$ to $10$.)
 
 b. Shade the region under the graph and above the $t$-axis, from $t = 0$ to $t = 4$. (If you cannot shade, name the region's four corners.) It is a trapezoid. Find its area.
 

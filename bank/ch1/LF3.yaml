@@ -6,27 +6,27 @@ checkit: https://tbil.org/preview/precalculus/exercises/#/bank/LF3/
 objective: "Graph a line given its equation or some combination of characteristics, such as points on the graph, a table of values, the slope, or the intercepts."
 also_practiced: "writing the equation of a line from a point and an intercept or from both intercepts (Quiz 2 item types), and matching an equation to its graph."
 generator: lf3
-reminder: "To graph a line, find two points on it, plot them, and draw the line through them, extended past both. A third point is a good check. Work on graph paper; a grid from \\(-8\\) to \\(8\\) fits every exercise except the last, which gives its own scale. If an intercept falls off your grid, use a different point. If you cannot draw, describe your graph instead: give two points on the line and say whether it rises, falls, or is horizontal or vertical."
+reminder: "To graph a line, find two points on it, plot them, and draw the line through them, extended past both. If the problem gives a restricted interval, draw only the segment on that interval. A third point is a good check. Work on graph paper; a grid from \\(-8\\) to \\(8\\) fits every exercise except the last, which gives its own scale. If an intercept falls off your grid, use a different point. If you cannot draw, describe your graph instead: give two points on the line and say whether it rises, falls, or is horizontal or vertical."
 
 # Each problem names a template in generators/lf3.py. `seed` fixes the version
 # printed in the book; the practice site will draw new seeds every time.
 problems:
   # ---- CheckIt Practice: CheckIt LF3 tasks 1-4 ----
-  - {id: LF3-F-01, tier: floor, item_type: LF3.e, kind: template, template: two_points_graph, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF3-F-02, tier: floor, item_type: LF3.e, kind: template, template: slope_intercept_graph, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF3-F-03, tier: floor, item_type: LF3.d, kind: template, template: horizontal_vertical_graph, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF3-F-04, tier: floor, item_type: [LF3.c, LF3.f], kind: template, template: equation_forms_graph, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: LF3-F-01, tier: floor, item_type: LF3.e, kind: template, template: two_points_graph, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF3-F-02, tier: floor, item_type: LF3.e, kind: template, template: slope_intercept_graph, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF3-F-03, tier: floor, item_type: LF3.d, kind: template, template: horizontal_vertical_graph, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF3-F-04, tier: floor, item_type: [LF3.c, LF3.f], kind: template, template: equation_forms_graph, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
-  - {id: LF3-A-01, tier: assessment, item_type: LF3.a, kind: template, template: point_and_x_intercept, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: LF3-A-02, tier: assessment, item_type: LF3.b, kind: template, template: two_intercepts, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: LF3-A-03, tier: assessment, item_type: LF3.c, kind: template, template: graph_point_slope, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF3-A-04, tier: assessment, item_type: LF3.d, kind: template, template: vertical_horizontal_through, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF3-A-05, tier: assessment, item_type: LF3.f, kind: template, template: fractional_intercepts, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: LF3-A-06, tier: assessment, item_type: LF3.g, kind: template, template: which_graph, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: LF3-A-01, tier: assessment, item_type: LF3.a, kind: template, template: point_and_x_intercept, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: LF3-A-02, tier: assessment, item_type: LF3.b, kind: template, template: two_intercepts, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: LF3-A-03, tier: assessment, item_type: LF3.c, kind: template, template: graph_point_slope, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF3-A-04, tier: assessment, item_type: LF3.d, kind: template, template: vertical_horizontal_through, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF3-A-05, tier: assessment, item_type: LF3.f, kind: template, template: fractional_intercepts, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: LF3-A-06, tier: assessment, item_type: LF3.g, kind: template, template: which_graph, seed: 2, answer: generated, solution: null, status: audited}
 
   # ---- Spot the Slip ----
-  - {id: LF3-S-01, tier: slip, item_type: LF3.e, kind: template, template: slip_negative_slope, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: LF3-S-01, tier: slip, item_type: LF3.e, kind: template, template: slip_negative_slope, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
   - id: LF3-B-01
@@ -38,4 +38,4 @@ problems:
     bridge_note: "When velocity stays positive, the area under its graph is distance traveled; calculus calls this area an integral."
     answer: generated
     solution: null
-    status: draft
+    status: audited

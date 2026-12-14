@@ -1,0 +1,62 @@
+{
+  "LF3-A-01": {
+    "seed": 3,
+    "sha256": "a1f390bea81e5ea0cb14ee6d919ab4524b220f2721b541fe4345577a687c5d3b",
+    "template": "point_and_x_intercept"
+  },
+  "LF3-A-02": {
+    "seed": 3,
+    "sha256": "91a3ea55cb07d88616cbc3f21abf759639ed07a9f5fbb069dd6f05bddadfce25",
+    "template": "two_intercepts"
+  },
+  "LF3-A-03": {
+    "seed": 2,
+    "sha256": "b0204051f315289414fde09a27712b95dccf9187a0da519f5add941538bc6cf5",
+    "template": "graph_point_slope"
+  },
+  "LF3-A-04": {
+    "seed": 1,
+    "sha256": "46f503b2d0981eebb8eea69a34d25bf800f9972171c0ad433b3281ba82e3aeaf",
+    "template": "vertical_horizontal_through"
+  },
+  "LF3-A-05": {
+    "seed": 3,
+    "sha256": "009115d23093af74f9e49cdc5d1dff8e040a2e7008863bd8b3493d60cde3aa3a",
+    "template": "fractional_intercepts"
+  },
+  "LF3-A-06": {
+    "seed": 2,
+    "sha256": "d477a3d1d9bf401c36555f3438e404f31514490b4a3c24a4085f09599b324f55",
+    "template": "which_graph"
+  },
+  "LF3-B-01": {
+    "seed": 2,
+    "sha256": "e35527fec0315abd7befeaa09eb99f3644fe2ced21b952c5676ac67a63366780",
+    "template": "velocity_area_bridge"
+  },
+  "LF3-F-01": {
+    "seed": 1,
+    "sha256": "e67b943bd3973c36562322de14387d784f7d4ca60ab1a3b8bfc2e365c0bc5159",
+    "template": "two_points_graph"
+  },
+  "LF3-F-02": {
+    "seed": 2,
+    "sha256": "7c0c7008b128337eabb90784369a76232cd6520ba7d4f8ae019ffaa067f8237a",
+    "template": "slope_intercept_graph"
+  },
+  "LF3-F-03": {
+    "seed": 1,
+    "sha256": "9cdedeff68ddeb8fcbdbc768213ecc89424569acee703d3c595df2229b73b7e1",
+    "template": "horizontal_vertical_graph"
+  },
+  "LF3-F-04": {
+    "seed": 1,
+    "sha256": "d83de92a2d19025f0aeb58c81d80a6dc999ce5d6656c320d879fc6ef67c90881",
+    "template": "equation_forms_graph"
+  },
+  "LF3-S-01": {
+    "seed": 1,
+    "sha256": "1c23a5d98af031abadf91ad5b37bdb89bf5f6d3fe525d1218b6b1732588ef767",
+    "template": "slip_negative_slope"
+  }
+}

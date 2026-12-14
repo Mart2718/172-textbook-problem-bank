@@ -218,13 +218,16 @@ def write_page_review(root, chapter, banks, outputs, tiers, header_html, footer_
                 md.append("\n" + "\n\n".join(f"{letters[i]}. {to_md(q)}" for i, (q, _) in enumerate(o["parts"])) + "\n")
                 ans = "\n\n".join(f"{letters[i]}) {to_md(a)}" for i, (_, a) in enumerate(o["parts"]))
             md.append(f"\n**Answer** *(hidden until the student clicks it)*:\n\n{ans}\n")
-            for j, af in enumerate(o.get("answer_figures") or []):
-                fname = f"exercise-{n:02d}-answer.png"
+            afl = o.get("answer_figures") or []
+            for j, af in enumerate(afl):
+                fname = f"exercise-{n:02d}{letters[j] if len(afl) > 1 else ''}-answer.png"
                 figs.append((af["file"], fname))
                 md.append(f"\n**{af.get('label', 'Example')}** (inside the Answer): attached image `{fname}`  \n*Alt text:* {af['alt']}\n")
     md.append("\n" + _frame_md(footer_html) + "\n")
     path = os.path.join(out_dir, f"{stem}-page-review.md")
     open(path, "w").write(re.sub(r"\n{3,}", "\n\n", "".join(md)))
+    names = [nm for _, nm in figs]
+    assert len(names) == len(set(names)), "every image in the review zip needs its own file name"
     zpath = os.path.join(out_dir, f"{stem}-page-review.zip")
     with zipfile.ZipFile(zpath, "w") as z:
         z.write(path, os.path.basename(path))

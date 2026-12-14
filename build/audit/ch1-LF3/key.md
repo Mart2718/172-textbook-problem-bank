@@ -85,13 +85,13 @@ c) Plot $(-3, 0)$ and $(0, 4)$, then draw the line through them, extended past b
 ## Problem 7  
 `LF3-A-03` · Putting It Together Practice · item type LF3.c
 
-**Answer graph for part (c)** (`key-figures/key-problem-07a.png`). *Alt text:* Answer graph for part (c): a straight line that falls from left to right, drawn across the grid, with filled dots at (-4, 1) and (-2, -2). Grid lines are 1 unit apart, and both axes run from -8 to 8.
+**Answer graph for part (c)** (`key-figures/key-problem-07a.png`). *Alt text:* Answer graph for part (c): a straight line that falls from left to right, drawn across the grid, with filled dots at (-4, 1) and (-2, -2). Each dot is labeled with its coordinates. Grid lines are 1 unit apart, and both axes run from -8 to 8.
 
 a) $(-4, 1)$. At $x = -4$ the right side is $-\dfrac{3}{2}(0) = 0$, so $y = 1$.
 
 b) Slope $-\dfrac{3}{2} = \dfrac{-3}{2}$: from $(-4, 1)$, move right 2 and down 3 to $(-2, -2)$. (Any point reached by repeating or reversing this move is also correct.)
 
-c) Plot $(-4, 1)$ and $(-2, -2)$, then draw the line through them, extended past both (slope $-\dfrac{3}{2}$; it falls from left to right).
+c) Label $(-4, 1)$ and $(-2, -2)$ (or your own second point) with their coordinates. Plot $(-4, 1)$ and $(-2, -2)$, then draw the line through them, extended past both (slope $-\dfrac{3}{2}$; it falls from left to right).
 
 ---
 

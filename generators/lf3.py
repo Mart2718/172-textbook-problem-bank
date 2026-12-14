@@ -54,6 +54,9 @@ def draw(lines, fname, title, window=W):
             ax.plot(xs, float(L["m"]) * xs + float(L["b"]), color=color, linestyle=style, linewidth=2.4, zorder=3)
         for (px, py) in L.get("dots", []):
             ax.plot([float(px)], [float(py)], "o", color=color, markersize=7, zorder=5)
+            if L.get("dot_labels"):
+                ax.text(float(px) + 0.35, float(py) + 0.35, f"({num(px)}, {num(py)})", fontsize=11, color="#111111", zorder=6,
+                        bbox=dict(facecolor="white", edgecolor="none", pad=1))
         if L.get("label"):
             lx, ly = L["label_at"]
             ax.text(float(lx), float(ly), L["label"], fontsize=12, color=color, zorder=6,
@@ -278,14 +281,16 @@ def graph_point_slope(rng, fname_tag):
                 continue
     bb = Fr(P[1]) - mm * P[0]
     assert on_line(mm, bb, P) and on_line(mm, bb, Q)
-    fig = answer_fig([{"m": mm, "b": bb, "dots": [P, Q]}], fname_tag, "Answer graph for part (c)", "Answer graph for part (c): " + line_alt(P, Q, mm)[14:])
+    fig = answer_fig([{"m": mm, "b": bb, "dots": [P, Q], "dot_labels": True}], fname_tag, "Answer graph for part (c)",
+                     "Answer graph for part (c): " + line_alt(P, Q, mm, extra=" Each dot is labeled with its coordinates.")[14:])
     parts = [
         (f"Which point {m('(x_0, y_0)')} does this point-slope equation show? Check it by substituting.",
          f"{m(pt(P))}. At {m(f'x = {P[0]}')} the right side is {m(fr(mm) + '(0) = 0')}, so {m(f'y = {P[1]}')}."),
         ("Use the slope to find a second point on the line.",
          f"Slope {m(slope_as_move(mm, rise, run))}: from {m(pt(P))}, move {move_words(rise, run)} to {m(pt(Q))}. "
          f"(Any point reached by repeating or reversing this move is also correct.)"),
-        ("Graph the line, and label both points.", line_key(P, Q, mm)),
+        ("Graph the line. Plot and label the point from part (a) and your second point from part (b).",
+         f"Label {m(pt(P))} and {m(pt(Q))} (or your own second point) with their coordinates. " + line_key(P, Q, mm)),
     ]
     return {"stem": f"A line has the equation {m(ps(mm, P))}.", "parts": parts, "figure": None, "answer_figures": [fig]}
 
@@ -338,7 +343,7 @@ def fractional_intercepts(rng, fname_tag):
     parts = [
         ("Find both intercepts, and write each as a point.",
          f"{m('y = 0')}: {m(coef_x(A) + f' = {C}')}, so {m(pt(X))}. {m('x = 0')}: {m(coef_x(B, 'y') + f' = {C}')}, so {m(pt(Y))}."),
-        ("Graph the line, estimating where the intercepts fall on the grid.",
+        ("Graph the line, and show approximately where it crosses each axis.",
          f"Plot {m(pt(X))} on the {m('x')}-axis, {between(xi)}, and {m(pt(Y))} on the {m('y')}-axis, {between(yi)}. "
          f"Draw the line through them, extended past both. "
          + (f"(You may instead plot whole-number points on the line, such as {m(pt(lat[0]))} and {m(pt(lat[1]))}, and check that the line crosses the axes near the intercepts.)" if len(lat) >= 2 else "")),
@@ -417,7 +422,7 @@ def slip_negative_slope(rng, fname_tag):
         ("Find the slip in the student's work and explain it in a sentence.",
          f"The slope {m(fr(mm))} is negative, so the rise is {m(-p)}: moving right {m(q)} means moving <em>down</em> {m(p)}, not up. "
          f"The student's line rises, but a line with a negative slope falls from left to right. (The {m('y')}-intercept is correct.)"),
-        ("Give the correct second point and describe the correct graph.",
+        ("Give a valid second point and describe the correct graph.",
          f"From {m(pt(P))}, move right {m(q)} and down {m(p)} to {m(pt(Qr))} (or left {m(q)} and up {m(p)} to {m(pt((-q, b + p)))}). "
          + line_key(P, Qr, mm)),
     ]
@@ -451,7 +456,7 @@ def velocity_area_bridge(rng, fname_tag):
                 f"and v in meters per second. The region under the segment and above the t-axis, from t = 0 to t = {T}, is shaded with "
                 f"diagonal hatching; it is a trapezoid with parallel vertical sides of lengths {v0} and {vT} and width {T}.")
     parts = [
-        (f"Graph {m('v(t)')} for {m(f'0 \\le t \\le {T}')} by plotting its two endpoints. (Let the horizontal axis show {m('t')} from {m(0)} to {m(T + 1)} and the vertical axis show {m('v')} from {m(0)} to {m(vT + 1)}.)",
+        (f"Graph {m('v(t)')} for {m(f'0 \\le t \\le {T}')} by plotting its two endpoints and drawing only the segment between them. (If you cannot draw, name the endpoints and describe the segment that joins them.) (Let the horizontal axis show {m('t')} from {m(0)} to {m(T + 1)} and the vertical axis show {m('v')} from {m(0)} to {m(vT + 1)}.)",
          f"{m(pt((0, v0)))}, the {m('v')}-intercept (the starting velocity), and {m(pt((T, vT)))}, since {m(f'v({T}) = {a}({T}) + {v0} = {vT}')}. "
          f"The graph is the segment between them (slope {m(a)}: the velocity grows by {m(a)} meters per second each second)."),
         (f"Shade the region under the graph and above the {m('t')}-axis, from {m('t = 0')} to {m(f't = {T}')}. (If you cannot shade, name the region's four corners.) It is a trapezoid. Find its area.",

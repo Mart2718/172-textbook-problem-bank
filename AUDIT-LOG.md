@@ -155,4 +155,11 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved; every graph matched its alt text. Applied: 7(a) asks for "the point (x₀, y₀)"; any second point accepted; 9(b) also accepts whole-number points; the bridge gives its axis scale, asks for the endpoints, and lets students name the four corners instead of shading; the Remember box says the −8 to 8 grid fits every exercise except the last, and to use another point if an intercept is off the grid. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0, all 14 answer graphs checked. Fixed: Ex 3 answer graphs show two dots each; Ex 9 alt text names the intercepts exactly (with decimals) and (c) suggests checking whole-number points; the bridge now says area = distance *when velocity stays positive* (in general the integral of velocity is displacement), and the graph's scale matches the prompt.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT whole-page review (Dec 14):** every keyed answer correct; 5 findings, all fixed:
+- **Review zip** (must fix): answer graphs for multi-part exercises shared one file name inside the ChatGPT zip (the LibreTexts page itself always used distinct image URLs). Shared fix in `packet.py`: part letters in the names (`exercise-03a-answer.png`), and the build now stops if two images in a zip share a name.
+- **Remember box / Ex 12(a):** a restricted interval means drawing only that segment; 12(a) lets students name the endpoints and describe the segment.
+- **Ex 7(c):** asks students to plot and label the two points; the answer graph labels them with coordinates.
+- **Ex 9(b):** "show approximately where it crosses each axis" (allows the whole-number-point method in the key).
+- **Ex 11(b):** "a valid second point".
+
+**Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF3.lock.json`.
