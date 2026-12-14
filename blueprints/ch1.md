@@ -85,6 +85,9 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | LF3.b | Equation from both intercepts | Q2 1.4.2b |
 | LF3.c | Graph a point-slope equation; label two points | Mid 9A |
 | LF3.d | Graph a vertical or horizontal line | Mid 9B |
+| LF3.e | Graph from two points, a slope and an intercept, or a slope and a point (signed rise and run) | CheckIt LF3 tasks 1–2; textbook 1.4 LF3 Activities 1–4, 8 |
+| LF3.f | Graph from an equation in standard form, including fractional intercepts | CheckIt LF3 task 4; textbook Activity 8i |
+| LF3.g | Match a point-slope equation to its graph (sign, reciprocal and misread-point distractors) | Textbook Activity 5; LF2 FAQ "flip the signs" |
 
 ### LF5 · Linear Models and Meanings (1.4)
 | ID | Item type | Seen in |

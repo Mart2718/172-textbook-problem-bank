@@ -19,6 +19,7 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Rates in context (LF1) | Units as "*output units* per *input unit*" (gallons per minute); an exact terminating decimal is fine when the data are whole numbers (\(-5.5\) gallons per minute) | Textbook 1.3 (Check Your Understanding 3) |
 | Equations of lines (LF2) | Slope-intercept \(y = mx + b\) **or** point-slope \(y - y_0 = m(x - x_0)\) accepted unless the problem names a form (CheckIt accepts both); keys give both. Coefficients as reduced fractions, \(-\dfrac{2}{3}x\); \(y\)-intercept as a point \((0, b)\); vertical lines as \(x = k\), horizontal as \(y = k\) | S1, textbook 1.4 |
 | Standard form (LF2) | \(Ax + By = C\) with \(A\) and \(B\) not both 0 (textbook 1.4); \(B = 0\) gives a vertical line | Textbook 1.4 |
+| Graphing a line (LF3) | Key gives two exact points and the direction (rises / falls / horizontal / vertical), plus an answer graph on CheckIt's −8 to 8 grid. Students who cannot draw may answer with two points and the direction. Fractional intercepts are plotted by estimate and named exactly | CheckIt LF3, textbook 1.4 |
 
 ## Lists of solutions
 

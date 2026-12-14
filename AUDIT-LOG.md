@@ -142,3 +142,17 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Ex 12 intro:** "As a second point on the curve approaches (2, 4), the secant line through the two points approaches the tangent line."
 
 **Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF2.lock.json`.
+
+## LF3 (section 1.4): in-house audit, Dec 14, 2026
+
+**Sources:** TBIL CheckIt LF3 generator (two points / point and intercept / two intercepts; slope with a point or intercept; x = c or y = c; an equation in point-slope, slope-intercept or standard form), Dr. Romero's LF3 textbook section, the LF2/LF3/LF5 FAQ repo, CheckIt support materials (LF3_audit.md), Quiz 2 (1.4.2a, 1.4.2b) and Midterm 1 (9A, 9B) item types. New item types LF3.e–g added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4 (CheckIt's four tasks), Putting It Together 6 (point and x-intercept → equation and graph; both intercepts → equation and graph; graph a point-slope equation and label two points; vertical and horizontal lines through one point and which is the y-axis; standard form with fractional intercepts; which of four graphs matches a point-slope equation), Spot the Slip 1 (moving up for a negative slope, student's graph shown), Looking Ahead 1 on the page (area under a velocity line is distance: the integral).
+
+**Answer format:** graphing answers give two exact points, the slope and the direction, plus an answer graph (inside the collapsed Answer) with full alt text. 19 figures.
+
+**Generator checks:** every named point asserted on its line; all 12 templates pass 24 seeds each.
+
+**Blind solve (step 1):** all 12 solved; every graph matched its alt text. Applied: 7(a) asks for "the point (x₀, y₀)"; any second point accepted; 9(b) also accepts whole-number points; the bridge gives its axis scale, asks for the endpoints, and lets students name the four corners instead of shading; the Remember box says the −8 to 8 grid fits every exercise except the last, and to use another point if an intercept is off the grid. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0, all 14 answer graphs checked. Fixed: Ex 3 answer graphs show two dots each; Ex 9 alt text names the intercepts exactly (with decimals) and (c) suggests checking whole-number points; the bridge now says area = distance *when velocity stays positive* (in general the integral of velocity is displacement), and the graph's scale matches the prompt.
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.

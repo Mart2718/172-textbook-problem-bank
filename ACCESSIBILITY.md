@@ -68,3 +68,10 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Graph (Ex 2, CheckIt style, no marked points):** alt text gives no slope, intercept or equation; the grid points on the line are in a collapsed table (equal access). The y-intercept falls between grid lines for every student.
 - **Fixed:** the prompt now comes *before* the graph (1.3.2; shared build: a single prompt may sit in the stem, and an empty prompt paragraph is not written); alt text says "the table that follows the graph" instead of "below".
 - **Still needs live testing:** the toggles by keyboard, MathJax speech, and reflow of the longest answer lines at 320 px.
+
+### 1.4 LF3 page, Dec 14, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. Contrast: blue #1f4fbf 7.17:1, red dashed #b3261e 6.54:1, grid #767676 4.54:1 on white.
+- **Question graphs (Ex 10 choices A–D, Ex 11 student's graph):** alt text gives two dotted points and rises/falls, what a sighted student reads, and never which choice is right or what the slip is. **Answer graphs** sit inside the collapsed Answer and carry full descriptions.
+- **Graphing for students who cannot draw:** the Remember box allows two points plus direction; the bridge lets students name the region's four corners instead of shading.
+- **Fixed:** vertical vs horizontal lines differ by orientation, solid/dashed and text labels (named in the alt); the shaded trapezoid has a dark outline (≥ 3:1); a stray plain-text point in Ex 10's key is now MathJax.
+- **Still needs live testing:** toggles by keyboard, MathJax speech, tick-label legibility at 320 px.
