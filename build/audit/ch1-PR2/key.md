@@ -60,11 +60,11 @@ d) $[0, 3]$: from release until the ball hits the ground; after $3$ seconds the 
 
 a) Slope $\dfrac{28 - 32}{10 - 8} = -2$ hundred members per dollar; $32 = -2(8) + b$ gives $b = 48$: $Q(p) = -2p + 48$ hundred members.
 
-b) $R(p) = p(-2p + 48) = -2p^2 + 48p$ hundred dollars.
+b) $R(p) = p(-2p + 48) = -2p^2 + 48p$ hundred dollars per month.
 
 c) $p = -\dfrac{48}{2(-2)} = 12$: $\$12$ per monthly membership.
 
-d) $Q(12) = 24$ hundred, so $2{,}400$ members; revenue $12 \cdot 24 = 288$ hundred dollars, or $\$28{,}800$.
+d) $Q(12) = 24$ hundred, so $2{,}400$ members; revenue $12 \cdot 24 = 288$ hundred dollars, or $\$28{,}800$ per month.
 
 ---
 
@@ -93,7 +93,7 @@ c) $w = -\dfrac{78}{2\left(-\frac{3}{2}\right)} = 26$ feet and $L = 39$ feet; th
 ## Problem 9  
 `PR2-A-05` · Putting It Together Practice · item type PR2.e
 
-a) Set $-16t^2 + 64t = 48$. Then $16t^2 - 64t + 48 = 0$; divide by $16$: $t^2 - 4t + 3 = 0$; factor: $(t - 1)(t - 3) = 0$. So the ball is there at $t = 1$ seconds (going up) and $t = 3$ seconds (coming down).
+a) Set $-16t^2 + 64t = 48$. Then $16t^2 - 64t + 48 = 0$; divide by $16$: $t^2 - 4t + 3 = 0$; factor: $(t - 1)(t - 3) = 0$. So the ball is there at $1$ second after launch (going up) and $3$ seconds after launch (coming down).
 
 b) At $t = 2$ seconds, exactly halfway between $1$ and $3$: the parabola is symmetric about its vertex.
 
@@ -128,6 +128,6 @@ b) $s(1.5) = 40$ feet, $1.5$ seconds after launch.
 
 a) Volume = base area × height. Cutting $x$ inches from both ends of each side leaves a square base $12 - 2x$ inches on a side, and the folded sides make the height $x$, so $V(x) = (12 - 2x)^2 \cdot x$. The side $12 - 2x$ and the height $x$ must both be positive, so $0 < x < 6$.
 
-b) $V(1) = 100$; $V(1.5) = 121.5$; $V(2) = 128$; $V(2.5) = 122.5$; $V(3) = 108$. The largest is at $x = 2$: $128$ cubic inches.
+b) $V(1) = 100$; $V(1.5) = 121.5$; $V(2) = 128$; $V(2.5) = 122.5$; $V(3) = 108$. Among the 5 cut sizes in the table, $x = 2$ inches gives the largest volume, $128$ cubic inches. (Part (c) explains why it is the overall maximum.)
 
 c) $V$ is a cubic, not a quadratic, so it has no vertex formula, and a table only suggests where the maximum is. Calculus finds where the slope of the tangent line, the derivative, is $0$, and confirms that the largest volume is exactly at $x = 2$.

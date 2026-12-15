@@ -66,7 +66,7 @@ A climbing gym has $3{,}200$ members when the monthly membership costs $\$8$. Ra
 
 a. Write a linear function $Q(p)$ for the number of members, in hundreds, at price $p$ dollars.
 
-b. Revenue is price times quantity. Write the revenue $R(p)$, in hundreds of dollars.
+b. Revenue is price times quantity. Write the revenue $R(p)$, in hundreds of dollars per month.
 
 c. What price maximizes revenue?
 
@@ -76,7 +76,7 @@ d. How many members pay at that price? What is the maximum revenue, in dollars?
 
 ## Problem 7
 
-A rancher has $104$ feet of fencing for three sides of a rectangular pen. A long straight wall of the barn forms the fourth side.
+A rancher has $104$ feet of fencing for three sides of a rectangular pen. A long straight wall of the barn forms the fourth side. Use all $104$ feet of fencing.
 
 a. Let $l$ be the length of each side perpendicular to the wall. Write the length $w$ of the side parallel to the wall in terms of $l$.
 
@@ -88,7 +88,7 @@ c. Find the dimensions that give the largest area, and the largest area.
 
 ## Problem 8
 
-A gardener has $156$ feet of fencing to enclose a rectangular garden and split it into two pens with one more fence across the middle, parallel to the two ends.
+A gardener has $156$ feet of fencing to enclose a rectangular garden and split it into two pens with one more fence across the middle, parallel to the two ends. Use all $156$ feet of fencing.
 
 a. Let $w$ be the length of each of the three parallel fences (the two ends and the divider), and $L$ the length of each long side. Write an equation for the total fencing.
 

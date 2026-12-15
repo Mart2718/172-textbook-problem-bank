@@ -1,0 +1,62 @@
+{
+  "PR2-A-01": {
+    "seed": 2,
+    "sha256": "ffa2ccc8ed00098a743a2ae2ba8f566e86f9635b81dd04e70ce9cbefbe32c45c",
+    "template": "projectile_full"
+  },
+  "PR2-A-02": {
+    "seed": 1,
+    "sha256": "b62974d429524b5578d0b49679421e4f005958ac435165988a71539d9e3158b1",
+    "template": "revenue_demand"
+  },
+  "PR2-A-03": {
+    "seed": 2,
+    "sha256": "68f5f4301dfe12330ddca25199f7c95ae130141dbf0b93560f16266f033f3478",
+    "template": "barn_fence"
+  },
+  "PR2-A-04": {
+    "seed": 2,
+    "sha256": "c6abe052361ade4a65307ab6e032e2368c1928400a4a00dd90e18895d51bc279",
+    "template": "two_pens"
+  },
+  "PR2-A-05": {
+    "seed": 1,
+    "sha256": "40595a89d7a5dd0bf0b0a6c24ee0e9b37a1d269740c41b4b7a18089e2b467b64",
+    "template": "two_times"
+  },
+  "PR2-A-06": {
+    "seed": 1,
+    "sha256": "29b3586927d0188c6b5b14bfff9396f1d8a68969f9aa98e6f4e53ad909e19cd1",
+    "template": "whole_tickets"
+  },
+  "PR2-B-01": {
+    "seed": 1,
+    "sha256": "147e9e0643b868ae7d9323e0c9b54f4d4e5d2154b8d84624a05669360e3b02f7",
+    "template": "box_bridge"
+  },
+  "PR2-F-01": {
+    "seed": 1,
+    "sha256": "55b2dedf9bd2ec517d69be8b45ecbbb945cd3c006453df41ee2f0ca323e4a277",
+    "template": "age_story"
+  },
+  "PR2-F-02": {
+    "seed": 2,
+    "sha256": "025d86cb8ab1f0b22399dfdd90dcdc14ab706a40edf4c19dcff6738240c51ffd",
+    "template": "projectile_height"
+  },
+  "PR2-F-03": {
+    "seed": 2,
+    "sha256": "720ac2561d5f76ffb70ba0b549b916ba8d4df6bf27482a9ff3b1657764c92f24",
+    "template": "projectile_ground"
+  },
+  "PR2-F-04": {
+    "seed": 2,
+    "sha256": "4ad93978905bb522b5cf593f19d95e7a44548d2cef3af89783cc89bebe2e7d14",
+    "template": "cost_story"
+  },
+  "PR2-S-01": {
+    "seed": 2,
+    "sha256": "6aba8a1621e8d4b9b5aa597ac79a95da22df4526fcf0a5bc8426e7cb00d50837",
+    "template": "slip_vertex_coordinate"
+  }
+}

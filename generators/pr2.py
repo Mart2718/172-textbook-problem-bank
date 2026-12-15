@@ -161,18 +161,18 @@ def revenue_demand(rng):
         if q2 > 0 and pstar.denominator in (1, 2) and pstar > p2:
             break
     qstar = slope * pstar + q0; rstar = pstar * qstar
-    venue = rng.choice([("A climbing gym", "members", "monthly membership"), ("A food-delivery app", "subscribers", "monthly subscription"),
-                        ("A community theater", "season-ticket holders", "season ticket")])
-    who, people, item = venue
+    venue = rng.choice([("A climbing gym", "members", "monthly membership", "per month"), ("A food-delivery app", "subscribers", "monthly subscription", "per month"),
+                        ("A community theater", "season-ticket holders", "season ticket", "per season")])
+    who, people, item, per = venue
     sp_ = ("-" if slope == -1 else str(slope)) + "p"
     parts = [
         (f"Write a linear function {m('Q(p)')} for the number of {people}, in hundreds, at price {m('p')} dollars.",
          f"Slope {m(r'\dfrac{' + f'{q2} - {q1}' + '}{' + f'{p2} - {p1}' + '} = ' + str(slope))} hundred {people} per dollar; {m(f'{q1} = {slope}({p1}) + b')} gives {m(f'b = {q0}')}: "
          f"{m(f'Q(p) = {sp_} + {q0}')} hundred {people}."),
-        (f"Revenue is price times quantity. Write the revenue {m('R(p)')}, in hundreds of dollars.", m(f"R(p) = p({sp_} + {q0}) = {poly(slope, q0, 0, 'p')}") + " hundred dollars."),
+        (f"Revenue is price times quantity. Write the revenue {m('R(p)')}, in hundreds of dollars {per}.", m(f"R(p) = p({sp_} + {q0}) = {poly(slope, q0, 0, 'p')}") + f" hundred dollars {per}."),
         ("What price maximizes revenue?", f"{m(r'p = -\dfrac{' + str(q0) + '}{2(' + str(slope) + ')} = ' + num(pstar))}: {m(money(pstar))} per {item}."),
         (f"How many {people} pay at that price? What is the maximum revenue, in dollars?",
-         f"{m(f'Q({num(pstar)}) = {num(qstar)}')} hundred, so {m(big(qstar * 100))} {people}; revenue {m(f'{num(pstar)} \\cdot {num(qstar)} = {num(rstar)}')} hundred dollars, or {m(money(rstar * 100))}."),
+         f"{m(f'Q({num(pstar)}) = {num(qstar)}')} hundred, so {m(big(qstar * 100))} {people}; revenue {m(f'{num(pstar)} \\cdot {num(qstar)} = {num(rstar)}')} hundred dollars, or {m(money(rstar * 100))} {per}."),
     ]
     assert slope * pstar ** 2 + q0 * pstar == rstar
     return {"stem": (f"{who} has {m(big(q1 * 100))} {people} when the {item} costs {m(money(p1))}. Raising the price to {m(money(p2))} would leave "
@@ -195,7 +195,8 @@ def barn_fence(rng):
          f"{m(r'l = -\dfrac{' + str(F) + '}{2(-2)} = ' + num(L))} feet and {m(f'w = {F} - 2({num(L)}) = {num(W)}')} feet; "
          f"the area is {m(f'{num(L)} \\cdot {num(W)} = {big(A)}')} square feet."),
     ]
-    return {"stem": (f"A rancher has {m(F)} feet of fencing for three sides of a rectangular pen. A long straight wall of the barn forms the fourth side."),
+    return {"stem": (f"A rancher has {m(F)} feet of fencing for three sides of a rectangular pen. A long straight wall of the barn forms the fourth side. "
+                     f"Use all {m(F)} feet of fencing."),
             "parts": parts, "figure": None}
 
 
@@ -215,7 +216,7 @@ def two_pens(rng):
          f"{m(f'{num(w)} \\cdot {num(L)} = {big(A)}')} square feet."),
     ]
     return {"stem": (f"A gardener has {m(F)} feet of fencing to enclose a rectangular garden and split it into two pens with one more fence across the middle, "
-                     f"parallel to the two ends."),
+                     f"parallel to the two ends. Use all {m(F)} feet of fencing."),
             "parts": parts, "figure": None}
 
 
@@ -234,7 +235,7 @@ def two_times(rng):
     parts = [
         (f"When is the ball {m(H)} feet high?",
          f"Set {m(f'-16t^2 + {b}t = {H}')}. Then {m(f'16t^2 - {b}t + {H} = 0')}; divide by {m(16)}: {m(f't^2 - {T}t + {t1 * t2} = 0')}; factor: {m(f'(t - {t1})(t - {t2}) = 0')}. So the ball is there "
-         f"at {m(f't = {t1}')} seconds (going up) and {m(f't = {t2}')} seconds (coming down)."),
+         f"at {m(t1)} {'second' if t1 == 1 else 'seconds'} after launch (going up) and {m(t2)} seconds after launch (coming down)."),
         ("When does the ball reach its maximum height? How is that time related to your two answers in part (a)?",
          f"At {m(f't = {num(tm)}')} seconds, exactly halfway between {m(t1)} and {m(t2)}: the parabola is symmetric about its vertex."),
         ("What is the maximum height?", f"{m(f's({num(tm)}) = {num(smax)}')} feet."),
@@ -314,7 +315,7 @@ def box_bridge(rng):
          f"Volume = base area × height. Cutting {m('x')} inches from both ends of each side leaves a square base {m(f'{S} - 2x')} inches on a side, and the folded sides make the height {m('x')}, so {m(f'V(x) = ({S} - 2x)^2 \\cdot x')}. "
          f"The side {m(f'{S} - 2x')} and the height {m('x')} must both be positive, so {m(f'0 < x < {S // 2}')}."),
         (f"Fill in the table for {m('x =')} " + ", ".join(m(num(v)) for v in xs) + ". Which cut appears to give the largest volume?",
-         "; ".join(f"{m(f'V({num(v)}) = {num(V(v))}')}" for v in xs) + f". The largest is at {m(f'x = {num(best)}')}: {m(num(V(best)))} cubic inches."),
+         "; ".join(f"{m(f'V({num(v)}) = {num(V(v))}')}" for v in xs) + f". Among the {len(xs)} cut sizes in the table, {m(f'x = {num(best)}')} inches gives the largest volume, {m(num(V(best)))} cubic inches. (Part (c) explains why it is the overall maximum.)"),
         ("Why can't you use the vertex formula here? What do you think calculus adds?",
          f"{m('V')} is a cubic, not a quadratic, so it has no vertex formula, and a table only suggests where the maximum is. "
          f"Calculus finds where the slope of the tangent line, the derivative, is {m(0)}, and confirms that the largest volume is exactly at {m(f'x = {num(best)}')}."),

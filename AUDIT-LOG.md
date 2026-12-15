@@ -205,4 +205,6 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved, every answer matched. Applied: P4 reframed (a total cost that falls as output rises was unrealistic) as a daily cost by machine speed with whole-number settings; P10 explains why costs outgrow sales; P6(d) asks for dollars; P5(c) now asks students to factor for the landing time instead of verifying s(3) = 0 (which gave away the domain). **Compare (step 2):** ✅ 6 / ⚠️ 6 / ❌ 0. Fixed: money in comparisons always shows cents; P5 factors as −8(2t + 1)(t − 3) with solutions in increasing order; units on Q(p), R(p) and the price; P7 names w in the prompt and gives the domain as an interval; P10(a) gives the vertex as a point; P12(a) states volume = base area × height.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT page review (Dec 15, 2026):** all keyed results correct; 1 Math, 3 Instructions, 1 Formatting, 0 Accessibility. Fixed: the Remember box now says the vertex is the optimum only when it is an allowed input (whole-number inputs compare the nearest allowed whole numbers; a vertex outside the allowed interval means checking the boundary) (must fix); P7 and P8 say "Use all … feet of fencing"; P12(b) limits its conclusion to the five tabled cuts; P6 revenue is per month; P9(a) says "1 second". CONVENTIONS updated.
+
+**Status:** audited and locked (`bank/ch1/PR2.lock.json`). Every outcome rebuilds with locks passing.
