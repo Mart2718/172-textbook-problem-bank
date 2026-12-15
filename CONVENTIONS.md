@@ -21,6 +21,7 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Standard form (LF2) | \(Ax + By = C\) with \(A\) and \(B\) not both 0 (textbook 1.4); \(B = 0\) gives a vertical line | Textbook 1.4 |
 | Graphing a line (LF3) | Key gives two exact points and the direction (rises / falls / horizontal / vertical), plus an answer graph on CheckIt's −8 to 8 grid. Students who cannot draw may answer with two points and the direction. Fractional intercepts are plotted by estimate and named exactly | CheckIt LF3, textbook 1.4 |
 | Linear models (LF5) | Slope with units (output per input) and a sentence of meaning; a decreasing quantity has a negative slope ("loses 4 ounces per minute" is the same answer); money as \$12.10 (two decimals) or whole dollars; years asked as calendar years; whole-item answers rounded by the context (down for a budget, up to reach a goal) | CheckIt LF5, textbook 1.4 |
+| Quadratics (PR1) | Vertex form \(a(x - h)^2 + k\) with exact fractions (textbook form; CheckIt may print \(\frac{1}{4}(2x - 7)^2\) instead); vertex as a point; axis as the line \(x = h\); "maximum/minimum value" is \(k\); domain and range in interval notation. Sketch answers: vertex (red square), axis (dashed), two mirror-image pairs | CheckIt PR1, textbook 1.5 |
 
 ## Lists of solutions
 

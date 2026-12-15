@@ -108,6 +108,10 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | PR1.a | From standard form: direction, vertex, max or min, axis, domain, range | Q2 1.5.1a–b |
 | PR1.b | From vertex form: direction, vertex, axis; sketch | Mid 11A |
 | PR1.c | Vertex by completing the square | Mid 11B |
+| PR1.d | Sketch from the vertex and mirror-image points (answer graph) | CheckIt PR1; textbook 1.5 Activity 8 |
+| PR1.e | Match equations to parabola graphs (max/min, axis, standard form) | Textbook Activities 4, 5 |
+| PR1.f | Find a from the vertex and one point; non-uniqueness without the point | Textbook Activity 6; Check Your Understanding 3 |
+| PR1.g | Same vertex, different a: width and the size of a | Textbook Activity 7 |
 
 ### PR2 · Quadratic Models (1.5)
 | ID | Item type | Seen in |

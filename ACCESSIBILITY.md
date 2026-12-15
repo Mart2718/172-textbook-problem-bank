@@ -80,3 +80,10 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Confirmed failures:** none. No images; one data table (caption, `th scope="col"`).
 - **Fixed:** a table cell showed the TeX thousands separator literally ("1{,}550"); table cells now use plain "1,550" and the build was checked for any `{,}` outside math (0). The student-work box sets its own text color (#1a1a1a) along with its background, so it keeps its contrast under a dark theme.
 - **Still needs live testing:** how screen readers speak `\$1{,}500` in MathJax, reflow of the longest inline expressions at 320 px, and the toggles by keyboard.
+
+### 1.5 PR1 page, Dec 14, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. The vertex is a red **square**, other points are blue dots (red vs blue is only 1.10:1, so shape carries the difference); the axis of symmetry is dashed #333333 (12.63:1).
+- **Graphs A–D (question content):** alt text gives direction, the marked turning point and two marked points, what a sighted student reads, never which equation matches. All four now share one window so widths compare honestly.
+- **Fixed:** alt text uses exact fractions (−13/4), matching the answer text.
+- **Sketching:** the Remember box lets students who cannot draw describe the graph by its direction, vertex and two pairs of mirror-image points.
+- **Still needs live testing:** toggles by keyboard, MathJax speech, reflow of the longest lines at 320 px.

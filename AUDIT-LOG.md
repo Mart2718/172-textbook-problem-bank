@@ -182,3 +182,15 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 - **Ex 2(d–e):** "According to the model, …".
 
 **Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF5.lock.json`. Section 1.4 (LF2, LF3, LF5) complete.
+
+## PR1 (section 1.5): in-house audit, Dec 14, 2026
+
+**Sources:** TBIL CheckIt PR1 generator (no, one or two x-intercepts; standard or vertex form; a from −5 to 5), Dr. Romero's PR1 textbook section, the PR1/PR2 FAQ repo (172PR12FAQ), CheckIt support materials (PR1_audit.md: vertex marked by a square, CheckIt's printed vertex form), Quiz 2 (1.5.1a–b) and Midterm 1 (11A, 11B) item types. New item types PR1.d–g added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4 (standard form with two intercepts; standard form with none and a fractional vertex; vertex form with one intercept; vertex form with k ≠ 0), Putting It Together 6 (features with domain and range; completing the square with a ≠ 1; vertex form with x + h and a sketch; match four graphs; vertex and a point → a; same vertex, different a), Spot the Slip 1 (completing the square without multiplying by a when balancing), Looking Ahead 1 on the page (horizontal tangent at the vertex: derivative 0 gives x = −b/(2a)).
+
+**Generator checks:** standard and vertex forms asserted equal with SymPy; every sketch point computed from the function; all 12 templates pass 24 seeds each. Visual check caught a display bug (−10/25 printed for −10/(2·5)) in four places and fixed it in the generator.
+
+**Blind solve (step 1):** all 12 solved, no errors; every graph matched its alt text. Applied: CheckIt items' keys also state the max/min value; P9(c) says "a point that is not on the graph of f"; P10(b) asks how far above the vertex each graph is; the bridge no longer gives away the vertex; Graphs A–D redrawn on one common window. **Compare (step 2):** ✅ 10 / ⚠️ 1 / ❌ 1. The ❌ was the bridge's claim that "a maximum or minimum of a smooth function occurs where the derivative is 0" (false at endpoints; the converse fails too). It now says: at a local max or min of a smooth function, not at an endpoint, the derivative is 0; f(x) = x³ shows the reverse can fail. Also fixed: average rates as fractions (1/10, −1/10) with what their signs show; the axis named as a line in P5; alt text gives the vertical grid spacing and exact fractions.
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.

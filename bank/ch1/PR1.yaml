@@ -1,0 +1,41 @@
+outcome: PR1
+title: Graphing Quadratic Functions
+chapter: 1
+section: "1.5"
+checkit: https://tbil.org/preview/precalculus/exercises/#/bank/PR1/
+objective: "Graph quadratic functions and identify the axis of symmetry, the vertex, and whether the vertex gives a maximum or minimum value."
+also_practiced: "domain and range, completing the square, matching equations to graphs, finding a from the vertex and a point, and how a changes the width (from the textbook section and Quiz 2)."
+generator: pr1
+reminder: "Vertex form \\(f(x) = a(x - h)^2 + k\\) shows the vertex \\((h, k)\\): read \\(h\\) as the input that makes the square \\(0\\) (so \\(x + 3\\) means \\(h = -3\\)). In standard form \\(f(x) = ax^2 + bx + c\\), the axis is \\(x = -\\dfrac{b}{2a}\\); evaluate \\(f\\) there for \\(k\\). If \\(a > 0\\) the parabola opens upward and \\(k\\) is the minimum; if \\(a < 0\\) it opens downward and \\(k\\) is the maximum. To sketch, plot the vertex and pairs of points the same distance from the axis. If you cannot draw, describe the graph: its direction, its vertex, and two pairs of mirror-image points."
+
+# Each problem names a template in generators/pr1.py. `seed` fixes the version
+# printed in the book; the practice site will draw new seeds every time.
+problems:
+  # ---- CheckIt Practice: CheckIt PR1 (direction, vertex and max/min, axis, sketch) across its cases ----
+  - {id: PR1-F-01, tier: floor, item_type: [PR1.a, PR1.d], kind: template, template: checkit_standard_two, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR1-F-02, tier: floor, item_type: [PR1.a, PR1.d], kind: template, template: checkit_standard_none, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR1-F-03, tier: floor, item_type: [PR1.b, PR1.d], kind: template, template: checkit_vertex_one, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR1-F-04, tier: floor, item_type: [PR1.b, PR1.d], kind: template, template: checkit_vertex_two, seed: 3, answer: generated, solution: null, status: draft}
+
+  # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
+  - {id: PR1-A-01, tier: assessment, item_type: PR1.a, kind: template, template: standard_form_features, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR1-A-02, tier: assessment, item_type: PR1.c, kind: template, template: complete_square_steps, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR1-A-03, tier: assessment, item_type: [PR1.b, PR1.d], kind: template, template: vertex_form_sketch, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR1-A-04, tier: assessment, item_type: PR1.e, kind: template, template: match_graphs, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR1-A-05, tier: assessment, item_type: PR1.f, kind: template, template: vertex_and_point, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR1-A-06, tier: assessment, item_type: PR1.g, kind: template, template: same_vertex_width, seed: 1, answer: generated, solution: null, status: draft}
+
+  # ---- Spot the Slip ----
+  - {id: PR1-S-01, tier: slip, item_type: PR1.c, kind: template, template: slip_balance, seed: 1, answer: generated, solution: null, status: draft}
+
+  # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
+  - id: PR1-B-01
+    tier: bridge
+    item_type: [PR1.a]
+    kind: template
+    template: vertex_tangent_bridge
+    seed: 1
+    bridge_note: "At the vertex the tangent line is horizontal: the derivative is 0 there, which gives x = -b/(2a)."
+    answer: generated
+    solution: null
+    status: draft
