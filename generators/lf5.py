@@ -118,9 +118,9 @@ def population_story(rng, sign=-1):
         (f"What is the {m('y')}-intercept? Explain what it represents in the context of the problem.",
          f"{m(pt0(bb))}: the population in {m(y0)}, when {m('x = 0')}."),
         ("Write a linear function to model the situation.", m(f"P(x) = {lin(mm, bb)}") + "."),
-        (f"What will the population be in {m(y0 + a)}?",
+        (f"According to the model, what will the population be in {m(y0 + a)}?",
          f"{m(y0 + a)} is {m(a)} years after {m(y0)}, so {m(f'P({a}) = {big(mm)}({a}) + {big(bb)} = {big(pa)}')} people."),
-        (f"In what year will the population be {m(big(pc))}?",
+        (f"According to the model, in what year will the population be {m(big(pc))}?",
          f"Solve {m(f'{lin(mm, bb)} = {big(pc)}')}: {m(f'{big(mm)}x = {big(pc - bb)}')}, so {m(f'x = {c}')} years after {m(y0)}, "
          f"which is the year {m(y0 + c)}."),
     ]
@@ -227,8 +227,9 @@ def compare_plans(rng):
         (f"For what number of {units} do the two businesses charge the same amount? What is that cost?",
          f"Solve {m(f'{lin(a, fee, 'x', True)} = {lin(b, 0, 'x', True)}')}: {m(f'{big(fee)} = {d2(b - a)}x')}, so {m(f'x = {xs}')} {units}. Both charge {m(money(cost))}."),
         (f"For which positive whole numbers of {units} is each business cheaper? Explain.",
-         f"{B} is cheaper for {m(1)} to {m(xs - 1)} {units}; at {m(xs)} they cost the same; {A} is cheaper for {m(xs + 1)} or more. {A}'s setup fee costs more at first, "
-         f"but each {unit} there is {m(money(b - a))} cheaper, and after {m(xs)} {units} those savings cover the fee."),
+         f"{B} is cheaper for {m(1)} to {m(xs - 1)} {units}; at {m(xs)} they cost the same; {A} is cheaper for {m(xs + 1)} or more. "
+         f"Each {unit} at {A} is {m(money(b - a))} cheaper. At {m(xs)} {units}, those savings exactly offset the {m(money(fee))} setup fee; "
+         f"starting at {m(xs + 1)} {units}, the savings exceed it."),
     ]
     return {"stem": (f"{A} charges a {m(money(fee))} setup fee plus {m(money(a))} per {unit}. {B} has no setup fee and charges {m(money(b))} per {unit}."),
             "parts": parts, "figure": None}
@@ -251,7 +252,8 @@ def candle_model(rng):
         (f"Find the {m('t')}-intercept, and explain what it represents.",
          f"Solve {m(f'{h0} - {num(r)}t = 0')}: {m(f't = {T}')}. The candle burns down completely after {m(T)} hours."),
         (f"What is a reasonable domain for the model? Explain.",
-         f"{m(f'[0, {T}]')}, that is, {m(f'0 \\le t \\le {T}')}: the model starts when the candle is lit and stops making sense once the height reaches {m(0)}, since a height cannot be negative."),
+         f"{m(f'[0, {T}]')}, that is, {m(f'0 \\le t \\le {T}')}: the model starts when the candle is lit and includes {m(f't = {T}')}, when the height reaches {m(0)}. "
+         f"Beyond {m(T)} hours the formula would predict a negative height."),
     ]
     assert h0 - r * T == 0
     return {"stem": f"A candle's height, in inches, {m('t')} hours after it is lit is {m(f'H(t) = {h0} - {num(r)}t')}.", "parts": parts, "figure": None}
@@ -274,7 +276,7 @@ def savings_table(rng):
          f"{m(r'\dfrac{' + f'{big(rows[2][1])} - {big(rows[1][1])}' + '}{' + f'{rows[2][0]} - {rows[1][0]}' + '} = ' + str(r))} dollars per month (every pair of rows gives {m(r)}): Andrés adds {m(money(r))} each month."),
         (f"Write a linear model {m('B(t)')} for the balance after {m('t')} months.", m(f"B(t) = {lin(r, s0, 't')}") + "."),
         (f"Predict the balance after {m(pred)} months.", f"{m(f'B({pred}) = {r}({pred}) + {s0} = {big(r * pred + s0)}')}, so {m(money(r * pred + s0))}."),
-        (f"Andrés's goal is {m(money(goal))}. After how many whole months will his balance first reach the goal?",
+        (f"Andrés's goal is {m(money(goal))}. After how many whole months will his balance first be at least {m(money(goal))}?",
          f"Solve {m(f'{lin(r, s0, 't')} = {big(goal)}')}: "
          f"{m(f't = {num(Fr(goal - s0, r))}') if Fr(goal - s0, r).denominator == 1 else m(f't \\approx {num(round(Fr(goal - s0, r), 2))}')}. He deposits once a month, so round <em>up</em>: after {m(need)} months "
          f"the balance is {m(money(s0 + r * need))}, while after {m(need - 1)} months it is only {m(money(s0 + r * (need - 1)))}."),
@@ -296,7 +298,7 @@ def budget_rounding(rng):
     assert fee + price * k <= budget < fee + price * (k + 1)
     parts = [
         (f"Write a model {m('C(x)')} for the cost of an order of {m('x')} tickets.", m(f"C(x) = {lin(price, fee, 'x', True)}") + "."),
-        (f"Solve {m(f'C(x) = {budget}')}. Round to two decimal places.",
+        (f"Temporarily allow {m('x')} to be any nonnegative real number. Solve {m(f'C(x) = {budget}')}, and round to two decimal places.",
          f"{m(f'{d2(price)}x = {d2(budget - fee)}')}, so {m(f'x \\approx {num(round(float(n), 2))}')}."),
         (f"What is the greatest number of tickets the group can buy with {m(money(budget))}? Explain why rounding to the nearest whole number would be wrong here.",
          f"{m(k)} tickets. {m(f'C({k}) = {money(fee + price * k)}')} fits the budget, but {m(f'C({k + 1}) = {money(fee + price * (k + 1))}')} does not. "

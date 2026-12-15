@@ -32,9 +32,9 @@ b. What is the $y$-intercept? Explain what it represents in the context of the p
 
 c. Write a linear function to model the situation.
 
-d. What will the population be in $2035$?
+d. According to the model, what will the population be in $2035$?
 
-e. In what year will the population be $35{,}200$?
+e. According to the model, in what year will the population be $35{,}200$?
 
 ---
 
@@ -129,7 +129,7 @@ b. Write a linear model $B(t)$ for the balance after $t$ months.
 
 c. Predict the balance after $15$ months.
 
-d. Andrés's goal is $\$3{,}105$. After how many whole months will his balance first reach the goal?
+d. Andrés's goal is $\$3{,}105$. After how many whole months will his balance first be at least $\$3{,}105$?
 
 ---
 
@@ -139,7 +139,7 @@ A ticket website charges a $\$5.75$ processing fee per order plus $\$20.75$ per 
 
 a. Write a model $C(x)$ for the cost of an order of $x$ tickets.
 
-b. Solve $C(x) = 170$. Round to two decimal places.
+b. Temporarily allow $x$ to be any nonnegative real number. Solve $C(x) = 170$, and round to two decimal places.
 
 c. What is the greatest number of tickets the group can buy with $\$170$? Explain why rounding to the nearest whole number would be wrong here.
 

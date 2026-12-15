@@ -1,0 +1,62 @@
+{
+  "LF5-A-01": {
+    "seed": 2,
+    "sha256": "790e139d48f8aa87f2db263b28775bd0dfad9a1598564efb34552519095b629f",
+    "template": "rideshare_two_points"
+  },
+  "LF5-A-02": {
+    "seed": 3,
+    "sha256": "c25630ecac2f378eb3631af346c8237a04c09dc49f7e59f25d767dc9363e011b",
+    "template": "compare_plans"
+  },
+  "LF5-A-03": {
+    "seed": 1,
+    "sha256": "1e2f08c5de9e79cf9eb4caf80a70e9387291e234d816b76004801dbfa6f0ddcf",
+    "template": "candle_model"
+  },
+  "LF5-A-04": {
+    "seed": 1,
+    "sha256": "a4f509131ead322e7d97aed7cc219e14b5a440c049fa70b1b67f5f82d34568fb",
+    "template": "savings_table"
+  },
+  "LF5-A-05": {
+    "seed": 2,
+    "sha256": "de1fdebfb1b85c8dca3462abfea9f214d393517844ec42b7786fef8dda74a663",
+    "template": "budget_rounding"
+  },
+  "LF5-A-06": {
+    "seed": 2,
+    "sha256": "1ea57e72972a24c9f73755527fe65b7e6e4fa39bd1b87f46932c20dd44f87ca1",
+    "template": "evaluate_vs_solve"
+  },
+  "LF5-B-01": {
+    "seed": 2,
+    "sha256": "e564e3c975c1e90b7b61ba96d0392d525bf5a5b45c5db3a49812eb468c24a04b",
+    "template": "marginal_cost_bridge"
+  },
+  "LF5-F-01": {
+    "seed": 1,
+    "sha256": "b2f04534accc5f8cfe0158ab6fa0eff86dbb50e139ce24928e35b18e2ac70123",
+    "template": "cost_story"
+  },
+  "LF5-F-02": {
+    "seed": 1,
+    "sha256": "56118d196ea35786f55d02d6731b041bc579019c2f0623dfcead49b73392ee3b",
+    "template": "shrinking_town"
+  },
+  "LF5-F-03": {
+    "seed": 2,
+    "sha256": "447662ca3bf3061594aedc9848d43780962268c1de3d53a8a551928c67443a4f",
+    "template": "leaky_tank"
+  },
+  "LF5-F-04": {
+    "seed": 1,
+    "sha256": "6dd0b925f3776e1c9b111963b42429a5d55b9b39f3e3640cda786468e084b1ca",
+    "template": "phone_plan"
+  },
+  "LF5-S-01": {
+    "seed": 1,
+    "sha256": "af5a3928de96131cb07928c520f0861bbfda4f60a49906e4e0117c261ac6b865",
+    "template": "slip_year"
+  }
+}

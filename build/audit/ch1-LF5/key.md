@@ -86,7 +86,7 @@ b) $B(x) = 12x$.
 
 c) Solve $9.50x + 70 = 12x$: $70 = 2.50x$, so $x = 28$ shirts. Both charge $\$336$.
 
-d) Quick Tees is cheaper for $1$ to $27$ shirts; at $28$ they cost the same; Print Pros is cheaper for $29$ or more. Print Pros's setup fee costs more at first, but each shirt there is $\$2.50$ cheaper, and after $28$ shirts those savings cover the fee.
+d) Quick Tees is cheaper for $1$ to $27$ shirts; at $28$ they cost the same; Print Pros is cheaper for $29$ or more. Each shirt at Print Pros is $\$2.50$ cheaper. At $28$ shirts, those savings exactly offset the $\$70$ setup fee; starting at $29$ shirts, the savings exceed it.
 
 ---
 
@@ -99,7 +99,7 @@ b) $(0, 12)$: the candle is $12$ inches tall when it is lit.
 
 c) Solve $12 - 0.5t = 0$: $t = 24$. The candle burns down completely after $24$ hours.
 
-d) $[0, 24]$, that is, $0 \le t \le 24$: the model starts when the candle is lit and stops making sense once the height reaches $0$, since a height cannot be negative.
+d) $[0, 24]$, that is, $0 \le t \le 24$: the model starts when the candle is lit and includes $t = 24$, when the height reaches $0$. Beyond $24$ hours the formula would predict a negative height.
 
 ---
 

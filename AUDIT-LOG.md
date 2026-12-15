@@ -174,4 +174,11 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved, no math errors. Fixed: two problems modeled the same town (Capeside) with contradictory numbers, so the slip uses its own towns; the shrinking town now loses at most 3% a year, and every "will be" year is in the future; plan comparison uses shirts/signs/mugs (not 80 dozen cookies); "vertical intercept" for H(t); "no interest" on the savings account; the larger bakery has its own fixed cost and a domain where its costs still rise; a table cell that showed "1{,}550" literally. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0. Fixed: units on the break-even answer ("28 shirts"); domain in interval notation, [0, 24]; "≈" for a rounded solution; dollar signs in the ticket key; the bridge now says calculus *approximates* marginal cost with the derivative (K′(1000) = 0.3 vs the one-more cost $0.2999). Shared fix: the blind packet mentions `figures/` only when a set has graphs.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT whole-page review (Dec 14):** every keyed answer correct; 5 findings, all fixed:
+- **Ex 8(d)** (must fix): "first be at least $3,105" (the balance never equals the goal exactly).
+- **Ex 9(b):** "Temporarily allow x to be any nonnegative real number" before solving C(x) = 170; (c) keeps the whole-ticket answer.
+- **Ex 7(d):** the domain includes t = 24, when the height reaches 0; beyond it the formula predicts a negative height.
+- **Ex 6(d):** at the break-even the savings exactly offset the setup fee; one more and they exceed it.
+- **Ex 2(d–e):** "According to the model, …".
+
+**Status:** all 12 problems (bridge included) `audited` and locked in `bank/ch1/LF5.lock.json`. Section 1.4 (LF2, LF3, LF5) complete.

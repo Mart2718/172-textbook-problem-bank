@@ -12,21 +12,21 @@ reminder: "In a linear model, the slope is the change in the output for each one
 # printed in the book; the practice site will draw new seeds every time.
 problems:
   # ---- CheckIt Practice: CheckIt LF5's story families (cost, population, leaky tank, phone plan) ----
-  - {id: LF5-F-01, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: cost_story, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF5-F-02, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: shrinking_town, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF5-F-03, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: leaky_tank, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF5-F-04, tier: floor, item_type: [LF5.e, LF5.b, LF5.c, LF5.d], kind: template, template: phone_plan, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: LF5-F-01, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: cost_story, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF5-F-02, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: shrinking_town, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF5-F-03, tier: floor, item_type: [LF5.a, LF5.b, LF5.e, LF5.c, LF5.d], kind: template, template: leaky_tank, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF5-F-04, tier: floor, item_type: [LF5.e, LF5.b, LF5.c, LF5.d], kind: template, template: phone_plan, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
-  - {id: LF5-A-01, tier: assessment, item_type: [LF5.e, LF5.f], kind: template, template: rideshare_two_points, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF5-A-02, tier: assessment, item_type: LF5.g, kind: template, template: compare_plans, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: LF5-A-03, tier: assessment, item_type: [LF5.a, LF5.b, LF5.h], kind: template, template: candle_model, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF5-A-04, tier: assessment, item_type: [LF5.f, LF5.c, LF5.i], kind: template, template: savings_table, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: LF5-A-05, tier: assessment, item_type: LF5.i, kind: template, template: budget_rounding, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: LF5-A-06, tier: assessment, item_type: [LF5.c, LF5.d], kind: template, template: evaluate_vs_solve, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: LF5-A-01, tier: assessment, item_type: [LF5.e, LF5.f], kind: template, template: rideshare_two_points, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF5-A-02, tier: assessment, item_type: LF5.g, kind: template, template: compare_plans, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: LF5-A-03, tier: assessment, item_type: [LF5.a, LF5.b, LF5.h], kind: template, template: candle_model, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF5-A-04, tier: assessment, item_type: [LF5.f, LF5.c, LF5.i], kind: template, template: savings_table, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: LF5-A-05, tier: assessment, item_type: LF5.i, kind: template, template: budget_rounding, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: LF5-A-06, tier: assessment, item_type: [LF5.c, LF5.d], kind: template, template: evaluate_vs_solve, seed: 2, answer: generated, solution: null, status: audited}
 
   # ---- Spot the Slip ----
-  - {id: LF5-S-01, tier: slip, item_type: LF5.d, kind: template, template: slip_year, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: LF5-S-01, tier: slip, item_type: LF5.d, kind: template, template: slip_year, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
   - id: LF5-B-01
@@ -38,4 +38,4 @@ problems:
     bridge_note: "Marginal cost: for a linear cost model it is the slope; for a curved model calculus finds it as the derivative."
     answer: generated
     solution: null
-    status: draft
+    status: audited
