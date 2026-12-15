@@ -119,6 +119,9 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | PR2.a | Projectile: time and value of maximum height (with or without a starting height), with units | Q2 1.5.2a, Mid 12A |
 | PR2.b | Cost or revenue: optimal quantity and optimal value | Q2 1.5.2b |
 | PR2.c | Geometric area optimization (fixed perimeter), with units | Mid 12B |
+| PR2.d | Meaning of s(0), the landing time, and a reasonable domain | Textbook 1.5 PR2 Activity 1 |
+| PR2.e | One output, two inputs: solve by factoring and relate to the vertex by symmetry | Textbook Activity 2c |
+| PR2.f | Whole-number inputs: compare the whole numbers on either side of the vertex | Textbook Check Your Understanding 3; PR2 audit (CheckIt's rounded input) |
 
 ### FN5 · Operations and Composition (1.6)
 | ID | Item type | Seen in |

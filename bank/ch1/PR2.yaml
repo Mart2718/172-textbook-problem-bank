@@ -1,0 +1,41 @@
+outcome: PR2
+title: Quadratic Models
+chapter: 1
+section: "1.5"
+checkit: https://tbil.org/preview/precalculus/exercises/#/bank/PR2/
+objective: "Use quadratic models to solve an application problem and establish conclusions."
+also_practiced: "building a revenue model from a linear demand line, setting up area models from a fencing constraint, reasonable domains, and two inputs that give the same output (from the textbook section)."
+generator: pr2
+reminder: "In a quadratic model, the vertex gives the largest or smallest output: its first coordinate tells <em>when</em> or <em>how many</em>, and its second tells <em>how much</em>. Interpret both coordinates with units. If the input must be a whole number (units, tickets), compare the whole numbers on either side of the vertex; if the input is continuous (time), keep the exact vertex. Check that every answer fits the model's domain."
+
+# Each problem names a template in generators/pr2.py. `seed` fixes the version
+# printed in the book; the practice site will draw new seeds every time.
+problems:
+  # ---- CheckIt Practice: CheckIt PR2 (average age, projectile, production cost) ----
+  - {id: PR2-F-01, tier: floor, item_type: PR2.b, kind: template, template: age_story, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR2-F-02, tier: floor, item_type: PR2.a, kind: template, template: projectile_height, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR2-F-03, tier: floor, item_type: PR2.a, kind: template, template: projectile_ground, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR2-F-04, tier: floor, item_type: [PR2.b, PR2.f], kind: template, template: cost_story, seed: 2, answer: generated, solution: null, status: draft}
+
+  # ---- Putting It Together: Quiz 2 and Midterm 1 item types, plus textbook extensions ----
+  - {id: PR2-A-01, tier: assessment, item_type: [PR2.a, PR2.d], kind: template, template: projectile_full, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR2-A-02, tier: assessment, item_type: PR2.b, kind: template, template: revenue_demand, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR2-A-03, tier: assessment, item_type: PR2.c, kind: template, template: barn_fence, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR2-A-04, tier: assessment, item_type: PR2.c, kind: template, template: two_pens, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: PR2-A-05, tier: assessment, item_type: PR2.e, kind: template, template: two_times, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: PR2-A-06, tier: assessment, item_type: PR2.f, kind: template, template: whole_tickets, seed: 1, answer: generated, solution: null, status: draft}
+
+  # ---- Spot the Slip ----
+  - {id: PR2-S-01, tier: slip, item_type: PR2.a, kind: template, template: slip_vertex_coordinate, seed: 2, answer: generated, solution: null, status: draft}
+
+  # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
+  - id: PR2-B-01
+    tier: bridge
+    item_type: [PR2.c]
+    kind: template
+    template: box_bridge
+    seed: 1
+    bridge_note: "Optimization beyond quadratics: a cubic volume has no vertex formula; calculus locates its maximum where the derivative is 0."
+    answer: generated
+    solution: null
+    status: draft

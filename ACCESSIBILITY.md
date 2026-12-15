@@ -87,3 +87,9 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Fixed:** alt text uses exact fractions (−13/4), matching the answer text.
 - **Sketching:** the Remember box lets students who cannot draw describe the graph by its direction, vertex and two pairs of mirror-image points.
 - **Still needs live testing:** toggles by keyboard, MathJax speech, reflow of the longest lines at 320 px.
+
+### 1.5 PR2 page, Dec 15, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. No images. Student-work box text #1a1a1a on #fbf4ec is 15.96:1; the #b5651d border is decorative (3.97:1).
+- **Fill-in table (Exercise 12):** caption names the exercise and says what to fill in; `th scope="col"`; empty cells are announced with their column header.
+- **Reflow (1.4.10):** the longest chains (Exercise 9a factoring, Exercise 5) were split into separate math pieces with words between them so they can wrap at 320 px.
+- **Still needs live testing:** MathJax speech for dollar amounts with TeX thousands separators, toggles by keyboard, heading outline inside the LibreTexts template.
