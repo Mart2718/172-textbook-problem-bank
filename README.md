@@ -32,10 +32,10 @@ See [`ROADMAP.md`](ROADMAP.md): an instructor problem/test generator (Word / Goo
 | [`CONVENTIONS.md`](CONVENTIONS.md) | Answer forms and vocabulary (house style) | Draft, needs approval |
 | [`AUDIT-PROMPT.md`](AUDIT-PROMPT.md) · [`AUDIT-LOG.md`](AUDIT-LOG.md) | Math audit instructions (blind solve, then compare) and results | In use |
 | [`SCHEMA.md`](SCHEMA.md) | The format every problem follows, plus decisions made | Agreed |
-| [`bank/`](bank/) | One YAML file per outcome, grouped by chapter | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2 |
-| [`generators/`](generators/) | Python templates; answers **computed** (SymPy), never typed by hand. Build one outcome: `python3 generators/build.py ch1 FN2`; build a section page: `python3 generators/build.py ch1 1.2` | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2 |
-| [`figures/`](figures/) | Generated graphs (PNG + SVG) with alt text | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2 |
-| [`build/`](build/) | `book/` paste-ready LibreTexts HTML · `preview/` the same page with MathJax, to open in a browser · `review/` with tags, seeds and proposed bridge problems · `audit/` blind math packet · `review-md/` whole-page Markdown review (math, instructions, formatting) with its figures | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2 |
+| [`bank/`](bank/) | One YAML file per outcome, grouped by chapter | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2, FN5 |
+| [`generators/`](generators/) | Python templates; answers **computed** (SymPy), never typed by hand. Build one outcome: `python3 generators/build.py ch1 FN2`; build a section page: `python3 generators/build.py ch1 1.2` | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2, FN5 |
+| [`figures/`](figures/) | Generated graphs (PNG + SVG) with alt text | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2, FN5 |
+| [`build/`](build/) | `book/` paste-ready LibreTexts HTML · `preview/` the same page with MathJax, to open in a browser · `review/` with tags, seeds and proposed bridge problems · `audit/` blind math packet · `review-md/` whole-page Markdown review (math, instructions, formatting) with its figures | FN1, FN2, FN3, LF1, LF2, LF3, LF5, PR1, PR2, FN5 |
 | [`site/`](site/) | Interleaved practice site (Netlify) | Later |
 
 ## Workflow

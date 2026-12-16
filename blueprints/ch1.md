@@ -130,6 +130,9 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | FN5.b | Composition from a table, including f(f(x)) | Mid 5A |
 | FN5.c | Composition from two graphs; flag anything undefined | Q3 1.6b(a–c) |
 | FN5.d | Solve q(p(x)) = k from graphs | Q3 1.6b(d) |
+| FN5.e | Where a quotient is defined: square root and zero denominator; interval notation | Textbook 1.6 Activity 2, Check Your Understanding 1 |
+| FN5.f | Domain of a composition (inner output must be an allowed input); simplifying does not widen the domain | Textbook Activity 5 note; FAQ extension |
+| FN5.g | Composition in context: order of two discounts; rates through a composition | Textbook Activity 8 |
 
 ### FN6 · Inverse Functions (1.7)
 | ID | Item type | Seen in |

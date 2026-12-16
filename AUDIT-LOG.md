@@ -208,3 +208,15 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 **ChatGPT page review (Dec 15, 2026):** all keyed results correct; 1 Math, 3 Instructions, 1 Formatting, 0 Accessibility. Fixed: the Remember box now says the vertex is the optimum only when it is an allowed input (whole-number inputs compare the nearest allowed whole numbers; a vertex outside the allowed interval means checking the boundary) (must fix); P7 and P8 say "Use all … feet of fencing"; P12(b) limits its conclusion to the five tabled cuts; P6 revenue is per month; P9(a) says "1 second". CONVENTIONS updated.
 
 **Status:** audited and locked (`bank/ch1/PR2.lock.json`). Every outcome rebuilds with locks passing.
+
+## FN5 (section 1.6): in-house audit, Dec 15, 2026
+
+**Sources:** TBIL CheckIt FN5 generator (five kinds: line, quadratic, cubic, square root, ax/(x + b); sum, difference, product, quotient; one composition formula and the other order at a number), Dr. Romero's FN5 textbook section (Activities 1–8, Check Your Understanding 1–3), the FN5 FAQ repo (172FN5FAQ), CheckIt support materials (FN5_audit.md: listing order is swapped, products left unexpanded, dividing by a fraction), Quiz 3 (1.6a, 1.6b) and Midterm 1 (5A, 5B) item types. New item types FN5.e–g added to `blueprints/ch1.md`.
+
+**Problems (12):** CheckIt Practice 4 (combine two polynomials; combine a square root with ax/(x + b), dividing by a fraction; composition of polynomials with the inside function listed first; a square root of a quadratic and a value through √15), Putting It Together 6 (sum, expanded product and both compositions, Mid 5B; tables with f(f(x)), an undefined lookup, solving f(g(x)) = k, and the domain and range of f∘g, Mid 5A; two graphs with an undefined composition and solving q(p(x)) = k, Q3 1.6b; where a quotient is defined; coupon and percent sale in both orders; domain of a composition with a square root, including g(f(x)) = x − 9 on [4, ∞)), Spot the Slip 1 (the first function listed treated as the outside one), Looking Ahead 1 on the page (weather balloon: rates multiply through a composition, a chain rule preview).
+
+**Generator checks:** every composition built from its parts and checked with SymPy; quotient flips checked at test inputs; graph and table answers computed exactly (Fractions) and asserted; backward solves found from every preimage; all templates pass 24–39 seeds.
+
+**Blind solve (step 1):** all 12 solved; every answer matched; both graphs match their alt text and tables. Applied: P9's price floor raised to $100 (at $75 one order went negative); P12 climb rate made realistic (240–330 m/min); P10(d) no longer gives away the form; P6(e) asks for sets; P8(b) avoids √1. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0. Fixed: perfect-square factors pulled out of radicals (√(9x² + 9) = 3√(x² + 1)); solution lists "x = 0, x = 2"; undefined wording follows CONVENTIONS; P5(e) shows the substitution; P11(a) reworded. CONVENTIONS: r added to function names.
+
+**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.

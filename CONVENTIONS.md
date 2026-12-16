@@ -23,6 +23,7 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Linear models (LF5) | Slope with units (output per input) and a sentence of meaning; a decreasing quantity has a negative slope ("loses 4 ounces per minute" is the same answer); money as \$12.10 (two decimals) or whole dollars; years asked as calendar years; whole-item answers rounded by the context (down for a budget, up to reach a goal) | CheckIt LF5, textbook 1.4 |
 | Quadratics (PR1) | Vertex form \(a(x - h)^2 + k\) with exact fractions (textbook form; CheckIt may print \(\frac{1}{4}(2x - 7)^2\) instead); vertex as a point; axis as the line \(x = h\); "maximum/minimum value" is \(k\); domain and range in interval notation. Sketch answers: vertex (red square), axis (dashed), two mirror-image pairs | CheckIt PR1, textbook 1.5 |
 | Quadratic models (PR2) | Heights are \(s(t)\) (never \(h\)); every answer has units; whole-number inputs use the whole number nearest the vertex, confirmed by comparing both neighbors, and the optimal value is computed there; continuous inputs (time) keep the exact vertex; the vertex is the optimum only if it is an allowed input (otherwise check the boundary); fencing problems say "use all" the fencing; a table only compares the values in it; calendar years add the base year | CheckIt PR2 and its audit, textbook 1.5 |
+| Operations and composition (FN5) | Names from CheckIt's f, g, p, q, r (never h); sums and differences of polynomials combined, mixed kinds left side by side; products may stay factored (CheckIt), expanded when asked; dividing by a fraction is shown as multiplying by its reciprocal; compositions show the substitution, then a simplified form; values work inside out; "undefined" names the inner output that is not an allowed input; finite domains in set notation, intervals in interval notation | CheckIt FN5 and its audit, textbook 1.6 |
 
 ## Lists of solutions
 
@@ -39,7 +40,7 @@ Rows marked **⚑ confirm** are my best reading and need Dr. Romero's OK.
 | Increasing/decreasing intervals | **Open** intervals, even at a filled dot | S2 |
 | Points | \((x, y)\) with parentheses, never brackets | S3 (fix logged in blueprint) |
 | Piecewise conditions | \(-5 < x \le 2\) style; exactly one piece includes the boundary value | S1, S2 |
-| Function names | \(f, g, k, p, q\); **\(h\) is never a function name**: it's reserved for the increment in \(f(x+h)\) | Build rule + FN2 audit |
+| Function names | \(f, g, k, p, q, r\) (CheckIt FN5 adds \(r\)); context letters such as \(D, S, T, A\) are fine; **\(h\) is never a function name**: it's reserved for the increment in \(f(x+h)\) | Build rule + FN2 audit |
 
 ## Vocabulary
 

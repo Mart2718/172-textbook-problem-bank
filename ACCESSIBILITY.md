@@ -93,3 +93,9 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Fill-in table (Exercise 12):** caption names the exercise and says what to fill in; `th scope="col"`; empty cells are announced with their column header.
 - **Reflow (1.4.10):** the longest chains (Exercise 9a factoring, Exercise 5) were split into separate math pieces with words between them so they can wrap at 320 px.
 - **Still needs live testing:** MathJax speech for dollar amounts with TeX thousands separators, toggles by keyboard, heading outline inside the LibreTexts template.
+
+### 1.6 FN5 page, Dec 15, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. Graph line #1f4fbf is 7.17:1 on white; gridlines 3.36:1; student-work box text 15.96:1.
+- **Graphs of p and q (question content):** alt text lists vertices, closed endpoints, domain, grid spacing and axis ranges, nothing a sighted student would have to compute. Half-unit tables below each graph.
+- **Fixed (shared build):** the two table toggles had the same name; every graph's toggle now names its function ("Table of values for the graph of p"). All locked outcomes rebuild unchanged in content.
+- **Still needs live testing:** reflow of the longest chains (Exercise 2d nested fractions, 10d) at 320 px, toggles by keyboard, MathJax speech.
