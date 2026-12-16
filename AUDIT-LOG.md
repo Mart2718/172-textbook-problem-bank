@@ -219,4 +219,6 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved; every answer matched; both graphs match their alt text and tables. Applied: P9's price floor raised to $100 (at $75 one order went negative); P12 climb rate made realistic (240–330 m/min); P10(d) no longer gives away the form; P6(e) asks for sets; P8(b) avoids √1. **Compare (step 2):** ✅ 9 / ⚠️ 3 / ❌ 0. Fixed: perfect-square factors pulled out of radicals (√(9x² + 9) = 3√(x² + 1)); solution lists "x = 0, x = 2"; undefined wording follows CONVENTIONS; P5(e) shows the substitution; P11(a) reworded. CONVENTIONS: r added to function names.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT page review (Dec 16, 2026):** all keyed results correct; both graphs match their alt text and all 30 table entries; 3 Math, 1 Instructions, 1 Formatting, 0 Accessibility. Fixed: Exercise 12(c) now states the chain rule as d/dt T(A(t)) = T'(A(t))·A'(t), with the outer rate evaluated at the balloon's altitude (must fix); Exercise 9 says the $100 floor is on the original price and each discount applies to the current price; the Remember box adds the domain rules for combinations and compositions; quotient keys state their restrictions (generator computes them); graph tables are titled "Selected values of p(x)" (shared build; FN2's two table labels change wording only).
+
+**Status:** audited and locked (`bank/ch1/FN5.lock.json`). Every outcome rebuilds with locks passing.

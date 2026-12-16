@@ -15,7 +15,7 @@ b) $3 x^{2} - 8 x - 3$
 
 c) $\left(3x^2 - 3x\right)\left(5x + 3\right) = 15 x^{3} - 6 x^{2} - 9 x$
 
-d) $\dfrac{3x^2 - 3x}{5x + 3}$
+d) $\dfrac{3x^2 - 3x}{5x + 3},\quad x \ne - \frac{3}{5}$
 
 ---
 
@@ -28,7 +28,7 @@ b) $\sqrt{4x + 1} - \dfrac{4x}{x + 3}$
 
 c) $\left(\sqrt{4x + 1}\right)\left(\dfrac{4x}{x + 3}\right)$
 
-d) $\dfrac{\sqrt{4x + 1}}{\dfrac{4x}{x + 3}} = \left(\sqrt{4x + 1}\right)\cdot\dfrac{x + 3}{4x} = \dfrac{\sqrt{4x + 1}\left(x + 3\right)}{4x}$
+d) $\dfrac{\sqrt{4x + 1}}{\dfrac{4x}{x + 3}} = \left(\sqrt{4x + 1}\right)\cdot\dfrac{x + 3}{4x} = \dfrac{\sqrt{4x + 1}\left(x + 3\right)}{4x},\quad x \ge - \frac{1}{4},\ x \ne 0$
 
 ---
 
@@ -152,4 +152,4 @@ a) $T(A(t)) = 22 - 0.006(300 + 270t) = 20.2 - 1.62t$: the temperature, in °C, a
 
 b) $-1.62$ °C per minute. It is (−0.006 °C per meter) × ($270$ meters per minute): the rates multiply.
 
-c) Multiply the two rates at that moment: how fast temperature changes per meter of altitude, times how fast the altitude changes per minute. In calculus this is the chain rule: the derivative of a composition is the product of the derivatives.
+c) Multiply two rates at that moment: how fast the temperature changes per meter, measured *at the balloon's altitude at time* $t$, times how fast the altitude changes per minute. In calculus this is the chain rule: $\dfrac{d}{dt}\,T(A(t)) = T'(A(t))\cdot A'(t)$. The outer rate is evaluated at the inner output $A(t)$, not at $t$.

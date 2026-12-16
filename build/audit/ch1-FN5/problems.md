@@ -194,7 +194,7 @@ d. What is the domain of $\dfrac{f}{g}$? Use interval notation.
 
 ## Problem 9
 
-A store has a $\$75$-off coupon and a $20\%$-off sale, and you may use both, in either order. Let $p$ be the original price in dollars (at least $\$100$, so both orders give a positive price).
+A store has a $\$75$-off coupon and a $20\%$-off sale, and you may use both, in either order. Let $p$ be the original price in dollars. The original price is at least $\$100$. Each discount applies to the current price, including the price after the other discount.
 
 a. Write $D(p)$, the price after the $\$75$ coupon, and $S(p)$, the price after the $20\%$ sale.
 

@@ -6,27 +6,27 @@ checkit: https://tbil.org/preview/precalculus/exercises/#/bank/FN5/
 objective: "Find the sum, difference, product, quotient, and composition of two or more functions and evaluate them."
 also_practiced: "compositions from tables and graphs, where a sum, product, quotient or composition is defined, and a two-discount story in both orders (from the textbook section and Quiz 3)."
 generator: fn5
-reminder: "Combining: apply the operation to the outputs, so \\((f+g)(x) = f(x) + g(x)\\); when subtracting, the whole of \\(g(x)\\) is subtracted. A product can stay factored, and dividing by a fraction means multiplying by its reciprocal. Composition: in \\(f(g(x)) = (f \\circ g)(x)\\), \\(g\\) acts first and its whole output goes into \\(f\\). Read the letters, not the order the functions are listed in. At a number, work from the inside out. A result is undefined when an inner output is not an allowed input of the next function, or when a denominator is \\(0\\)."
+reminder: "Combining: apply the operation to the outputs, so \\((f+g)(x) = f(x) + g(x)\\); when subtracting, the whole of \\(g(x)\\) is subtracted. A product can stay factored, and dividing by a fraction means multiplying by its reciprocal. Composition: in \\(f(g(x)) = (f \\circ g)(x)\\), \\(g\\) acts first and its whole output goes into \\(f\\). Read the letters, not the order the functions are listed in. At a number, work from the inside out. Domains: for a sum, difference, product or quotient, the input must be in both domains, and for a quotient the denominator must also be nonzero. For a composition, the starting input must be allowed by the inner function, and its output must be allowed by the outer function."
 
 # Each problem names a template in generators/fn5.py. `seed` fixes the version
 # printed in the book; the practice site will draw new seeds every time.
 problems:
   # ---- CheckIt Practice: CheckIt FN5 (sum, difference, product, quotient; a composition formula; the other order at a number) ----
-  - {id: FN5-F-01, tier: floor, item_type: FN5.a, kind: template, template: checkit_combine_poly, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN5-F-02, tier: floor, item_type: FN5.a, kind: template, template: checkit_combine_radical, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN5-F-03, tier: floor, item_type: FN5.a, kind: template, template: checkit_compose_poly, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: FN5-F-04, tier: floor, item_type: FN5.a, kind: template, template: checkit_compose_radical, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: FN5-F-01, tier: floor, item_type: FN5.a, kind: template, template: checkit_combine_poly, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN5-F-02, tier: floor, item_type: FN5.a, kind: template, template: checkit_combine_radical, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN5-F-03, tier: floor, item_type: FN5.a, kind: template, template: checkit_compose_poly, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: FN5-F-04, tier: floor, item_type: FN5.a, kind: template, template: checkit_compose_radical, seed: 2, answer: generated, solution: null, status: audited}
 
   # ---- Putting It Together: Quiz 3 and Midterm 1 item types, plus textbook extensions ----
-  - {id: FN5-A-01, tier: assessment, item_type: FN5.a, kind: template, template: formulas_both_orders, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN5-A-02, tier: assessment, item_type: FN5.b, kind: template, template: table_compose, seed: 4, answer: generated, solution: null, status: draft}
-  - {id: FN5-A-03, tier: assessment, item_type: [FN5.c, FN5.d], kind: template, template: graphs_compose, seed: 4, answer: generated, solution: null, status: draft}
-  - {id: FN5-A-04, tier: assessment, item_type: FN5.e, kind: template, template: quotient_domain, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN5-A-05, tier: assessment, item_type: FN5.g, kind: template, template: discounts, seed: 8, answer: generated, solution: null, status: draft}
-  - {id: FN5-A-06, tier: assessment, item_type: FN5.f, kind: template, template: sqrt_composition_domain, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: FN5-A-01, tier: assessment, item_type: FN5.a, kind: template, template: formulas_both_orders, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN5-A-02, tier: assessment, item_type: FN5.b, kind: template, template: table_compose, seed: 4, answer: generated, solution: null, status: audited}
+  - {id: FN5-A-03, tier: assessment, item_type: [FN5.c, FN5.d], kind: template, template: graphs_compose, seed: 4, answer: generated, solution: null, status: audited}
+  - {id: FN5-A-04, tier: assessment, item_type: FN5.e, kind: template, template: quotient_domain, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN5-A-05, tier: assessment, item_type: FN5.g, kind: template, template: discounts, seed: 8, answer: generated, solution: null, status: audited}
+  - {id: FN5-A-06, tier: assessment, item_type: FN5.f, kind: template, template: sqrt_composition_domain, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Spot the Slip ----
-  - {id: FN5-S-01, tier: slip, item_type: FN5.a, kind: template, template: slip_order, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: FN5-S-01, tier: slip, item_type: FN5.a, kind: template, template: slip_order, seed: 1, answer: generated, solution: null, status: audited}
 
   # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
   - id: FN5-B-01
@@ -38,4 +38,4 @@ problems:
     bridge_note: "Chain rule preview: through a composition of two linear models, the rates multiply."
     answer: generated
     solution: null
-    status: draft
+    status: audited

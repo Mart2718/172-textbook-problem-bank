@@ -45,7 +45,7 @@ def table_meta(f):
         return f["table_headers"], f["table_caption"], f.get("table_toggle", "Table of points for the graph")
     nm = f["name"]  # FN2 graph-reading tables
     return ([r"\(x\)", f"\\({nm}(x)\\)"], f"Values of \\({nm}(x)\\) on the graph, every 0.5 unit",
-            f"Table of values for the graph of \\({nm}\\)")
+            f"Selected values of \\({nm}(x)\\)")
 
 
 def render_problem(n, prob, out, review=False, tag=None):

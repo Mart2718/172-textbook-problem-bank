@@ -114,6 +114,34 @@ def compose_tex(outer, inner):
 # --------------------------------------------------------------------------
 # FN5 (floor): CheckIt part 1, sum, difference, product, quotient
 # --------------------------------------------------------------------------
+def quotient_restrictions(f1, f2):
+    """Domain of f1/f2 written as 'x >= c, x != a' (both domains, and f2(x) != 0)."""
+    lower = None
+    excl = set()
+    for f in (f1, f2):
+        if f.kind == "sqrt":
+            c = sp.Rational(-f.b, f.a)
+            lower = c if lower is None else max(lower, c)
+        if f.kind == "rat":
+            excl.add(sp.Integer(-f.b))
+    num_ = sp.numer(sp.together(f2.expr(x)))
+    for z in sp.solve(sp.Eq(num_, 0), x):
+        if z.is_real:
+            excl.add(sp.nsimplify(z))
+    strict = lower is not None and lower in excl
+    excl = sorted(e for e in excl if lower is None or e > lower)
+    bits = []
+    if lower is not None:
+        bits.append(("x > " if strict else "x \\ge ") + L(lower))
+    bits += [f"x \\ne {L(e)}" for e in excl]
+    # check: every excluded value really breaks the quotient, and a test point inside the domain works
+    q = f1.expr(x) / f2.expr(x)
+    for e in excl:
+        v = sp.simplify(f2.expr(e)) if f2.kind != "rat" or e != -f2.b else sp.zoo
+        assert v == 0 or v.has(sp.zoo) or (f1.kind == "rat" and e == -f1.b)
+    return ",\\ ".join(bits)
+
+
 def _combine(rng, kinds):
     n1, n2 = rng.sample(NAMES, 2)
     f1, f2 = random_fn(rng, kinds[0]), random_fn(rng, kinds[1])
@@ -141,6 +169,7 @@ def _combine(rng, kinds):
                 lhs = (e1 / e2).subs(x, v)
                 rhs = (e1 * (x + f2.b) / (f2.a * x)).subs(x, v)
                 assert sp.simplify(lhs - rhs) == 0
+    quo_ans += r",\quad " + quotient_restrictions(f1, f2)
     parts = [
         (m(f"{n1}(x) + {n2}(x)"), m(sum_ans)),
         (m(f"{n1}(x) - {n2}(x)"), m(diff_ans)),
@@ -398,7 +427,8 @@ def discounts(rng):
          f"which is {m(f'{r}\\%')} of the {m(f'\\${C}')} coupon."),
     ]
     return {"stem": f"A store has a {m(f'\\${C}')}-off coupon and a {m(f'{r}\\%')}-off sale, and you may use both, in either order. "
-                    f"Let {m('p')} be the original price in dollars (at least {m(money(floor_price))}, so both orders give a positive price).",
+                    f"Let {m('p')} be the original price in dollars. The original price is at least {m(money(floor_price))}. "
+                    f"Each discount applies to the current price, including the price after the other discount.",
             "parts": parts, "figure": None}
 
 
@@ -465,8 +495,9 @@ def chain_rule_bridge(rng):
         (f"What is the slope of {m('T(A(t))')}? Give its units, and show how it comes from the slopes of {m('T')} and {m('A')}.",
          f"{m(num(rate))} °C per minute. It is (−0.006 °C per meter) × ({m(climb)} meters per minute): the rates multiply."),
         ("Calculus extends this to curves. If the balloon's altitude were not linear, how might you find how fast the temperature changes at one moment?",
-         "Multiply the two rates at that moment: how fast temperature changes per meter of altitude, times how fast the altitude changes per minute. "
-         "In calculus this is the chain rule: the derivative of a composition is the product of the derivatives."),
+         "Multiply two rates at that moment: how fast the temperature changes per meter, measured <em>at the balloon's altitude at time</em> "
+         + m("t") + ", times how fast the altitude changes per minute. In calculus this is the chain rule: "
+         + m(r"\dfrac{d}{dt}\,T(A(t)) = T'(A(t))\cdot A'(t)") + ". The outer rate is evaluated at the inner output " + m("A(t)") + ", not at " + m("t") + "."),
     ]
     assert const + rate * 10 == T0 + lapse * (start + climb * 10)
     return {"stem": (f"A weather balloon is at altitude {m(f'A(t) = {start} + {climb}t')} meters, {m('t')} minutes after launch. "

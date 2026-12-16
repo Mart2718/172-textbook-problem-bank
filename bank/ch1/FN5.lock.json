@@ -1,0 +1,62 @@
+{
+  "FN5-A-01": {
+    "seed": 1,
+    "sha256": "7e1821fdae7c1da67f2bee372f9d06ce8add32e0e78985e0ce25ebeffa8505c5",
+    "template": "formulas_both_orders"
+  },
+  "FN5-A-02": {
+    "seed": 4,
+    "sha256": "0732b738e86b179880f0f372ad7e0b656e15cd0d1367ebd2e9012a2cf3e70b18",
+    "template": "table_compose"
+  },
+  "FN5-A-03": {
+    "seed": 4,
+    "sha256": "d545682f5ef17cd58edce7f14215a37e139fb25318160f57aed15c351e55bc94",
+    "template": "graphs_compose"
+  },
+  "FN5-A-04": {
+    "seed": 1,
+    "sha256": "8067a6ee9d5dabd2df363da3c911322d5a8a576cbbd3b4be3cb8d57db5c97f30",
+    "template": "quotient_domain"
+  },
+  "FN5-A-05": {
+    "seed": 8,
+    "sha256": "4f74f7770d03b59c6262baca940c67219adde27cd47d4557b5e4bc93cf377d19",
+    "template": "discounts"
+  },
+  "FN5-A-06": {
+    "seed": 1,
+    "sha256": "f9f698b21c3709795a4c530f5cf13ba00b57844e657bff5593ea4af58e57af98",
+    "template": "sqrt_composition_domain"
+  },
+  "FN5-B-01": {
+    "seed": 1,
+    "sha256": "616fe8b089273fb32e8eb01d5470fdbc2f11c1bd3b39c20f80f1033a63c06d42",
+    "template": "chain_rule_bridge"
+  },
+  "FN5-F-01": {
+    "seed": 1,
+    "sha256": "9617220f58657c60f89a3810d4e0236c9e442549a73aafade45d55cdfd032726",
+    "template": "checkit_combine_poly"
+  },
+  "FN5-F-02": {
+    "seed": 1,
+    "sha256": "b1ac12b5c6c7247f245cc0488847c58c212ab20356d4bdc15f92a95f73106599",
+    "template": "checkit_combine_radical"
+  },
+  "FN5-F-03": {
+    "seed": 2,
+    "sha256": "102c1aae3838e132f3f4bb45ccb86c0b152949ec6b854af0b56769be0d5b4060",
+    "template": "checkit_compose_poly"
+  },
+  "FN5-F-04": {
+    "seed": 2,
+    "sha256": "dd87ae83ecea2b7d5ea9e9fb0630ffdb1966c8146b0dfd953fb53ad8c0ab9ab9",
+    "template": "checkit_compose_radical"
+  },
+  "FN5-S-01": {
+    "seed": 1,
+    "sha256": "1f4c4fe5a1161a82ea58f49d24f5ea0ebbad75b05e789a133bc916d050cf49fc",
+    "template": "slip_order"
+  }
+}

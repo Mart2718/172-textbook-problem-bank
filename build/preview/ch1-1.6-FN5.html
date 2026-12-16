@@ -18,7 +18,7 @@
 <section class="box-note">
 <h5 class="box-legend"><span class="lt-icon-default">Remember</span></h5>
 
-<p>Combining: apply the operation to the outputs, so \((f+g)(x) = f(x) + g(x)\); when subtracting, the whole of \(g(x)\) is subtracted. A product can stay factored, and dividing by a fraction means multiplying by its reciprocal. Composition: in \(f(g(x)) = (f \circ g)(x)\), \(g\) acts first and its whole output goes into \(f\). Read the letters, not the order the functions are listed in. At a number, work from the inside out. A result is undefined when an inner output is not an allowed input of the next function, or when a denominator is \(0\).</p>
+<p>Combining: apply the operation to the outputs, so \((f+g)(x) = f(x) + g(x)\); when subtracting, the whole of \(g(x)\) is subtracted. A product can stay factored, and dividing by a fraction means multiplying by its reciprocal. Composition: in \(f(g(x)) = (f \circ g)(x)\), \(g\) acts first and its whole output goes into \(f\). Read the letters, not the order the functions are listed in. At a number, work from the inside out. Domains: for a sum, difference, product or quotient, the input must be in both domains, and for a quotient the denominator must also be nonzero. For a composition, the starting input must be allowed by the inner function, and its output must be allowed by the outer function.</p>
 </section>
 
 
@@ -44,7 +44,7 @@
     <p>a) \(3 x^{2} + 2 x + 3\)</p>
     <p>b) \(3 x^{2} - 8 x - 3\)</p>
     <p>c) \(\left(3x^2 - 3x\right)\left(5x + 3\right) = 15 x^{3} - 6 x^{2} - 9 x\)</p>
-    <p>d) \(\dfrac{3x^2 - 3x}{5x + 3}\)</p>
+    <p>d) \(\dfrac{3x^2 - 3x}{5x + 3},\quad x \ne - \frac{3}{5}\)</p>
     </dd>
 </dl>
 </section>
@@ -66,7 +66,7 @@
     <p>a) \(\sqrt{4x + 1} + \dfrac{4x}{x + 3}\)</p>
     <p>b) \(\sqrt{4x + 1} - \dfrac{4x}{x + 3}\)</p>
     <p>c) \(\left(\sqrt{4x + 1}\right)\left(\dfrac{4x}{x + 3}\right)\)</p>
-    <p>d) \(\dfrac{\sqrt{4x + 1}}{\dfrac{4x}{x + 3}} = \left(\sqrt{4x + 1}\right)\cdot\dfrac{x + 3}{4x} = \dfrac{\sqrt{4x + 1}\left(x + 3\right)}{4x}\)</p>
+    <p>d) \(\dfrac{\sqrt{4x + 1}}{\dfrac{4x}{x + 3}} = \left(\sqrt{4x + 1}\right)\cdot\dfrac{x + 3}{4x} = \dfrac{\sqrt{4x + 1}\left(x + 3\right)}{4x},\quad x \ge - \frac{1}{4},\ x \ne 0\)</p>
     </dd>
 </dl>
 </section>
@@ -168,7 +168,7 @@
 <p>The functions \(p\) and \(q\) are graphed below. If something is undefined, explain why.</p>
 <p><img alt="Graph of p: connected line segments joining the points (-4, 2), (-2, -2), (0, 1), (2, 3), (4, 4), with closed dots at both ends. The domain is [-4, 4]. Grid lines are 1 unit apart; the x-axis is shown from -5 to 5 and the y-axis from -3 to 5. A table of values for this graph is available below it." src="https://raw.githubusercontent.com/Mart2718/172-textbook-problem-bank/main/figures/ch1/fn5-graph-p.png" style="max-width: 480px; width: 100%;" /></p>
 <dl>
-    <dt><strong class="emphasis bold">Table of values for the graph of \(p\) (Exercise 7)</strong></dt>
+    <dt><strong class="emphasis bold">Selected values of \(p(x)\) (Exercise 7)</strong></dt>
     <dd>
     <table border="1" cellpadding="8">
         <caption>Exercise 7: Values of \(p(x)\) on the graph, every 0.5 unit</caption>
@@ -197,7 +197,7 @@
 </dl>
 <p><img alt="Graph of q: connected line segments joining the points (-3, -2), (-1, 2), (1, 2), (3, 0), with closed dots at both ends. The domain is [-3, 3]. Grid lines are 1 unit apart; the x-axis is shown from -4 to 4 and the y-axis from -3 to 3. A table of values for this graph is available below it." src="https://raw.githubusercontent.com/Mart2718/172-textbook-problem-bank/main/figures/ch1/fn5-graph-q.png" style="max-width: 480px; width: 100%;" /></p>
 <dl>
-    <dt><strong class="emphasis bold">Table of values for the graph of \(q\) (Exercise 7)</strong></dt>
+    <dt><strong class="emphasis bold">Selected values of \(q(x)\) (Exercise 7)</strong></dt>
     <dd>
     <table border="1" cellpadding="8">
         <caption>Exercise 7: Values of \(q(x)\) on the graph, every 0.5 unit</caption>
@@ -265,7 +265,7 @@
 <section class="box-exercise">
 <h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{9}\)</span></h5>
 
-<p>A store has a \(\$75\)-off coupon and a \(20\%\)-off sale, and you may use both, in either order. Let \(p\) be the original price in dollars (at least \(\$100\), so both orders give a positive price).</p>
+<p>A store has a \(\$75\)-off coupon and a \(20\%\)-off sale, and you may use both, in either order. Let \(p\) be the original price in dollars. The original price is at least \(\$100\). Each discount applies to the current price, including the price after the other discount.</p>
 <ol start="1" type="a" style="list-style-type: lower-alpha;">
     <li>Write \(D(p)\), the price after the \(\$75\) coupon, and \(S(p)\), the price after the \(20\%\) sale.</li>
     <li>Write \(S(D(p))\) and \(D(S(p))\). Which order does each one describe?</li>
@@ -352,7 +352,7 @@
     <dd>
     <p>a) \(T(A(t)) = 22 - 0.006(300 + 270t) = 20.2 - 1.62t\): the temperature, in °C, around the balloon \(t\) minutes after launch.</p>
     <p>b) \(-1.62\) °C per minute. It is (−0.006 °C per meter) × (\(270\) meters per minute): the rates multiply.</p>
-    <p>c) Multiply the two rates at that moment: how fast temperature changes per meter of altitude, times how fast the altitude changes per minute. In calculus this is the chain rule: the derivative of a composition is the product of the derivatives.</p>
+    <p>c) Multiply two rates at that moment: how fast the temperature changes per meter, measured <em>at the balloon's altitude at time</em> \(t\), times how fast the altitude changes per minute. In calculus this is the chain rule: \(\dfrac{d}{dt}\,T(A(t)) = T'(A(t))\cdot A'(t)\). The outer rate is evaluated at the inner output \(A(t)\), not at \(t\).</p>
     </dd>
 </dl>
 </section>
