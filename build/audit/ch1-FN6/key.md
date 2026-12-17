@@ -39,9 +39,9 @@ The rule says: add $2$, take the cube root, then add $1$. Undo in reverse order:
 
 a) Swap: $x = \dfrac{3y + 2}{5y + 7}$. Multiply by the denominator: $x(5y + 7) = 3y + 2$. Collect the $y$ terms: $5xy - 3y = -7x + 2$, so $y(5x - 3) = -7x + 2$. Divide: $f^{-1}(x) = \dfrac{-7x + 2}{5x - 3}$. (Forms with the top and bottom both multiplied by $-1$ are also correct.)
 
-b) Substitute $\dfrac{-7x + 2}{5x - 3}$ into $f$; multiplying the top and bottom by $5x - 3$ clears the small fractions, and every term without $x$ cancels, leaving $\dfrac{-11x}{-11} = x$.
+b) Substitute $\dfrac{-7x + 2}{5x - 3}$ into $f$; multiplying the top and bottom by $5x - 3$ clears the small fractions, and every term without $x$ cancels, leaving $\dfrac{-11x}{-11} = x$ for $x \\ne \frac{3}{5}$ (the domain of $f^{-1}$, the function applied first).
 
-c) Substitute $\dfrac{3x + 2}{5x + 7}$ into $f^{-1}$ and multiply the top and bottom by $5x + 7$: the result simplifies to $\dfrac{-11x}{-11} = x$.
+c) Substitute $\dfrac{3x + 2}{5x + 7}$ into $f^{-1}$ and multiply the top and bottom by $5x + 7$: the result simplifies to $\dfrac{-11x}{-11} = x$ for $x \\ne - \frac{7}{5}$ (the domain of $f$, the function applied first).
 
 d) Domain of $f$: $(-\infty, - \frac{7}{5}) \cup (- \frac{7}{5}, \infty)$. Domain of $f^{-1}$: $(-\infty, \frac{3}{5}) \cup (\frac{3}{5}, \infty)$. They trade places: the domain of $f$ is the range of $f^{-1}$, and the domain of $f^{-1}$ is the range of $f$.
 
@@ -65,7 +65,7 @@ a) Yes. $f$ rises from left to right on its whole domain, so every horizontal li
 
 b) No. The horizontal line $y = 1$ intersects the graph of $g$ at $x = -3$, $x = 1$, $x = 4$: $g(-3) = 1$, $g(1) = 1$, $g(4) = 1$.
 
-c) $-2$, because $f(-2) = -2$: read across from height $-2$ to the graph, then down.
+c) $-2$, because $f(-2) = -2$: at height $-2$, read across to the graph, then straight to the $x$-axis to read $x = -2$.
 
 d) Any interval where $g$ only rises or only falls, for example $[-2, 2]$, where it falls from $4$ to $0$: each horizontal line then intersects it at most once. (Also accepted: $[-4, -2]$ or $[2, 4]$.)
 
@@ -74,9 +74,9 @@ d) Any interval where $g$ only rises or only falls, for example $[-2, 2]$, where
 ## Problem 8  
 `FN6-A-04` · Putting It Together Practice · item type FN6.d
 
-a) $g(1) = g(3) = 0$: the parabola is symmetric about $x = 2$.
+a) Without the restriction, the quadratic $(x - 2)^2 - 1$ gives $0$ at both $x = 1$ and $x = 3$: the parabola is symmetric about $x = 2$.
 
-b) Swap: $x = (y - 2)^2 - 1$, so $(y - 2)^2 = x + 1$. Because $y \ge 2$, take the positive root: $g^{-1}(x) = \sqrt{x + 1} + 2$.
+b) Swap: $x = (y - 2)^2 - 1$, so $(y - 2)^2 = x + 1$. Because $y \ge 2$, $y - 2 \ge 0$, so take the nonnegative square root: $g^{-1}(x) = \sqrt{x + 1} + 2$.
 
 c) Domain $[-1, \infty)$ (the range of $g$); range $[2, \infty)$ (the restricted domain of $g$).
 
@@ -102,7 +102,7 @@ d) No. $g(1) = g(2) = 5$, so a reversed table would give the input $5$ two outpu
 
 a) $F(8) = 3 + 1.75(8) = 17$: an 8-mile ride costs $\$17$.
 
-b) Solve $d = 3 + 1.75m$ for $m$: $F^{-1}(d) = \dfrac{d - 3}{1.75}$ miles.
+b) Solve $d = 3 + 1.75m$ for $m$: $F^{-1}(d) = \dfrac{d - 3}{1.75}$ miles, for $d \ge 3$ (the minimum fare).
 
 c) $\dfrac{20.5 - 3}{1.75} = 10$: with $\$20.50$ you can ride $10$ miles.
 
@@ -130,4 +130,4 @@ a) $f^{-1}(x) = \dfrac{x + 5}{2}$. Slopes $2$ and $\dfrac{1}{2}$: reciprocals. S
 
 b) $(8, 2)$: since $g(2) = 8$, $g^{-1}(8) = 2$. The graphs are mirror images across $y = x$.
 
-c) $\dfrac{1}{12}$. Reflecting across $y = x$ swaps rise and run, so slopes at mirrored points are reciprocals. In calculus this is the derivative of an inverse: $(g^{-1})^\prime(8) = \dfrac{1}{g^\prime(2)}$.
+c) $\dfrac{1}{12}$. Reflecting across $y = x$ swaps rise and run, so when the original tangent has a finite, nonzero slope, the tangent at the mirrored point has the reciprocal slope. In calculus this is the derivative of an inverse: $(g^{-1})^\prime(8) = \dfrac{1}{g^\prime(2)}$.

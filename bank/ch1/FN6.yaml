@@ -6,27 +6,27 @@ checkit: https://tbil.org/preview/precalculus/exercises/#/bank/FN6/
 objective: "Find the inverse of a one-to-one function."
 also_practiced: "verifying inverses by composition, the horizontal line test, inverses from tables and in context, and restricting a domain so a function has an inverse (from the textbook section, Quiz 3 and Midterm 1)."
 generator: fn6
-reminder: "An inverse undoes a function: if \\(f(a) = b\\), then \\(f^{-1}(b) = a\\), and the domain and range trade places. Only a one-to-one function has an inverse: every horizontal line crosses its graph at most once. To find \\(f^{-1}\\): write \\(y = f(x)\\), swap \\(x\\) and \\(y\\), and solve for \\(y\\); or undo the operations in reverse order. With a fraction, multiply by the denominator, collect the \\(y\\) terms on one side, and factor out \\(y\\). Check with composition: \\(f(f^{-1}(x)) = x\\) and \\(f^{-1}(f(x)) = x\\). The \\(-1\\) is not an exponent: \\(f^{-1}(x)\\) is not \\(1/f(x)\\)."
+reminder: "An inverse undoes a function: if \\(f(a) = b\\), then \\(f^{-1}(b) = a\\), and the domain and range trade places. Only a one-to-one function has an inverse: every horizontal line crosses its graph at most once. To find \\(f^{-1}\\): write \\(y = f(x)\\), swap \\(x\\) and \\(y\\), and solve for \\(y\\); or undo the operations in reverse order. With a fraction, multiply by the denominator, collect the \\(y\\) terms on one side, and factor out \\(y\\). Check with composition: \\(f(f^{-1}(x)) = x\\) for every \\(x\\) in the domain of \\(f^{-1}\\), and \\(f^{-1}(f(x)) = x\\) for every \\(x\\) in the domain of \\(f\\): each composition returns its input on the domain of the function applied first. The \\(-1\\) is not an exponent: \\(f^{-1}(x)\\) is not \\(1/f(x)\\)."
 
 # Each problem names a template in generators/fn6.py. `seed` fixes the version
 # printed in the book; the practice site will draw new seeds every time.
 problems:
   # ---- CheckIt Practice: CheckIt FN6 (a fraction (ax + b)/(cx + d), or an odd power or root (x + b)^r + a) ----
-  - {id: FN6-F-01, tier: floor, item_type: FN6.a, kind: template, template: checkit_rational, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN6-F-02, tier: floor, item_type: FN6.a, kind: template, template: checkit_rational_neg, seed: 5, answer: generated, solution: null, status: draft}
-  - {id: FN6-F-03, tier: floor, item_type: FN6.e, kind: template, template: checkit_power, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: FN6-F-04, tier: floor, item_type: FN6.e, kind: template, template: checkit_root, seed: 5, answer: generated, solution: null, status: draft}
+  - {id: FN6-F-01, tier: floor, item_type: FN6.a, kind: template, template: checkit_rational, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN6-F-02, tier: floor, item_type: FN6.a, kind: template, template: checkit_rational_neg, seed: 5, answer: generated, solution: null, status: audited}
+  - {id: FN6-F-03, tier: floor, item_type: FN6.e, kind: template, template: checkit_power, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: FN6-F-04, tier: floor, item_type: FN6.e, kind: template, template: checkit_root, seed: 5, answer: generated, solution: null, status: audited}
 
   # ---- Putting It Together: Quiz 3 and Midterm 1 item types, plus textbook extensions ----
-  - {id: FN6-A-01, tier: assessment, item_type: [FN6.a, FN6.b], kind: template, template: rational_verify, seed: 5, answer: generated, solution: null, status: draft}
-  - {id: FN6-A-02, tier: assessment, item_type: FN6.b, kind: template, template: candidates, seed: 2, answer: generated, solution: null, status: draft}
-  - {id: FN6-A-03, tier: assessment, item_type: FN6.c, kind: template, template: horizontal_line_test, seed: 1, answer: generated, solution: null, status: draft}
-  - {id: FN6-A-04, tier: assessment, item_type: FN6.d, kind: template, template: restricted_square, seed: 3, answer: generated, solution: null, status: draft}
-  - {id: FN6-A-05, tier: assessment, item_type: FN6.f, kind: template, template: table_inverse, seed: 4, answer: generated, solution: null, status: draft}
-  - {id: FN6-A-06, tier: assessment, item_type: FN6.g, kind: template, template: fare_inverse, seed: 3, answer: generated, solution: null, status: draft}
+  - {id: FN6-A-01, tier: assessment, item_type: [FN6.a, FN6.b], kind: template, template: rational_verify, seed: 5, answer: generated, solution: null, status: audited}
+  - {id: FN6-A-02, tier: assessment, item_type: FN6.b, kind: template, template: candidates, seed: 2, answer: generated, solution: null, status: audited}
+  - {id: FN6-A-03, tier: assessment, item_type: FN6.c, kind: template, template: horizontal_line_test, seed: 1, answer: generated, solution: null, status: audited}
+  - {id: FN6-A-04, tier: assessment, item_type: FN6.d, kind: template, template: restricted_square, seed: 3, answer: generated, solution: null, status: audited}
+  - {id: FN6-A-05, tier: assessment, item_type: FN6.f, kind: template, template: table_inverse, seed: 4, answer: generated, solution: null, status: audited}
+  - {id: FN6-A-06, tier: assessment, item_type: FN6.g, kind: template, template: fare_inverse, seed: 3, answer: generated, solution: null, status: audited}
 
   # ---- Spot the Slip ----
-  - {id: FN6-S-01, tier: slip, item_type: FN6.a, kind: template, template: slip_reciprocal, seed: 4, answer: generated, solution: null, status: draft}
+  - {id: FN6-S-01, tier: slip, item_type: FN6.a, kind: template, template: slip_reciprocal, seed: 4, answer: generated, solution: null, status: audited}
 
   # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
   - id: FN6-B-01
@@ -38,4 +38,4 @@ problems:
     bridge_note: "Derivative of an inverse: slopes at mirrored points across \\(y = x\\) are reciprocals."
     answer: generated
     solution: null
-    status: draft
+    status: audited

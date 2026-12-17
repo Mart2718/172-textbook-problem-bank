@@ -165,10 +165,10 @@ def rational_verify(rng):
         (f"Find {m('f^{-1}(x)')}.", steps),
         (f"Verify that {m('f(f^{-1}(x)) = x')}.",
          f"Substitute {m(rf'{inv_tex}')} into {m('f')}; multiplying the top and bottom by {m(lin(c, -a))} clears the small fractions, "
-         f"and every term without {m('x')} cancels, leaving {m(f'\\dfrac{{{K}x}}{{{K}}} = x')}."),
+         f"and every term without {m('x')} cancels, leaving {m(f'\\dfrac{{{K}x}}{{{K}}} = x')} for {m(rf'x \\ne {a_c}')} (the domain of {m('f^{-1}')}, the function applied first)."),
         (f"Verify that {m('f^{-1}(f(x)) = x')}.",
          f"Substitute {m(ftex)} into {m('f^{-1}')} and multiply the top and bottom by {m(lin(c, d))}: "
-         f"the result simplifies to {m(f'\\dfrac{{{K}x}}{{{K}}} = x')}."),
+         f"the result simplifies to {m(f'\\dfrac{{{K}x}}{{{K}}} = x')} for {m(rf'x \\ne {md_c}')} (the domain of {m('f')}, the function applied first)."),
         (f"State the domain of {m('f')} and the domain of {m('f^{-1}')}. How are they related to the ranges?",
          f"Domain of {m('f')}: {m(rf'(-\infty, {md_c}) \cup ({md_c}, \infty)')}. Domain of {m('f^{-1}')}: {m(rf'(-\infty, {a_c}) \cup ({a_c}, \infty)')}. "
          f"They trade places: the domain of {m('f')} is the range of {m('f^{-1}')}, and the domain of {m('f^{-1}')} is the range of {m('f')}."),
@@ -254,8 +254,8 @@ def horizontal_line_test(rng):
         (f"Is {m('g')} one-to-one? If not, give one output and two inputs that share it.",
          f"No. The horizontal line {m(f'y = {num(yv)}')} intersects the graph of {m('g')} at {', '.join(m(f'x = {t}') for t in ins)}: "
          + ", ".join(m(f'g({t}) = {num(yv)}') for t in ins) + "."),
-        (f"Find {m(f'f^{{-1}}({num(y0)})')}.", f"{m(t0)}, because {m(f'f({t0}) = {num(y0)}')}: read across from height {m(num(y0))} to the graph, then down."),
-        (f"{m('g')} has no inverse. Name an interval of inputs on which {m('g')} would be one-to-one, and explain.",
+        (f"Find {m(f'f^{{-1}}({num(y0)})')}.", f"{m(t0)}, because {m(f'f({t0}) = {num(y0)}')}: at height {m(num(y0))}, read across to the graph, then straight to the {m('x')}-axis to read {m(f'x = {t0}')}."),
+        (f"On what interval of inputs could you restrict {m('g')} so that it has an inverse? Give one interval and explain.",
          f"Any interval where {m('g')} only rises or only falls, for example {m(f'[{G[1][0]}, {G[2][0]}]')}, where it falls from "
          f"{m(G[1][1])} to {m(G[2][1])}: each horizontal line then intersects it at most once. (Also accepted: {m(f'[{G[0][0]}, {G[1][0]}]')} or {m(f'[{G[2][0]}, {G[3][0]}]')}.)"),
     ]
@@ -277,10 +277,11 @@ def restricted_square(rng):
     inv_tex = rf"\sqrt{{{shift('x', -c)}}} {'+' if k > 0 else '-'} {abs(k)}"
     parts = [
         (f"Without the restriction, {m('g')} is not one-to-one. Give two inputs with the same output.",
-         f"{m(f'g({k - 1}) = g({k + 1}) = {g.subs(x, k + 1)}')}: the parabola is symmetric about {m(f'x = {k}')}."),
+         f"Without the restriction, the quadratic {m(g_tex)} gives {m(g.subs(x, k + 1))} at both {m(f'x = {k - 1}')} and {m(f'x = {k + 1}')}: "
+         f"the parabola is symmetric about {m(f'x = {k}')}."),
         (f"With {m(f'x \\ge {k}')}, find {m('g^{-1}(x)')}.",
          f"Swap: {m(f'x = (y {chr(45) if k > 0 else chr(43)} {abs(k)})^2 {chr(43) if c > 0 else chr(45)} {abs(c)}')}, so "
-         f"{m(f'(y {chr(45) if k > 0 else chr(43)} {abs(k)})^2 = {shift(chr(120), -c)}')}. Because {m(f'y \\ge {k}')}, take the positive root: "
+         f"{m(f'(y {chr(45) if k > 0 else chr(43)} {abs(k)})^2 = {shift(chr(120), -c)}')}. Because {m(f'y \\ge {k}')}, {m(f'y {chr(45) if k > 0 else chr(43)} {abs(k)} \\ge 0')}, so take the nonnegative square root: "
          f"{m(f'g^{{-1}}(x) = {inv_tex}')}."),
         (f"State the domain and range of {m('g^{-1}')}.",
          f"Domain {m(f'[{c}, \\infty)')} (the range of {m('g')}); range {m(f'[{k}, \\infty)')} (the restricted domain of {m('g')})."),
@@ -332,7 +333,7 @@ def fare_inverse(rng):
         (f"Find {m('F(8)')} and explain what it means.",
          f"{m(f'F(8) = {num(base)} + {num(per)}(8) = {num(base + per * 8)}')}: an 8-mile ride costs {m(money(base + per * 8))}."),
         (f"Find {m('F^{-1}(d)')}, the miles you can ride for {m('d')} dollars.",
-         f"Solve {m(f'd = {num(base)} + {num(per)}m')} for {m('m')}: {m(f'F^{{-1}}(d) = \\dfrac{{d - {num(base)}}}{{{num(per)}}}')} miles."),
+         f"Solve {m(f'd = {num(base)} + {num(per)}m')} for {m('m')}: {m(f'F^{{-1}}(d) = \\dfrac{{d - {num(base)}}}{{{num(per)}}}')} miles, for {m(f'd \\ge {num(base)}')} (the minimum fare)."),
         (f"Find {m(f'F^{{-1}}({num(fare)})')} and explain what it means.",
          f"{m(f'\\dfrac{{{num(fare)} - {num(base)}}}{{{num(per)}}} = {miles}')}: with {m(money(fare))} you can ride {m(miles)} miles."),
         (f"Find {m('F^{-1}(F(8))')} and explain why the answer makes sense.",
@@ -387,7 +388,7 @@ def inverse_slope_bridge(rng):
         (f"Let {m('g(x) = x^3')}. The point {m(f'({a}, {fa})')} is on the graph of {m('g')}. What point is on the graph of {m('g^{-1}')}?",
          f"{m(f'({fa}, {a})')}: since {m(f'g({a}) = {fa}')}, {m(f'g^{{-1}}({fa}) = {a}')}. The graphs are mirror images across {m('y = x')}."),
         (f"The tangent line to {m('g')} at {m(f'({a}, {fa})')} has slope {m(slope)}. What slope would you predict for the tangent line to {m('g^{-1}')} at your point from part (b)? Why?",
-         f"{m(f'\\dfrac{{1}}{{{slope}}}')}. Reflecting across {m('y = x')} swaps rise and run, so slopes at mirrored points are reciprocals. "
+         f"{m(f'\\dfrac{{1}}{{{slope}}}')}. Reflecting across {m('y = x')} swaps rise and run, so when the original tangent has a finite, nonzero slope, the tangent at the mirrored point has the reciprocal slope. "
          f"In calculus this is the derivative of an inverse: {m(f'(g^{{-1}})^\\prime({fa}) = \\dfrac{{1}}{{g^\\prime({a})}}')}."),
     ]
     assert sp.diff(x ** 3, x).subs(x, a) == slope

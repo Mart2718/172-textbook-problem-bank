@@ -130,7 +130,7 @@ b. Is $g$ one-to-one? If not, give one output and two inputs that share it.
 
 c. Find $f^{-1}(-2)$.
 
-d. $g$ has no inverse. Name an interval of inputs on which $g$ would be one-to-one, and explain.
+d. On what interval of inputs could you restrict $g$ so that it has an inverse? Give one interval and explain.
 
 ---
 
