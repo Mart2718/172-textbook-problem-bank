@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>1.7 FN6 Written Practice Set</title><meta name='viewport' content='width=device-width, initial-scale=1'><script>window.MathJax={tex:{macros:{PageIndex:['#1',1]}}};</script><script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js'></script><style>section.box-exercise{border:1px solid #9bb;border-radius:6px;padding:4px 16px;margin:14px 0}h5.box-legend{background:#e8f1f2;margin:0 -16px 8px;padding:6px 16px}</style></head><body style='max-width: 820px; margin: 24px auto; padding: 0 16px; font-family: Georgia, serif; line-height: 1.5;'><h1 style='font-size: 1.6em;'>1.7 FN6 Written Practice Set</h1>
+<h4><strong>Student Learning Objective</strong></h4>
+
+<p><strong>FN6: Find the inverse of a one-to-one function.</strong></p>
+
+<p><strong>Also practiced in this section:</strong> verifying inverses by composition, the horizontal line test, inverses from tables and in context, and restricting a domain so a function has an inverse (from the textbook section, Quiz 3 and Midterm 1).</p>
+
+<h4>How to Use This Set</h4>
+
+<p>This is active practice. Work each problem fully on paper <strong>before</strong> opening the Answer. Struggling first is how learning sticks. As you go, mark each problem <strong>&#10003; got it</strong>, <strong>? unsure</strong>, or <strong>&#10007; not yet</strong>.</p>
+
+<p><strong>CheckIt Practice</strong> matches the CheckIt problems for this outcome. <strong>Putting It Together Practice</strong> uses the same skills in multi-part problems and new formats. <strong>Spot the Slip</strong> asks you to find and fix an error. <strong>Looking Ahead to Calculus</strong> shows where an idea is headed. For unlimited practice with new numbers, use <a href="https://tbil.org/preview/precalculus/exercises/#/bank/FN6/">CheckIt FN6</a>.</p>
+
+<h4>Before You Start</h4>
+
+<p>How confident are you with this outcome right now: <em>ready</em>, <em>getting there</em>, or <em>not there yet</em>? Write it at the top of your paper. You will compare at the end.</p>
+
+<section class="box-note">
+<h5 class="box-legend"><span class="lt-icon-default">Remember</span></h5>
+
+<p>An inverse undoes a function: if \(f(a) = b\), then \(f^{-1}(b) = a\), and the domain and range trade places. Only a one-to-one function has an inverse: every horizontal line crosses its graph at most once. To find \(f^{-1}\): write \(y = f(x)\), swap \(x\) and \(y\), and solve for \(y\); or undo the operations in reverse order. With a fraction, multiply by the denominator, collect the \(y\) terms on one side, and factor out \(y\). Check with composition: \(f(f^{-1}(x)) = x\) and \(f^{-1}(f(x)) = x\). The \(-1\) is not an exponent: \(f^{-1}(x)\) is not \(1/f(x)\).</p>
+</section>
+
+
+<h4>CheckIt Practice</h4>
+
+<p><em>Same kinds of questions, wording, and answer forms as CheckIt.</em></p>
+
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{1}\)</span></h5>
+
+<p>Find the inverse of the function \(f(x) = \dfrac{-5x + 7}{3x - 2}\).</p>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>Swap: \(x = \dfrac{-5y + 7}{3y - 2}\). Multiply by the denominator: \(x(3y - 2) = -5y + 7\). Collect the \(y\) terms: \(3xy + 5y = 2x + 7\), so \(y(3x + 5) = 2x + 7\). Divide: \(f^{-1}(x) = \dfrac{2x + 7}{3x + 5}\). (Forms with the top and bottom both multiplied by \(-1\) are also correct.) Here \(x \ne - \frac{5}{3}\), since \(f\) never outputs \(- \frac{5}{3}\).</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{2}\)</span></h5>
+
+<p>Find the inverse of the function \(g(x) = \dfrac{x + 2}{-7x + 5}\).</p>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>Swap: \(x = \dfrac{y + 2}{-7y + 5}\). Multiply by the denominator: \(x(-7y + 5) = y + 2\). Collect the \(y\) terms: \(-7xy - y = -5x + 2\), so \(y(-7x - 1) = -5x + 2\). Divide: \(g^{-1}(x) = \dfrac{-5x + 2}{-7x - 1} = \dfrac{5x - 2}{7x + 1}\). (Forms with the top and bottom both multiplied by \(-1\) are also correct.) Here \(x \ne - \frac{1}{7}\), since \(g\) never outputs \(- \frac{1}{7}\).</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{3}\)</span></h5>
+
+<p>Find the inverse of the function \(g(x) = (x - 1)^5 - 7\).</p>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>The rule says: subtract \(1\), raise to the fifth power, then subtract \(7\). Undo in reverse order: add \(7\), take the fifth root, then add \(1\): \(g^{-1}(x) = \sqrt[5]{x + 7} + 1\), also written \((x + 7)^{1/5} + 1\).</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{4}\)</span></h5>
+
+<p>Find the inverse of the function \(g(x) = \sqrt[3]{x + 2} + 1\).</p>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>The rule says: add \(2\), take the cube root, then add \(1\). Undo in reverse order: subtract \(1\), raise to the third power, then subtract \(2\): \(g^{-1}(x) = (x - 1)^3 - 2\).</p>
+    </dd>
+</dl>
+</section>
+
+
+<h4>Putting It Together Practice</h4>
+
+<p><em>The same skills, combined into multi-part problems and new formats.</em></p>
+
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{5}\)</span></h5>
+
+<p>Let \(f(x) = \dfrac{3x + 2}{5x + 7}\).</p>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Find \(f^{-1}(x)\).</li>
+    <li>Verify that \(f(f^{-1}(x)) = x\).</li>
+    <li>Verify that \(f^{-1}(f(x)) = x\).</li>
+    <li>State the domain of \(f\) and the domain of \(f^{-1}\). How are they related to the ranges?</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) Swap: \(x = \dfrac{3y + 2}{5y + 7}\). Multiply by the denominator: \(x(5y + 7) = 3y + 2\). Collect the \(y\) terms: \(5xy - 3y = -7x + 2\), so \(y(5x - 3) = -7x + 2\). Divide: \(f^{-1}(x) = \dfrac{-7x + 2}{5x - 3}\). (Forms with the top and bottom both multiplied by \(-1\) are also correct.)</p>
+    <p>b) Substitute \(\dfrac{-7x + 2}{5x - 3}\) into \(f\); multiplying the top and bottom by \(5x - 3\) clears the small fractions, and every term without \(x\) cancels, leaving \(\dfrac{-11x}{-11} = x\).</p>
+    <p>c) Substitute \(\dfrac{3x + 2}{5x + 7}\) into \(f^{-1}\) and multiply the top and bottom by \(5x + 7\): the result simplifies to \(\dfrac{-11x}{-11} = x\).</p>
+    <p>d) Domain of \(f\): \((-\infty, - \frac{7}{5}) \cup (- \frac{7}{5}, \infty)\). Domain of \(f^{-1}\): \((-\infty, \frac{3}{5}) \cup (\frac{3}{5}, \infty)\). They trade places: the domain of \(f\) is the range of \(f^{-1}\), and the domain of \(f^{-1}\) is the range of \(f\).</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{6}\)</span></h5>
+
+<p>Let \(f(x) = 2x^3 - 7\). Two students propose inverses: \(g(x) = \sqrt[3]{\dfrac{x + 7}{2}}\) and \(q(x) = \sqrt[3]{\dfrac{x}{2}} + 7\).</p>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Show that \(g\) is the inverse of \(f\) by finding \(f(g(x))\) and \(g(f(x))\).</li>
+    <li>Find \(q(16)\), then \(f(q(16))\). What does this tell you about \(q\)?</li>
+    <li>What went wrong in \(q\)?</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(f(g(x)) = 2\left(\sqrt[3]{\dfrac{x + 7}{2}}\right)^3 - 7 = (x + 7) - 7 = x\). \(g(f(x)) = \sqrt[3]{\dfrac{(2x^3 - 7) + 7}{2}} = \sqrt[3]{x^3} = x\).</p>
+    <p>b) \(q(16) = \sqrt[3]{8} + 7 = 9\) and \(f(9) = 1451\), not \(16\). So \(q\) is not the inverse: \(f(q(16))\) would have to return \(16\).</p>
+    <p>c) \(f\) cubes, multiplies by \(2\), then subtracts \(7\). The inverse must undo the last step first (add \(7\)), then divide by \(2\), then take the cube root. \(q\) undoes the steps in the wrong order.</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{7}\)</span></h5>
+
+<p>The functions \(f\) and \(g\) are graphed below.</p>
+<p><img alt="Graph of f: connected line segments joining the points (-4, -4), (-2, -2), (0, 0), (2, 1), (4, 2), with closed dots at both ends. The domain is [-4, 4]. Grid lines are 1 unit apart; the x-axis is shown from -5 to 5 and the y-axis from -5 to 3. A table of values for this graph is available below it." src="https://raw.githubusercontent.com/Mart2718/172-textbook-problem-bank/main/figures/ch1/fn6-graph-f.png" style="max-width: 480px; width: 100%;" /></p>
+<dl>
+    <dt><strong class="emphasis bold">Selected values of \(f(x)\) (Exercise 7)</strong></dt>
+    <dd>
+    <table border="1" cellpadding="8">
+        <caption>Exercise 7: Values of \(f(x)\) on the graph, every 0.5 unit</caption>
+        <thead><tr><th scope="col">\(x\)</th><th scope="col">\(f(x)\)</th></tr></thead>
+        <tbody>
+        <tr><td>-4</td><td>-4</td></tr>
+        <tr><td>-3.5</td><td>-3.5</td></tr>
+        <tr><td>-3</td><td>-3</td></tr>
+        <tr><td>-2.5</td><td>-2.5</td></tr>
+        <tr><td>-2</td><td>-2</td></tr>
+        <tr><td>-1.5</td><td>-1.5</td></tr>
+        <tr><td>-1</td><td>-1</td></tr>
+        <tr><td>-0.5</td><td>-0.5</td></tr>
+        <tr><td>0</td><td>0</td></tr>
+        <tr><td>0.5</td><td>0.25</td></tr>
+        <tr><td>1</td><td>0.5</td></tr>
+        <tr><td>1.5</td><td>0.75</td></tr>
+        <tr><td>2</td><td>1</td></tr>
+        <tr><td>2.5</td><td>1.25</td></tr>
+        <tr><td>3</td><td>1.5</td></tr>
+        <tr><td>3.5</td><td>1.75</td></tr>
+        <tr><td>4</td><td>2</td></tr>
+        </tbody>
+    </table>
+    </dd>
+</dl>
+<p><img alt="Graph of g: connected line segments joining the points (-4, -2), (-2, 4), (2, 0), (4, 1), with closed dots at both ends. The domain is [-4, 4]. Grid lines are 1 unit apart; the x-axis is shown from -5 to 5 and the y-axis from -3 to 5. A table of values for this graph is available below it." src="https://raw.githubusercontent.com/Mart2718/172-textbook-problem-bank/main/figures/ch1/fn6-graph-g.png" style="max-width: 480px; width: 100%;" /></p>
+<dl>
+    <dt><strong class="emphasis bold">Selected values of \(g(x)\) (Exercise 7)</strong></dt>
+    <dd>
+    <table border="1" cellpadding="8">
+        <caption>Exercise 7: Values of \(g(x)\) on the graph, every 0.5 unit</caption>
+        <thead><tr><th scope="col">\(x\)</th><th scope="col">\(g(x)\)</th></tr></thead>
+        <tbody>
+        <tr><td>-4</td><td>-2</td></tr>
+        <tr><td>-3.5</td><td>-0.5</td></tr>
+        <tr><td>-3</td><td>1</td></tr>
+        <tr><td>-2.5</td><td>2.5</td></tr>
+        <tr><td>-2</td><td>4</td></tr>
+        <tr><td>-1.5</td><td>3.5</td></tr>
+        <tr><td>-1</td><td>3</td></tr>
+        <tr><td>-0.5</td><td>2.5</td></tr>
+        <tr><td>0</td><td>2</td></tr>
+        <tr><td>0.5</td><td>1.5</td></tr>
+        <tr><td>1</td><td>1</td></tr>
+        <tr><td>1.5</td><td>0.5</td></tr>
+        <tr><td>2</td><td>0</td></tr>
+        <tr><td>2.5</td><td>0.25</td></tr>
+        <tr><td>3</td><td>0.5</td></tr>
+        <tr><td>3.5</td><td>0.75</td></tr>
+        <tr><td>4</td><td>1</td></tr>
+        </tbody>
+    </table>
+    </dd>
+</dl>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Is \(f\) one-to-one? Explain, using the horizontal line test or how the outputs change.</li>
+    <li>Is \(g\) one-to-one? If not, give one output and two inputs that share it.</li>
+    <li>Find \(f^{-1}(-2)\).</li>
+    <li>\(g\) has no inverse. Name an interval of inputs on which \(g\) would be one-to-one, and explain.</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) Yes. \(f\) rises from left to right on its whole domain, so every horizontal line intersects its graph at most once.</p>
+    <p>b) No. The horizontal line \(y = 1\) intersects the graph of \(g\) at \(x = -3\), \(x = 1\), \(x = 4\): \(g(-3) = 1\), \(g(1) = 1\), \(g(4) = 1\).</p>
+    <p>c) \(-2\), because \(f(-2) = -2\): read across from height \(-2\) to the graph, then down.</p>
+    <p>d) Any interval where \(g\) only rises or only falls, for example \([-2, 2]\), where it falls from \(4\) to \(0\): each horizontal line then intersects it at most once. (Also accepted: \([-4, -2]\) or \([2, 4]\).)</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{8}\)</span></h5>
+
+<p>Let \(g(x) = (x - 2)^2 - 1\) for \(x \ge 2\).</p>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Without the restriction, \(g\) is not one-to-one. Give two inputs with the same output.</li>
+    <li>With \(x \ge 2\), find \(g^{-1}(x)\).</li>
+    <li>State the domain and range of \(g^{-1}\).</li>
+    <li>Check: find \(g^{-1}(g(5))\).</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(g(1) = g(3) = 0\): the parabola is symmetric about \(x = 2\).</p>
+    <p>b) Swap: \(x = (y - 2)^2 - 1\), so \((y - 2)^2 = x + 1\). Because \(y \ge 2\), take the positive root: \(g^{-1}(x) = \sqrt{x + 1} + 2\).</p>
+    <p>c) Domain \([-1, \infty)\) (the range of \(g\)); range \([2, \infty)\) (the restricted domain of \(g\)).</p>
+    <p>d) \(g(5) = 8\) and \(g^{-1}(8) = \sqrt{9} + 2 = 5\).</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{9}\)</span></h5>
+
+<p>The tables give every value of \(f\) and \(g\).</p>
+<table border="1" cellpadding="8"><caption>Values of \(f(x)\)</caption><thead><tr><th scope="col">\(x\)</th><th scope="col">\(f(x)\)</th></tr></thead><tbody><tr><td>\(0\)</td><td>\(2\)</td></tr><tr><td>\(1\)</td><td>\(-1\)</td></tr><tr><td>\(2\)</td><td>\(0\)</td></tr><tr><td>\(3\)</td><td>\(-2\)</td></tr><tr><td>\(4\)</td><td>\(3\)</td></tr></tbody></table><table border="1" cellpadding="8"><caption>Values of \(g(x)\)</caption><thead><tr><th scope="col">\(x\)</th><th scope="col">\(g(x)\)</th></tr></thead><tbody><tr><td>\(0\)</td><td>\(1\)</td></tr><tr><td>\(1\)</td><td>\(5\)</td></tr><tr><td>\(2\)</td><td>\(5\)</td></tr><tr><td>\(3\)</td><td>\(3\)</td></tr><tr><td>\(4\)</td><td>\(2\)</td></tr></tbody></table>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Find \(f^{-1}(-1)\).</li>
+    <li>Find \(f(f^{-1}(-1))\) and \(f^{-1}(f(0))\) without more lookups. Explain.</li>
+    <li>Write the table for \(f^{-1}\). What are its domain and range?</li>
+    <li>Does \(g\) have an inverse? Explain.</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(1\): find \(-1\) in the output column of \(f\) and read its input.</p>
+    <p>b) \(-1\) and \(0\): an inverse undoes \(f\), so each composition returns its starting value.</p>
+    <p>c) Swap the columns: \(f^{-1}(-2) = 3\), \(f^{-1}(-1) = 1\), \(f^{-1}(0) = 2\), \(f^{-1}(2) = 0\), \(f^{-1}(3) = 4\). Domain \(\{-2, -1, 0, 2, 3\}\); range \(\{0, 1, 2, 3, 4\}\).</p>
+    <p>d) No. \(g(1) = g(2) = 5\), so a reversed table would give the input \(5\) two outputs.</p>
+    </dd>
+</dl>
+</section>
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{10}\)</span></h5>
+
+<p>A simplified rideshare fare charges \(\$3\) plus \(\$1.75\) per mile, so a ride of \(m\) miles costs \(F(m) = 3 + 1.75m\) dollars.</p>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Find \(F(8)\) and explain what it means.</li>
+    <li>Find \(F^{-1}(d)\), the miles you can ride for \(d\) dollars.</li>
+    <li>Find \(F^{-1}(20.5)\) and explain what it means.</li>
+    <li>Find \(F^{-1}(F(8))\) and explain why the answer makes sense.</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(F(8) = 3 + 1.75(8) = 17\): an 8-mile ride costs \(\$17\).</p>
+    <p>b) Solve \(d = 3 + 1.75m\) for \(m\): \(F^{-1}(d) = \dfrac{d - 3}{1.75}\) miles.</p>
+    <p>c) \(\dfrac{20.5 - 3}{1.75} = 10\): with \(\$20.50\) you can ride \(10\) miles.</p>
+    <p>d) \(F(8) = 17\) and \(F^{-1}(17) = 8\): \(F\) turns 8 miles into dollars, and \(F^{-1}\) turns those dollars back into 8 miles.</p>
+    </dd>
+</dl>
+</section>
+
+
+<h4>Spot the Slip</h4>
+
+<p><em>Find the error, fix it, and explain your thinking.</em></p>
+
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{11}\)</span></h5>
+
+<p>Let \(f(x) = \dfrac{2x - 1}{5x - 3}\). A student was asked to find \(f^{-1}(x)\).</p>
+<div style='border-left: 4px solid #b5651d; padding: 6px 12px; margin: 8px 0; background: #fbf4ec; color: #1a1a1a;'><p style='margin: 0 0 4px 0;'><em>A student's work:</em></p><p style='margin: 0;'>\(f^{-1}(x) = \dfrac{1}{f(x)} = \dfrac{5x - 3}{2x - 1}\)</p></div>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Find the slip in the student's work and explain it in a sentence.</li>
+    <li>Show the student's answer fails: \(f(0) = \frac{1}{3}\). Does the student's function send \(\frac{1}{3}\) back to \(0\)?</li>
+    <li>Find \(f^{-1}(x)\) correctly.</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(f^{-1}\) means the inverse function, not the reciprocal \(1/f(x)\); the \(-1\) is not an exponent.</p>
+    <p>b) No: it gives \(4\). An inverse must return \(0\).</p>
+    <p>c) Swap: \(x = \dfrac{2y - 1}{5y - 3}\). Multiply by the denominator: \(x(5y - 3) = 2y - 1\). Collect the \(y\) terms: \(5xy - 2y = 3x - 1\), so \(y(5x - 2) = 3x - 1\). Divide: \(f^{-1}(x) = \dfrac{3x - 1}{5x - 2}\). (Forms with the top and bottom both multiplied by \(-1\) are also correct.) Here \(x \ne \frac{2}{5}\), since \(f\) never outputs \(\frac{2}{5}\).</p>
+    </dd>
+</dl>
+</section>
+
+
+<h4>Looking Ahead to Calculus</h4>
+
+<p><em>An idea from this section that grows into calculus.</em></p>
+
+
+<section class="box-exercise">
+<h5 class="box-legend"><span class="lt-icon-default">Exercise \(\PageIndex{12}\)</span></h5>
+
+<p>Inverse functions undo each other. Here is what that does to slopes.</p>
+<ol start="1" type="a" style="list-style-type: lower-alpha;">
+    <li>Let \(f(x) = 2x - 5\). Find \(f^{-1}(x)\). Compare the slopes of \(f\) and \(f^{-1}\).</li>
+    <li>Let \(g(x) = x^3\). The point \((2, 8)\) is on the graph of \(g\). What point is on the graph of \(g^{-1}\)?</li>
+    <li>The tangent line to \(g\) at \((2, 8)\) has slope \(12\). What slope would you predict for the tangent line to \(g^{-1}\) at your point from part (b)? Why?</li>
+</ol>
+
+<dl>
+    <dt><strong class="emphasis bold">Answer</strong></dt>
+    <dd>
+    <p>a) \(f^{-1}(x) = \dfrac{x + 5}{2}\). Slopes \(2\) and \(\dfrac{1}{2}\): reciprocals. Swapping \(x\) and \(y\) swaps rise and run.</p>
+    <p>b) \((8, 2)\): since \(g(2) = 8\), \(g^{-1}(8) = 2\). The graphs are mirror images across \(y = x\).</p>
+    <p>c) \(\dfrac{1}{12}\). Reflecting across \(y = x\) swaps rise and run, so slopes at mirrored points are reciprocals. In calculus this is the derivative of an inverse: \((g^{-1})^\prime(8) = \dfrac{1}{g^\prime(2)}\).</p>
+    </dd>
+</dl>
+</section>
+
+<h4>After You Finish</h4>
+
+<ul>
+    <li><strong>Look back.</strong> For each <strong>&#10007; not yet</strong> or <strong>? unsure</strong>, name the hurdle: conceptual gap, setup error, notation, or calculation slip.</li>
+    <li><strong>Compare.</strong> How does your confidence now compare with when you started?</li>
+    <li><strong>Choose a next step:</strong> reread the notes or textbook section, work the CheckIt problems, watch a video, use AI to troubleshoot (not to get the answer), visit the Math Center, or compare steps with a classmate.</li>
+</ul></body></html>

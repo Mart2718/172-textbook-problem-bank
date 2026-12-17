@@ -141,6 +141,9 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | FN6.b | Verify inverses algebraically by composition | Q3 1.7b, Mid 6B |
 | FN6.c | Explain the horizontal line test in words and a drawing | Q3 1.7c |
 | FN6.d | Inverse with a domain restriction, e.g., (x−1)² for x ≥ 1 | Mid 6B (see errors) |
+| FN6.e | Inverse of an odd power or odd root, (x + b)^r + a, by undoing in reverse order | CheckIt FN6; textbook Activity 5, Check Your Understanding 2 |
+| FN6.f | Inverse values and the inverse's table from a table; a table that fails | Textbook Activity 3 |
+| FN6.g | Inverse in context: trade input and output units; slopes of inverses | Textbook Activity 1 |
 
 ### FN4 · Transformations of Functions (1.8)
 | ID | Item type | Seen in |

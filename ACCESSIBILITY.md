@@ -99,3 +99,8 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Graphs of p and q (question content):** alt text lists vertices, closed endpoints, domain, grid spacing and axis ranges, nothing a sighted student would have to compute. Half-unit tables below each graph.
 - **Fixed (shared build):** the two table toggles had the same name; every graph's toggle now names its function ("Table of values for the graph of p"). All locked outcomes rebuild unchanged in content.
 - **Still needs live testing:** reflow of the longest chains (Exercise 2d nested fractions, 10d) at 320 px, toggles by keyboard, MathJax speech.
+
+### 1.7 FN6 page, Dec 17, 2026: first pass plus an independent second pass
+- **Confirmed failure, fixed:** raw TeX (`\frac{23}{6}`) appeared in the two graph-value tables. Fixed in the generator: graph vertices are spaced so every half-unit value is a terminating decimal. (The shared table code prints exact fractions as plain text; any future graph must keep half-unit values terminating.)
+- **Alt text:** both graphs list vertices, closed endpoints, domain, grid and axis ranges; no "one-to-one" or "increasing" stated. Contrast: line 7.17:1, text in the student-work box 15.96:1.
+- **Still needs live testing:** reflow of the longest swap-and-solve chains at 320 px; toggles by keyboard; MathJax speech for \(\sqrt[5]{\ }\).
