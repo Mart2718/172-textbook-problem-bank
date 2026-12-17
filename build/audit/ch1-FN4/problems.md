@@ -110,7 +110,7 @@ Use the parent functions to answer each part.
 
 a. Describe the transformations that take $f(x) = x^2$ to $g(x) = -3(x - 2)^2 - 1$, in order.
 
-b. The point $(1, 1)$ is on the graph of $f$. What point is on the graph of $g$?
+b. The point $(1, 1)$ is on the graph of $f$. Where does it move under the transformations in part (a)?
 
 c. The graph of $p(x) = x^3$ is shifted right by $1$, vertically compressed by a factor of $\tfrac{1}{2}$, and then shifted down by $2$. Write a formula for the new function $q(x)$.
 

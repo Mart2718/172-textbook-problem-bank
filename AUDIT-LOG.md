@@ -247,4 +247,6 @@ A problem is set to `audited` (and locked) only after **both** reviewers pass it
 
 **Blind solve (step 1):** all 12 solved; no errors; every graph matches its alt text and key-point table. Applied: CheckIt graphs use a neutral window symmetric about the origin (the fitted window hinted at the shift's direction); Problem 6 defines g up front and asks for the images of the five points; keys accept the alternative valid orders (stretch and reflection either way; shift-then-reflect for f(−(x − c)); shift-then-compress for f(2x + 4)); Problem 8's graph text no longer names the parabola. **Compare (step 2):** ✅ 5 / ⚠️ 7 / ❌ 0. Fixed: every description uses CheckIt's phrasing ("shifted right by 2, …, and then shifted down by 1"); exact fractions in point answers; one compression wording throughout ("compressed by a factor of ½"); Problem 8's figure uses equal axis scales with room around the curve; Spot the Slip key shortened.
 
-**Status:** draft, awaiting Dr. Romero's ChatGPT page review; then audited and locked.
+**ChatGPT page review (Dec 17, 2026):** all keyed results correct; 11 graphs and 34 table entries match; 0 Math, 2 Instructions. Fixed: Exercise 5(b) asks where the given point moves under part (a)'s transformations; Exercises 1–4 keys say the sideways shift may come anywhere in the sequence (reflection before the vertical shift), or that two shifts may come in either order. Exercise 6(a) already stated this.
+
+**Status:** audited and locked (`bank/ch1/FN4.lock.json`). Every outcome rebuilds with locks passing.

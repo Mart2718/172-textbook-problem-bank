@@ -11,7 +11,7 @@ Answer key. Compare it with your own solutions only after solving.
 
 **Answer graph for part (b)** (`key-figures/key-problem-01a.png`). *Alt text:* Graph of p: a lower half-circle with closed endpoints (1, 5) and (5, 5); its lowest point is (3, 3). Grid lines are 1 unit apart; the view runs from x = -6 to 6 and y = -6 to 6.
 
-a) To produce $p(x)$, the graph of $f(x)$ is shifted right by $3$, reflected across the $x$-axis, and then shifted up by $5$.
+a) To produce $p(x)$, the graph of $f(x)$ is shifted right by $3$, reflected across the $x$-axis, and then shifted up by $5$. (The sideways shift may come anywhere in the sequence; the reflection must come before the vertical shift.)
 
 b) Move each key point: $(u, v)$ goes to $(u + 3, -v + 5)$. $(-2, 0)$ goes to $(1, 5)$, $(0, 2)$ goes to $(3, 3)$, $(2, 0)$ goes to $(5, 5)$. Draw the same shape through the new points.
 
@@ -22,7 +22,7 @@ b) Move each key point: $(u, v)$ goes to $(u + 3, -v + 5)$. $(-2, 0)$ goes to $(
 
 **Answer graph for part (b)** (`key-figures/key-problem-02a.png`). *Alt text:* Graph of g: a piece of a parabola that opens upward with closed endpoints (-6, 2) and (-2, 2); it passes through (-5, -1), (-4, -2) and (-3, -1), with lowest point (-4, -2). Grid lines are 1 unit apart; the view runs from x = -7 to 7 and y = -7 to 7.
 
-a) To produce $g(x)$, the graph of $f(x)$ is shifted left by $4$, reflected across the $x$-axis, and then shifted up by $2$.
+a) To produce $g(x)$, the graph of $f(x)$ is shifted left by $4$, reflected across the $x$-axis, and then shifted up by $2$. (The sideways shift may come anywhere in the sequence; the reflection must come before the vertical shift.)
 
 b) Move each key point: $(u, v)$ goes to $(u - 4, -v + 2)$. $(-2, 0)$ goes to $(-6, 2)$, $(-1, 3)$ goes to $(-5, -1)$, $(0, 4)$ goes to $(-4, -2)$, $(1, 3)$ goes to $(-3, -1)$, $(2, 0)$ goes to $(-2, 2)$. Draw the same shape through the new points.
 
@@ -33,7 +33,7 @@ b) Move each key point: $(u, v)$ goes to $(u - 4, -v + 2)$. $(-2, 0)$ goes to $(
 
 **Answer graph for part (b)** (`key-figures/key-problem-03a.png`). *Alt text:* Graph of p: two line segments forming a tent (an upside-down V) with closed endpoints (-3, -1) and (1, -1); the segments meet at (-1, 1). Grid lines are 1 unit apart; the view runs from x = -5 to 5 and y = -5 to 5.
 
-a) To produce $p(x)$, the graph of $f(x)$ is shifted left by $1$ and then shifted down by $3$.
+a) To produce $p(x)$, the graph of $f(x)$ is shifted left by $1$ and then shifted down by $3$. (The two shifts may come in either order.)
 
 b) Move each key point: $(u, v)$ goes to $(u - 1, v - 3)$. $(-2, 2)$ goes to $(-3, -1)$, $(0, 4)$ goes to $(-1, 1)$, $(2, 2)$ goes to $(1, -1)$. Draw the same shape through the new points.
 
@@ -44,7 +44,7 @@ b) Move each key point: $(u, v)$ goes to $(u - 1, v - 3)$. $(-2, 2)$ goes to $(-
 
 **Answer graph for part (b)** (`key-figures/key-problem-04a.png`). *Alt text:* Graph of f: an upper half-circle with closed endpoints (-6, 4) and (-2, 4); its highest point is (-4, 6). Grid lines are 1 unit apart; the view runs from x = -7 to 7 and y = -7 to 7.
 
-a) To produce $f(x)$, the graph of $g(x)$ is shifted left by $4$, reflected across the $x$-axis, and then shifted up by $4$.
+a) To produce $f(x)$, the graph of $g(x)$ is shifted left by $4$, reflected across the $x$-axis, and then shifted up by $4$. (The sideways shift may come anywhere in the sequence; the reflection must come before the vertical shift.)
 
 b) Move each key point: $(u, v)$ goes to $(u - 4, -v + 4)$. $(-2, 0)$ goes to $(-6, 4)$, $(0, -2)$ goes to $(-4, 6)$, $(2, 0)$ goes to $(-2, 4)$. Draw the same shape through the new points.
 

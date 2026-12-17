@@ -154,7 +154,9 @@ def _checkit(rng, fname_tag, shape, sign):
                      + [f"shifted {'up' if up else 'down'} by {m(c)}"])
     parts = [
         (f"Describe how the graph of {m(f'{gname}(x)')} is related to the graph of {m(f'{fname}(x)')}. Be sure to explicitly state the sequence of transformations.",
-         f"To produce {m(f'{gname}(x)')}, the graph of {m(f'{fname}(x)')} is {seq}."),
+         f"To produce {m(f'{gname}(x)')}, the graph of {m(f'{fname}(x)')} is {seq}."
+         + (" (The sideways shift may come anywhere in the sequence; the reflection must come before the vertical shift.)" if flip
+            else " (The two shifts may come in either order.)")),
         (f"Sketch a graph of {m(f'{gname}(x)')}.",
          f"Move each key point: {m('(u, v)')} goes to {m(f'(u {chr(43) if H > 0 else chr(45)} {abs(H)}, ' + ('-v' if flip else 'v') + f' {chr(43) if up else chr(45)} {c})')}. "
          + ", ".join(f"{m(P(p))} goes to {m(P(q))}" for p, q in zip(pts, gpts)) + ". Draw the same shape through the new points."),
@@ -253,7 +255,7 @@ def formula_words(rng):
     parts = [
         (f"Describe the transformations that take {m(f'f(x) = {base1}')} to {m(f'g(x) = {g1}')}, in order.",
          "The graph is " + moves_words(A1, H1, K1) + ". (The sideways shift may come anywhere in the list, and the stretch and reflection in either order; both must come before the vertical shift.)"),
-        (f"The point {m(P((u0, v0)))} is on the graph of {m('f')}. What point is on the graph of {m('g')}?",
+        (f"The point {m(P((u0, v0)))} is on the graph of {m('f')}. Where does it move under the transformations in part (a)?",
          f"{m(P((gu, gv)))}: the input moves by {m(H1)} and the output becomes {m(f'{A1}({v0}) {chr(43) if K1 > 0 else chr(45)} {abs(K1)} = {gv}')}."),
         (f"The graph of {m(f'p(x) = {PARENTS[p2][1]}')} is {words2}. Write a formula for the new function {m('q(x)')}.",
          m(f"q(x) = {g2}") + "."),

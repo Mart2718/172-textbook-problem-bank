@@ -1,0 +1,62 @@
+{
+  "FN4-A-01": {
+    "seed": 2,
+    "sha256": "99930fbac6ba9e5968b7e9df4af9fe71512cd7fcdfcdb659859611c22bb4bb08",
+    "template": "formula_words"
+  },
+  "FN4-A-02": {
+    "seed": 2,
+    "sha256": "ca51c96569efb2947fdb79c903c0bbd6af768a643c52d929d20814d53eefd155",
+    "template": "sketch_polyline"
+  },
+  "FN4-A-03": {
+    "seed": 1,
+    "sha256": "8e602bd4f273802d473e0cfa877002cd3085a2056af22ef03fbea2d380621dee",
+    "template": "point_moves"
+  },
+  "FN4-A-04": {
+    "seed": 5,
+    "sha256": "c183c3308c17561d506b432a08caa039997d29582b03dc48cc1d2071b934470b",
+    "template": "parabola_from_graph"
+  },
+  "FN4-A-05": {
+    "seed": 1,
+    "sha256": "7d8d52401baae90558c74f8692dec49cbf7613d1dbbdc9d455179308a3fb97c7",
+    "template": "order_matters"
+  },
+  "FN4-A-06": {
+    "seed": 7,
+    "sha256": "1c24ee4e9114a4f8c0796775ab8ee627ec38fe7096bca3aad6c6778232b1addf",
+    "template": "sqrt_transform"
+  },
+  "FN4-B-01": {
+    "seed": 1,
+    "sha256": "cdfc0bef1f2a6454cab292d30bb6e934cb372c32c41ac2853a412fa69fba634c",
+    "template": "slope_bridge"
+  },
+  "FN4-F-01": {
+    "seed": 3,
+    "sha256": "b7a2b2c0f8253f988c9bfd14ef67fec7565586ce8ee241159a1d0dea61e1e84e",
+    "template": "checkit_semicircle"
+  },
+  "FN4-F-02": {
+    "seed": 8,
+    "sha256": "8b93d45e968d2e19b78f343071631a0441480eef4ef8e51f7b1efb169652edf9",
+    "template": "checkit_parabola"
+  },
+  "FN4-F-03": {
+    "seed": 2,
+    "sha256": "969b6804b05d31e26a4c85265481989c0ba40c65ca6b1b17c2f1d706c048e276",
+    "template": "checkit_tent"
+  },
+  "FN4-F-04": {
+    "seed": 4,
+    "sha256": "b1f821b471cc04d2d650822187681457d4fc8d1b7b6ba3ec95919379dfdec827",
+    "template": "checkit_upside_down"
+  },
+  "FN4-S-01": {
+    "seed": 1,
+    "sha256": "767baa8c6ffb200d90595de9505f473d056af880b240826b19051ee4d5a82227",
+    "template": "slip_inside_shift"
+  }
+}
