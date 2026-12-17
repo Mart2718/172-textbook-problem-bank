@@ -104,3 +104,9 @@ This is an AI-assisted code-level review, not a compliance certification and not
 - **Confirmed failure, fixed:** raw TeX (`\frac{23}{6}`) appeared in the two graph-value tables. Fixed in the generator: graph vertices are spaced so every half-unit value is a terminating decimal. (The shared table code prints exact fractions as plain text; any future graph must keep half-unit values terminating.)
 - **Alt text:** both graphs list vertices, closed endpoints, domain, grid and axis ranges; no "one-to-one" or "increasing" stated. Contrast: line 7.17:1, text in the student-work box 15.96:1.
 - **Still needs live testing:** reflow of the longest swap-and-solve chains at 320 px; toggles by keyboard; MathJax speech for \(\sqrt[5]{\ }\).
+
+### 1.8 FN4 page, Dec 17, 2026: first pass plus an independent second pass
+- **Confirmed failures:** none. Curve and dots #1f4fbf 7.17:1; gridlines #767676 4.54:1; student-work text about 16:1.
+- **Question graphs:** alt text gives shape, closed endpoints, key points and the window, never the transformations; each curve graph has a key-point table (caption, `th scope`). Problem 8's alt text describes "a U-shaped curve" and says both sides leave the grid, so it doesn't name the parent function the student must identify.
+- **Answer graphs** sit inside the Answer block with full descriptions; the visible label is no longer repeated inside the alt text.
+- **Still needs live testing:** toggles by keyboard (12 "Answer" labels, each inside its own exercise), 320 px reflow, MathJax speech for f(x + 3) versus f(x) + 3.

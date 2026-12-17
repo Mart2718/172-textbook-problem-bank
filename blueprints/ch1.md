@@ -151,6 +151,8 @@ Each item type gets an ID (e.g., `FN2.c`). Problems in `bank/` are tagged with t
 | FN4.a | Describe the transformation sequence from a formula | Q3 1.8a(a) |
 | FN4.b | Write the formula from a verbal sequence (shifts, reflections, stretches) | Q3 1.8a(b), Mid 4A |
 | FN4.c | Sketch a·f(x−h)+k from a graph of f | Q3 1.8b, Mid 4B |
+| FN4.d | Track points through shifts, reflections, stretches and inside factors; order matters | Textbook Activities 6, 9, 11, 13 |
+| FN4.e | Identify the parent and write the formula from a graph or formula; domain and range | Textbook Activities 14, 15 |
 
 ## 3. Issues found in the source assessments
 

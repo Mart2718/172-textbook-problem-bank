@@ -1,0 +1,41 @@
+outcome: FN4
+title: Transformations of Functions
+chapter: 1
+section: "1.8"
+checkit: https://tbil.org/preview/precalculus/exercises/#/bank/FN4/
+objective: "Apply transformations including horizontal and vertical shifts, stretches, and reflections to a function. Express the result of these transformations graphically and algebraically."
+also_practiced: "vertical stretches and compressions, horizontal compressions and reflections, tracking points, and reading a formula from a graph (from the textbook section, Quiz 3 and Midterm 1)."
+generator: fn4
+reminder: "For \\(g(x) = a\\,f(x - c) + d\\), track points: \\((u, v)\\) goes to \\((u + c,\\ a v + d)\\). Changes outside \\(f\\) act on outputs (up, down, stretch, reflect across the \\(x\\)-axis). Changes inside act on inputs and work the opposite way: \\(f(x + 3)\\) shifts left \\(3\\), \\(f(2x)\\) halves every \\(x\\)-coordinate, and \\(f(-x)\\) reflects across the \\(y\\)-axis. Order matters for outputs: stretch and reflect before the vertical shift. CheckIt lists the sideways shift first."
+
+# Each problem names a template in generators/fn4.py. `seed` fixes the version
+# printed in the book; the practice site will draw new seeds every time.
+problems:
+  # ---- CheckIt Practice: CheckIt FN4 (half-circle, parabola piece or tent on [-2, 2]; g = ±f(x ± b) ± c; describe, then sketch) ----
+  - {id: FN4-F-01, tier: floor, item_type: [FN4.a, FN4.c], kind: template, template: checkit_semicircle, seed: 3, answer: generated, solution: null, status: draft}
+  - {id: FN4-F-02, tier: floor, item_type: [FN4.a, FN4.c], kind: template, template: checkit_parabola, seed: 8, answer: generated, solution: null, status: draft}
+  - {id: FN4-F-03, tier: floor, item_type: [FN4.a, FN4.c], kind: template, template: checkit_tent, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: FN4-F-04, tier: floor, item_type: [FN4.a, FN4.c], kind: template, template: checkit_upside_down, seed: 4, answer: generated, solution: null, status: draft}
+
+  # ---- Putting It Together: Quiz 3 and Midterm 1 item types, plus textbook extensions ----
+  - {id: FN4-A-01, tier: assessment, item_type: [FN4.a, FN4.b], kind: template, template: formula_words, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: FN4-A-02, tier: assessment, item_type: FN4.c, kind: template, template: sketch_polyline, seed: 2, answer: generated, solution: null, status: draft}
+  - {id: FN4-A-03, tier: assessment, item_type: FN4.d, kind: template, template: point_moves, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: FN4-A-04, tier: assessment, item_type: FN4.e, kind: template, template: parabola_from_graph, seed: 5, answer: generated, solution: null, status: draft}
+  - {id: FN4-A-05, tier: assessment, item_type: FN4.d, kind: template, template: order_matters, seed: 1, answer: generated, solution: null, status: draft}
+  - {id: FN4-A-06, tier: assessment, item_type: [FN4.a, FN4.e], kind: template, template: sqrt_transform, seed: 7, answer: generated, solution: null, status: draft}
+
+  # ---- Spot the Slip ----
+  - {id: FN4-S-01, tier: slip, item_type: FN4.d, kind: template, template: slip_inside_shift, seed: 1, answer: generated, solution: null, status: draft}
+
+  # ---- Looking Ahead to Calculus (on the page; Dr. Romero can cut it) ----
+  - id: FN4-B-01
+    tier: bridge
+    item_type: [FN4.d]
+    kind: template
+    template: slope_bridge
+    seed: 1
+    bridge_note: "Chain rule preview: shifts keep slopes; a vertical stretch and an inside factor multiply them."
+    answer: generated
+    solution: null
+    status: draft
